@@ -54,6 +54,12 @@ cd android
 
 要恢复完整版功能（22 套抄录卷、原卷 PDF 库、3786 词），请使用私有完整仓库/安装包，或自行提供你有权使用的材料（放入 `data/real-exam-pdfs/`、`data/transcribed-parts/`、`data/transcribed-real-papers.json`，并更新 `data/english-vocabulary.json` 与 `data/real-exam-sources.json`）。
 
+## 公开版安装包（任何人可下载）
+
+- 发布页：https://github.com/meddock111/zhisheng-zsb/releases/tag/v2.0.0-public
+- 附件：`ZhiSheng-ZSB-Setup-2.0.0-Public.exe`（125,136,997 B）、`ZhiSheng-ZSB-2.0.0-Android-Public.apk`（8,364,601 B，versionCode 20059 / 2.0.0-public）、`ZhiSheng-Mobile-PWA-2.0.0-Public.zip`（4,928,278 B，SW r43）
+- 这是去除了版权材料的净化版：8449 题、428 技巧、3312 词、图片入库/逐项辨析等保留；没有 22 套真题抄录、原卷 PDF、用户词表 474 词。
+
 ## 完整版安装包 / 私有仓库
 
 - 私有完整仓库：`https://github.com/meddock111/zhisheng-zsb-full-private`（仅所有者可见；含完整素材、历史与发布页）。
