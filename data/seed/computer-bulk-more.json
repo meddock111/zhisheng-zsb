@@ -1,0 +1,4457 @@
+[
+  {
+    "id": "computer-506",
+    "subject": "computer",
+    "chapter": "信息与计算机基础",
+    "knowledgePoint": "存储程序",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“存储程序”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "将程序和数据一并存入存储器，由计算机自动按顺序取指和执行的工作方式"
+      },
+      {
+        "key": "B",
+        "text": "由二进制指令代码组成、计算机可直接识别和执行的低级语言"
+      },
+      {
+        "key": "C",
+        "text": "连接 CPU、内存和各输入输出设备，用于传输数据、地址和控制信号的公共信息通道"
+      },
+      {
+        "key": "D",
+        "text": "显卡上用于暂存图形显示数据的存储器，容量和位宽会影响图形处理表现"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“存储程序”指的是：将程序和数据一并存入存储器，由计算机自动按顺序取指和执行的工作方式。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "存储程序",
+      "信息与计算机基础"
+    ],
+    "correctionAdvice": "先用自己的话说出“存储程序”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-507",
+    "subject": "computer",
+    "chapter": "信息与计算机基础",
+    "knowledgePoint": "存储程序",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "存储程序是指：将程序和数据一并存入存储器，由计算机自动按顺序取指和执行的工作方式。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“存储程序”指的是：将程序和数据一并存入存储器，由计算机自动按顺序取指和执行的工作方式。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "存储程序",
+      "信息与计算机基础"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“存储程序”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-508",
+    "subject": "computer",
+    "chapter": "信息与计算机基础",
+    "knowledgePoint": "机器语言",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“机器语言”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "由二进制指令代码组成、计算机可直接识别和执行的低级语言"
+      },
+      {
+        "key": "B",
+        "text": "连接 CPU、内存和各输入输出设备，用于传输数据、地址和控制信号的公共信息通道"
+      },
+      {
+        "key": "C",
+        "text": "显卡上用于暂存图形显示数据的存储器，容量和位宽会影响图形处理表现"
+      },
+      {
+        "key": "D",
+        "text": "压缩后能够完全恢复原始数据的压缩方式，ZIP 和 PNG 常用的压缩都属于这一类"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“机器语言”指的是：由二进制指令代码组成、计算机可直接识别和执行的低级语言。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "机器语言",
+      "信息与计算机基础"
+    ],
+    "correctionAdvice": "先用自己的话说出“机器语言”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-509",
+    "subject": "computer",
+    "chapter": "信息与计算机基础",
+    "knowledgePoint": "机器语言",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "机器语言是指：连接 CPU、内存和各输入输出设备，用于传输数据、地址和控制信号的公共信息通道。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“机器语言”指的是：由二进制指令代码组成、计算机可直接识别和执行的低级语言。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“总线”的定义安到了“机器语言”上；正确表述应为：机器语言是指由二进制指令代码组成、计算机可直接识别和执行的低级语言。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "机器语言",
+      "信息与计算机基础"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“机器语言”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-510",
+    "subject": "computer",
+    "chapter": "信息与计算机基础",
+    "knowledgePoint": "总线",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“总线”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "连接 CPU、内存和各输入输出设备，用于传输数据、地址和控制信号的公共信息通道"
+      },
+      {
+        "key": "B",
+        "text": "显卡上用于暂存图形显示数据的存储器，容量和位宽会影响图形处理表现"
+      },
+      {
+        "key": "C",
+        "text": "压缩后能够完全恢复原始数据的压缩方式，ZIP 和 PNG 常用的压缩都属于这一类"
+      },
+      {
+        "key": "D",
+        "text": "将程序和数据一并存入存储器，由计算机自动按顺序取指和执行的工作方式"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“总线”指的是：连接 CPU、内存和各输入输出设备，用于传输数据、地址和控制信号的公共信息通道。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "总线",
+      "信息与计算机基础"
+    ],
+    "correctionAdvice": "先用自己的话说出“总线”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-511",
+    "subject": "computer",
+    "chapter": "信息与计算机基础",
+    "knowledgePoint": "总线",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "总线是指：连接 CPU、内存和各输入输出设备，用于传输数据、地址和控制信号的公共信息通道。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“总线”指的是：连接 CPU、内存和各输入输出设备，用于传输数据、地址和控制信号的公共信息通道。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "总线",
+      "信息与计算机基础"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“总线”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-512",
+    "subject": "computer",
+    "chapter": "信息与计算机基础",
+    "knowledgePoint": "显存",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“显存”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "显卡上用于暂存图形显示数据的存储器，容量和位宽会影响图形处理表现"
+      },
+      {
+        "key": "B",
+        "text": "压缩后能够完全恢复原始数据的压缩方式，ZIP 和 PNG 常用的压缩都属于这一类"
+      },
+      {
+        "key": "C",
+        "text": "将程序和数据一并存入存储器，由计算机自动按顺序取指和执行的工作方式"
+      },
+      {
+        "key": "D",
+        "text": "由二进制指令代码组成、计算机可直接识别和执行的低级语言"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“显存”指的是：显卡上用于暂存图形显示数据的存储器，容量和位宽会影响图形处理表现。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "显存",
+      "信息与计算机基础"
+    ],
+    "correctionAdvice": "先用自己的话说出“显存”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-513",
+    "subject": "computer",
+    "chapter": "信息与计算机基础",
+    "knowledgePoint": "显存",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "显存是指：压缩后能够完全恢复原始数据的压缩方式，ZIP 和 PNG 常用的压缩都属于这一类。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“显存”指的是：显卡上用于暂存图形显示数据的存储器，容量和位宽会影响图形处理表现。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“无损压缩”的定义安到了“显存”上；正确表述应为：显存是指显卡上用于暂存图形显示数据的存储器，容量和位宽会影响图形处理表现。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "显存",
+      "信息与计算机基础"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“显存”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-514",
+    "subject": "computer",
+    "chapter": "信息与计算机基础",
+    "knowledgePoint": "无损压缩",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“无损压缩”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "压缩后能够完全恢复原始数据的压缩方式，ZIP 和 PNG 常用的压缩都属于这一类"
+      },
+      {
+        "key": "B",
+        "text": "将程序和数据一并存入存储器，由计算机自动按顺序取指和执行的工作方式"
+      },
+      {
+        "key": "C",
+        "text": "由二进制指令代码组成、计算机可直接识别和执行的低级语言"
+      },
+      {
+        "key": "D",
+        "text": "连接 CPU、内存和各输入输出设备，用于传输数据、地址和控制信号的公共信息通道"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“无损压缩”指的是：压缩后能够完全恢复原始数据的压缩方式，ZIP 和 PNG 常用的压缩都属于这一类。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "无损压缩",
+      "信息与计算机基础"
+    ],
+    "correctionAdvice": "先用自己的话说出“无损压缩”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-515",
+    "subject": "computer",
+    "chapter": "信息与计算机基础",
+    "knowledgePoint": "无损压缩",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "无损压缩是指：压缩后能够完全恢复原始数据的压缩方式，ZIP 和 PNG 常用的压缩都属于这一类。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“无损压缩”指的是：压缩后能够完全恢复原始数据的压缩方式，ZIP 和 PNG 常用的压缩都属于这一类。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "无损压缩",
+      "信息与计算机基础"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“无损压缩”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-516",
+    "subject": "computer",
+    "chapter": "计算思维",
+    "knowledgePoint": "栈",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“栈”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "只允许在同一端进行插入和删除操作的线性结构，遵循后进先出原则"
+      },
+      {
+        "key": "B",
+        "text": "只允许在队尾插入、在队头删除的线性结构，遵循先进先出原则"
+      },
+      {
+        "key": "C",
+        "text": "在条件成立时重复执行一段语句，并在条件不成立或遇到终止语句时结束的控制结构"
+      },
+      {
+        "key": "D",
+        "text": "在程序运行过程中可以改变其值的、有名字的存储单元"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“栈”指的是：只允许在同一端进行插入和删除操作的线性结构，遵循后进先出原则。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "栈",
+      "计算思维"
+    ],
+    "correctionAdvice": "先用自己的话说出“栈”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-517",
+    "subject": "computer",
+    "chapter": "计算思维",
+    "knowledgePoint": "栈",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "栈是指：只允许在同一端进行插入和删除操作的线性结构，遵循后进先出原则。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“栈”指的是：只允许在同一端进行插入和删除操作的线性结构，遵循后进先出原则。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "栈",
+      "计算思维"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“栈”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-518",
+    "subject": "computer",
+    "chapter": "计算思维",
+    "knowledgePoint": "队列",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“队列”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "只允许在队尾插入、在队头删除的线性结构，遵循先进先出原则"
+      },
+      {
+        "key": "B",
+        "text": "在条件成立时重复执行一段语句，并在条件不成立或遇到终止语句时结束的控制结构"
+      },
+      {
+        "key": "C",
+        "text": "在程序运行过程中可以改变其值的、有名字的存储单元"
+      },
+      {
+        "key": "D",
+        "text": "用问题规模 n 增长时基本操作次数的增长趋势来衡量算法运行效率的指标"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“队列”指的是：只允许在队尾插入、在队头删除的线性结构，遵循先进先出原则。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "队列",
+      "计算思维"
+    ],
+    "correctionAdvice": "先用自己的话说出“队列”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-519",
+    "subject": "computer",
+    "chapter": "计算思维",
+    "knowledgePoint": "队列",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "队列是指：在条件成立时重复执行一段语句，并在条件不成立或遇到终止语句时结束的控制结构。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“队列”指的是：只允许在队尾插入、在队头删除的线性结构，遵循先进先出原则。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“循环”的定义安到了“队列”上；正确表述应为：队列是指只允许在队尾插入、在队头删除的线性结构，遵循先进先出原则。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "队列",
+      "计算思维"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“队列”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-520",
+    "subject": "computer",
+    "chapter": "计算思维",
+    "knowledgePoint": "循环",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“循环”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "在条件成立时重复执行一段语句，并在条件不成立或遇到终止语句时结束的控制结构"
+      },
+      {
+        "key": "B",
+        "text": "在程序运行过程中可以改变其值的、有名字的存储单元"
+      },
+      {
+        "key": "C",
+        "text": "用问题规模 n 增长时基本操作次数的增长趋势来衡量算法运行效率的指标"
+      },
+      {
+        "key": "D",
+        "text": "只允许在同一端进行插入和删除操作的线性结构，遵循后进先出原则"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“循环”指的是：在条件成立时重复执行一段语句，并在条件不成立或遇到终止语句时结束的控制结构。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "循环",
+      "计算思维"
+    ],
+    "correctionAdvice": "先用自己的话说出“循环”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-521",
+    "subject": "computer",
+    "chapter": "计算思维",
+    "knowledgePoint": "循环",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "循环是指：在条件成立时重复执行一段语句，并在条件不成立或遇到终止语句时结束的控制结构。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“循环”指的是：在条件成立时重复执行一段语句，并在条件不成立或遇到终止语句时结束的控制结构。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "循环",
+      "计算思维"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“循环”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-522",
+    "subject": "computer",
+    "chapter": "计算思维",
+    "knowledgePoint": "变量",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“变量”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "在程序运行过程中可以改变其值的、有名字的存储单元"
+      },
+      {
+        "key": "B",
+        "text": "用问题规模 n 增长时基本操作次数的增长趋势来衡量算法运行效率的指标"
+      },
+      {
+        "key": "C",
+        "text": "只允许在同一端进行插入和删除操作的线性结构，遵循后进先出原则"
+      },
+      {
+        "key": "D",
+        "text": "只允许在队尾插入、在队头删除的线性结构，遵循先进先出原则"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“变量”指的是：在程序运行过程中可以改变其值的、有名字的存储单元。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "变量",
+      "计算思维"
+    ],
+    "correctionAdvice": "先用自己的话说出“变量”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-523",
+    "subject": "computer",
+    "chapter": "计算思维",
+    "knowledgePoint": "变量",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "变量是指：用问题规模 n 增长时基本操作次数的增长趋势来衡量算法运行效率的指标。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“变量”指的是：在程序运行过程中可以改变其值的、有名字的存储单元。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“时间复杂度”的定义安到了“变量”上；正确表述应为：变量是指在程序运行过程中可以改变其值的、有名字的存储单元。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "变量",
+      "计算思维"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“变量”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-524",
+    "subject": "computer",
+    "chapter": "计算思维",
+    "knowledgePoint": "时间复杂度",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“时间复杂度”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "用问题规模 n 增长时基本操作次数的增长趋势来衡量算法运行效率的指标"
+      },
+      {
+        "key": "B",
+        "text": "只允许在同一端进行插入和删除操作的线性结构，遵循后进先出原则"
+      },
+      {
+        "key": "C",
+        "text": "只允许在队尾插入、在队头删除的线性结构，遵循先进先出原则"
+      },
+      {
+        "key": "D",
+        "text": "在条件成立时重复执行一段语句，并在条件不成立或遇到终止语句时结束的控制结构"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“时间复杂度”指的是：用问题规模 n 增长时基本操作次数的增长趋势来衡量算法运行效率的指标。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "时间复杂度",
+      "计算思维"
+    ],
+    "correctionAdvice": "先用自己的话说出“时间复杂度”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-525",
+    "subject": "computer",
+    "chapter": "计算思维",
+    "knowledgePoint": "时间复杂度",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "时间复杂度是指：用问题规模 n 增长时基本操作次数的增长趋势来衡量算法运行效率的指标。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“时间复杂度”指的是：用问题规模 n 增长时基本操作次数的增长趋势来衡量算法运行效率的指标。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "时间复杂度",
+      "计算思维"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“时间复杂度”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-526",
+    "subject": "computer",
+    "chapter": "操作系统（Windows 10/国产操作系统）",
+    "knowledgePoint": "虚拟内存",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“虚拟内存”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "把辅存的一部分作为内存的扩展，使程序可用地址空间大于实际物理内存的内存管理技术"
+      },
+      {
+        "key": "B",
+        "text": "文件名中最后一个句点之后的字符，用于标识文件类型并帮助系统选择打开方式"
+      },
+      {
+        "key": "C",
+        "text": "Windows 中暂存被删除文件或文件夹的区域，在清空之前通常可以还原"
+      },
+      {
+        "key": "D",
+        "text": "Windows 中集中查看和管理硬件设备及其驱动程序状态的工具"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“虚拟内存”指的是：把辅存的一部分作为内存的扩展，使程序可用地址空间大于实际物理内存的内存管理技术。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "虚拟内存",
+      "操作系统（Windows 10/国产操作系统）"
+    ],
+    "correctionAdvice": "先用自己的话说出“虚拟内存”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-527",
+    "subject": "computer",
+    "chapter": "操作系统（Windows 10/国产操作系统）",
+    "knowledgePoint": "虚拟内存",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "虚拟内存是指：把辅存的一部分作为内存的扩展，使程序可用地址空间大于实际物理内存的内存管理技术。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“虚拟内存”指的是：把辅存的一部分作为内存的扩展，使程序可用地址空间大于实际物理内存的内存管理技术。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "虚拟内存",
+      "操作系统（Windows 10/国产操作系统）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“虚拟内存”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-528",
+    "subject": "computer",
+    "chapter": "操作系统（Windows 10/国产操作系统）",
+    "knowledgePoint": "文件扩展名",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“文件扩展名”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "文件名中最后一个句点之后的字符，用于标识文件类型并帮助系统选择打开方式"
+      },
+      {
+        "key": "B",
+        "text": "Windows 中暂存被删除文件或文件夹的区域，在清空之前通常可以还原"
+      },
+      {
+        "key": "C",
+        "text": "Windows 中集中查看和管理硬件设备及其驱动程序状态的工具"
+      },
+      {
+        "key": "D",
+        "text": "Windows 中用于设置触发条件和操作，让程序或脚本按计划自动运行的工具"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“文件扩展名”指的是：文件名中最后一个句点之后的字符，用于标识文件类型并帮助系统选择打开方式。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "文件扩展名",
+      "操作系统（Windows 10/国产操作系统）"
+    ],
+    "correctionAdvice": "先用自己的话说出“文件扩展名”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-529",
+    "subject": "computer",
+    "chapter": "操作系统（Windows 10/国产操作系统）",
+    "knowledgePoint": "文件扩展名",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "文件扩展名是指：Windows 中暂存被删除文件或文件夹的区域，在清空之前通常可以还原。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“文件扩展名”指的是：文件名中最后一个句点之后的字符，用于标识文件类型并帮助系统选择打开方式。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“回收站”的定义安到了“文件扩展名”上；正确表述应为：文件扩展名是指文件名中最后一个句点之后的字符，用于标识文件类型并帮助系统选择打开方式。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "文件扩展名",
+      "操作系统（Windows 10/国产操作系统）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“文件扩展名”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-530",
+    "subject": "computer",
+    "chapter": "操作系统（Windows 10/国产操作系统）",
+    "knowledgePoint": "回收站",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“回收站”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Windows 中暂存被删除文件或文件夹的区域，在清空之前通常可以还原"
+      },
+      {
+        "key": "B",
+        "text": "Windows 中集中查看和管理硬件设备及其驱动程序状态的工具"
+      },
+      {
+        "key": "C",
+        "text": "Windows 中用于设置触发条件和操作，让程序或脚本按计划自动运行的工具"
+      },
+      {
+        "key": "D",
+        "text": "把辅存的一部分作为内存的扩展，使程序可用地址空间大于实际物理内存的内存管理技术"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“回收站”指的是：Windows 中暂存被删除文件或文件夹的区域，在清空之前通常可以还原。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "回收站",
+      "操作系统（Windows 10/国产操作系统）"
+    ],
+    "correctionAdvice": "先用自己的话说出“回收站”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-531",
+    "subject": "computer",
+    "chapter": "操作系统（Windows 10/国产操作系统）",
+    "knowledgePoint": "回收站",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "回收站是指：Windows 中暂存被删除文件或文件夹的区域，在清空之前通常可以还原。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“回收站”指的是：Windows 中暂存被删除文件或文件夹的区域，在清空之前通常可以还原。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "回收站",
+      "操作系统（Windows 10/国产操作系统）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“回收站”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-532",
+    "subject": "computer",
+    "chapter": "操作系统（Windows 10/国产操作系统）",
+    "knowledgePoint": "设备管理器",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“设备管理器”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Windows 中集中查看和管理硬件设备及其驱动程序状态的工具"
+      },
+      {
+        "key": "B",
+        "text": "Windows 中用于设置触发条件和操作，让程序或脚本按计划自动运行的工具"
+      },
+      {
+        "key": "C",
+        "text": "把辅存的一部分作为内存的扩展，使程序可用地址空间大于实际物理内存的内存管理技术"
+      },
+      {
+        "key": "D",
+        "text": "文件名中最后一个句点之后的字符，用于标识文件类型并帮助系统选择打开方式"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“设备管理器”指的是：Windows 中集中查看和管理硬件设备及其驱动程序状态的工具。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "设备管理器",
+      "操作系统（Windows 10/国产操作系统）"
+    ],
+    "correctionAdvice": "先用自己的话说出“设备管理器”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-533",
+    "subject": "computer",
+    "chapter": "操作系统（Windows 10/国产操作系统）",
+    "knowledgePoint": "设备管理器",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "设备管理器是指：Windows 中用于设置触发条件和操作，让程序或脚本按计划自动运行的工具。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“设备管理器”指的是：Windows 中集中查看和管理硬件设备及其驱动程序状态的工具。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“任务计划程序”的定义安到了“设备管理器”上；正确表述应为：设备管理器是指Windows 中集中查看和管理硬件设备及其驱动程序状态的工具。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "设备管理器",
+      "操作系统（Windows 10/国产操作系统）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“设备管理器”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-534",
+    "subject": "computer",
+    "chapter": "操作系统（Windows 10/国产操作系统）",
+    "knowledgePoint": "任务计划程序",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“任务计划程序”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Windows 中用于设置触发条件和操作，让程序或脚本按计划自动运行的工具"
+      },
+      {
+        "key": "B",
+        "text": "把辅存的一部分作为内存的扩展，使程序可用地址空间大于实际物理内存的内存管理技术"
+      },
+      {
+        "key": "C",
+        "text": "文件名中最后一个句点之后的字符，用于标识文件类型并帮助系统选择打开方式"
+      },
+      {
+        "key": "D",
+        "text": "Windows 中暂存被删除文件或文件夹的区域，在清空之前通常可以还原"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“任务计划程序”指的是：Windows 中用于设置触发条件和操作，让程序或脚本按计划自动运行的工具。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "任务计划程序",
+      "操作系统（Windows 10/国产操作系统）"
+    ],
+    "correctionAdvice": "先用自己的话说出“任务计划程序”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-535",
+    "subject": "computer",
+    "chapter": "操作系统（Windows 10/国产操作系统）",
+    "knowledgePoint": "任务计划程序",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "任务计划程序是指：Windows 中用于设置触发条件和操作，让程序或脚本按计划自动运行的工具。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“任务计划程序”指的是：Windows 中用于设置触发条件和操作，让程序或脚本按计划自动运行的工具。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "任务计划程序",
+      "操作系统（Windows 10/国产操作系统）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“任务计划程序”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-536",
+    "subject": "computer",
+    "chapter": "文档处理（Word 2016）",
+    "knowledgePoint": "样式",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“样式”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Word 中把字体、字号、段落等格式命名保存的格式集合，修改样式可批量改变应用它的文本"
+      },
+      {
+        "key": "B",
+        "text": "Word 中根据标题样式自动生成的文档导航列表，可显示页码并随页面更新"
+      },
+      {
+        "key": "C",
+        "text": "Word 中用于把文档分成不同节、从而让各节独立设置页眉页脚或页面方向的标记"
+      },
+      {
+        "key": "D",
+        "text": "Word 中把主文档与收件人数据源结合，为每一位收件人生成一份个性化文档的功能"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“样式”指的是：Word 中把字体、字号、段落等格式命名保存的格式集合，修改样式可批量改变应用它的文本。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "样式",
+      "文档处理（Word 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“样式”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-537",
+    "subject": "computer",
+    "chapter": "文档处理（Word 2016）",
+    "knowledgePoint": "样式",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "样式是指：Word 中把字体、字号、段落等格式命名保存的格式集合，修改样式可批量改变应用它的文本。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“样式”指的是：Word 中把字体、字号、段落等格式命名保存的格式集合，修改样式可批量改变应用它的文本。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "样式",
+      "文档处理（Word 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“样式”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-538",
+    "subject": "computer",
+    "chapter": "文档处理（Word 2016）",
+    "knowledgePoint": "目录",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“目录”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Word 中根据标题样式自动生成的文档导航列表，可显示页码并随页面更新"
+      },
+      {
+        "key": "B",
+        "text": "Word 中用于把文档分成不同节、从而让各节独立设置页眉页脚或页面方向的标记"
+      },
+      {
+        "key": "C",
+        "text": "Word 中把主文档与收件人数据源结合，为每一位收件人生成一份个性化文档的功能"
+      },
+      {
+        "key": "D",
+        "text": "Word 中记录插入、删除和格式更改的审阅功能，便于作者逐条接受或拒绝修改"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“目录”指的是：Word 中根据标题样式自动生成的文档导航列表，可显示页码并随页面更新。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "目录",
+      "文档处理（Word 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“目录”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-539",
+    "subject": "computer",
+    "chapter": "文档处理（Word 2016）",
+    "knowledgePoint": "目录",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "目录是指：Word 中用于把文档分成不同节、从而让各节独立设置页眉页脚或页面方向的标记。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“目录”指的是：Word 中根据标题样式自动生成的文档导航列表，可显示页码并随页面更新。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“分节符”的定义安到了“目录”上；正确表述应为：目录是指Word 中根据标题样式自动生成的文档导航列表，可显示页码并随页面更新。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "目录",
+      "文档处理（Word 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“目录”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-540",
+    "subject": "computer",
+    "chapter": "文档处理（Word 2016）",
+    "knowledgePoint": "分节符",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“分节符”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Word 中用于把文档分成不同节、从而让各节独立设置页眉页脚或页面方向的标记"
+      },
+      {
+        "key": "B",
+        "text": "Word 中把主文档与收件人数据源结合，为每一位收件人生成一份个性化文档的功能"
+      },
+      {
+        "key": "C",
+        "text": "Word 中记录插入、删除和格式更改的审阅功能，便于作者逐条接受或拒绝修改"
+      },
+      {
+        "key": "D",
+        "text": "Word 中把字体、字号、段落等格式命名保存的格式集合，修改样式可批量改变应用它的文本"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“分节符”指的是：Word 中用于把文档分成不同节、从而让各节独立设置页眉页脚或页面方向的标记。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "分节符",
+      "文档处理（Word 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“分节符”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-541",
+    "subject": "computer",
+    "chapter": "文档处理（Word 2016）",
+    "knowledgePoint": "分节符",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "分节符是指：Word 中用于把文档分成不同节、从而让各节独立设置页眉页脚或页面方向的标记。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“分节符”指的是：Word 中用于把文档分成不同节、从而让各节独立设置页眉页脚或页面方向的标记。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "分节符",
+      "文档处理（Word 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“分节符”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-542",
+    "subject": "computer",
+    "chapter": "文档处理（Word 2016）",
+    "knowledgePoint": "邮件合并",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“邮件合并”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Word 中把主文档与收件人数据源结合，为每一位收件人生成一份个性化文档的功能"
+      },
+      {
+        "key": "B",
+        "text": "Word 中记录插入、删除和格式更改的审阅功能，便于作者逐条接受或拒绝修改"
+      },
+      {
+        "key": "C",
+        "text": "Word 中把字体、字号、段落等格式命名保存的格式集合，修改样式可批量改变应用它的文本"
+      },
+      {
+        "key": "D",
+        "text": "Word 中根据标题样式自动生成的文档导航列表，可显示页码并随页面更新"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“邮件合并”指的是：Word 中把主文档与收件人数据源结合，为每一位收件人生成一份个性化文档的功能。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "邮件合并",
+      "文档处理（Word 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“邮件合并”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-543",
+    "subject": "computer",
+    "chapter": "文档处理（Word 2016）",
+    "knowledgePoint": "邮件合并",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "邮件合并是指：Word 中记录插入、删除和格式更改的审阅功能，便于作者逐条接受或拒绝修改。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“邮件合并”指的是：Word 中把主文档与收件人数据源结合，为每一位收件人生成一份个性化文档的功能。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“修订”的定义安到了“邮件合并”上；正确表述应为：邮件合并是指Word 中把主文档与收件人数据源结合，为每一位收件人生成一份个性化文档的功能。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "邮件合并",
+      "文档处理（Word 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“邮件合并”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-544",
+    "subject": "computer",
+    "chapter": "文档处理（Word 2016）",
+    "knowledgePoint": "修订",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“修订”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Word 中记录插入、删除和格式更改的审阅功能，便于作者逐条接受或拒绝修改"
+      },
+      {
+        "key": "B",
+        "text": "Word 中把字体、字号、段落等格式命名保存的格式集合，修改样式可批量改变应用它的文本"
+      },
+      {
+        "key": "C",
+        "text": "Word 中根据标题样式自动生成的文档导航列表，可显示页码并随页面更新"
+      },
+      {
+        "key": "D",
+        "text": "Word 中用于把文档分成不同节、从而让各节独立设置页眉页脚或页面方向的标记"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“修订”指的是：Word 中记录插入、删除和格式更改的审阅功能，便于作者逐条接受或拒绝修改。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "修订",
+      "文档处理（Word 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“修订”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-545",
+    "subject": "computer",
+    "chapter": "文档处理（Word 2016）",
+    "knowledgePoint": "修订",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "修订是指：Word 中记录插入、删除和格式更改的审阅功能，便于作者逐条接受或拒绝修改。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“修订”指的是：Word 中记录插入、删除和格式更改的审阅功能，便于作者逐条接受或拒绝修改。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "修订",
+      "文档处理（Word 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“修订”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-546",
+    "subject": "computer",
+    "chapter": "电子表格（Excel 2016）",
+    "knowledgePoint": "绝对引用",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“绝对引用”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Excel 公式中在列标或行号前加 $ 的引用方式，复制公式时被锁定的部分不会改变"
+      },
+      {
+        "key": "B",
+        "text": "Excel 根据单元格当前数值自动改变填充色、字体等外观的格式规则"
+      },
+      {
+        "key": "C",
+        "text": "Excel 中限制单元格可输入内容范围、类型或弹出提示的规则，也被称为数据验证"
+      },
+      {
+        "key": "D",
+        "text": "Excel 中固定部分行或列，使其在滚动查看工作表其余部分时始终可见的视图功能"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“绝对引用”指的是：Excel 公式中在列标或行号前加 $ 的引用方式，复制公式时被锁定的部分不会改变。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "绝对引用",
+      "电子表格（Excel 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“绝对引用”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-547",
+    "subject": "computer",
+    "chapter": "电子表格（Excel 2016）",
+    "knowledgePoint": "绝对引用",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "绝对引用是指：Excel 公式中在列标或行号前加 $ 的引用方式，复制公式时被锁定的部分不会改变。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“绝对引用”指的是：Excel 公式中在列标或行号前加 $ 的引用方式，复制公式时被锁定的部分不会改变。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "绝对引用",
+      "电子表格（Excel 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“绝对引用”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-548",
+    "subject": "computer",
+    "chapter": "电子表格（Excel 2016）",
+    "knowledgePoint": "条件格式",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“条件格式”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Excel 根据单元格当前数值自动改变填充色、字体等外观的格式规则"
+      },
+      {
+        "key": "B",
+        "text": "Excel 中限制单元格可输入内容范围、类型或弹出提示的规则，也被称为数据验证"
+      },
+      {
+        "key": "C",
+        "text": "Excel 中固定部分行或列，使其在滚动查看工作表其余部分时始终可见的视图功能"
+      },
+      {
+        "key": "D",
+        "text": "Excel 中通过拖放字段对大量数据快速汇总、分类和交叉分析的交互式表格"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“条件格式”指的是：Excel 根据单元格当前数值自动改变填充色、字体等外观的格式规则。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "条件格式",
+      "电子表格（Excel 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“条件格式”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-549",
+    "subject": "computer",
+    "chapter": "电子表格（Excel 2016）",
+    "knowledgePoint": "条件格式",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "条件格式是指：Excel 中限制单元格可输入内容范围、类型或弹出提示的规则，也被称为数据验证。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“条件格式”指的是：Excel 根据单元格当前数值自动改变填充色、字体等外观的格式规则。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“数据有效性”的定义安到了“条件格式”上；正确表述应为：条件格式是指Excel 根据单元格当前数值自动改变填充色、字体等外观的格式规则。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "条件格式",
+      "电子表格（Excel 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“条件格式”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-550",
+    "subject": "computer",
+    "chapter": "电子表格（Excel 2016）",
+    "knowledgePoint": "数据有效性",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“数据有效性”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Excel 中限制单元格可输入内容范围、类型或弹出提示的规则，也被称为数据验证"
+      },
+      {
+        "key": "B",
+        "text": "Excel 中固定部分行或列，使其在滚动查看工作表其余部分时始终可见的视图功能"
+      },
+      {
+        "key": "C",
+        "text": "Excel 中通过拖放字段对大量数据快速汇总、分类和交叉分析的交互式表格"
+      },
+      {
+        "key": "D",
+        "text": "Excel 公式中在列标或行号前加 $ 的引用方式，复制公式时被锁定的部分不会改变"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“数据有效性”指的是：Excel 中限制单元格可输入内容范围、类型或弹出提示的规则，也被称为数据验证。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "数据有效性",
+      "电子表格（Excel 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“数据有效性”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-551",
+    "subject": "computer",
+    "chapter": "电子表格（Excel 2016）",
+    "knowledgePoint": "数据有效性",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "数据有效性是指：Excel 中限制单元格可输入内容范围、类型或弹出提示的规则，也被称为数据验证。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“数据有效性”指的是：Excel 中限制单元格可输入内容范围、类型或弹出提示的规则，也被称为数据验证。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "数据有效性",
+      "电子表格（Excel 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“数据有效性”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-552",
+    "subject": "computer",
+    "chapter": "电子表格（Excel 2016）",
+    "knowledgePoint": "冻结窗格",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“冻结窗格”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Excel 中固定部分行或列，使其在滚动查看工作表其余部分时始终可见的视图功能"
+      },
+      {
+        "key": "B",
+        "text": "Excel 中通过拖放字段对大量数据快速汇总、分类和交叉分析的交互式表格"
+      },
+      {
+        "key": "C",
+        "text": "Excel 公式中在列标或行号前加 $ 的引用方式，复制公式时被锁定的部分不会改变"
+      },
+      {
+        "key": "D",
+        "text": "Excel 根据单元格当前数值自动改变填充色、字体等外观的格式规则"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“冻结窗格”指的是：Excel 中固定部分行或列，使其在滚动查看工作表其余部分时始终可见的视图功能。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "冻结窗格",
+      "电子表格（Excel 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“冻结窗格”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-553",
+    "subject": "computer",
+    "chapter": "电子表格（Excel 2016）",
+    "knowledgePoint": "冻结窗格",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "冻结窗格是指：Excel 中通过拖放字段对大量数据快速汇总、分类和交叉分析的交互式表格。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“冻结窗格”指的是：Excel 中固定部分行或列，使其在滚动查看工作表其余部分时始终可见的视图功能。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“透视表”的定义安到了“冻结窗格”上；正确表述应为：冻结窗格是指Excel 中固定部分行或列，使其在滚动查看工作表其余部分时始终可见的视图功能。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "冻结窗格",
+      "电子表格（Excel 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“冻结窗格”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-554",
+    "subject": "computer",
+    "chapter": "电子表格（Excel 2016）",
+    "knowledgePoint": "透视表",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“透视表”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Excel 中通过拖放字段对大量数据快速汇总、分类和交叉分析的交互式表格"
+      },
+      {
+        "key": "B",
+        "text": "Excel 公式中在列标或行号前加 $ 的引用方式，复制公式时被锁定的部分不会改变"
+      },
+      {
+        "key": "C",
+        "text": "Excel 根据单元格当前数值自动改变填充色、字体等外观的格式规则"
+      },
+      {
+        "key": "D",
+        "text": "Excel 中限制单元格可输入内容范围、类型或弹出提示的规则，也被称为数据验证"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“透视表”指的是：Excel 中通过拖放字段对大量数据快速汇总、分类和交叉分析的交互式表格。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "透视表",
+      "电子表格（Excel 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“透视表”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-555",
+    "subject": "computer",
+    "chapter": "电子表格（Excel 2016）",
+    "knowledgePoint": "透视表",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "透视表是指：Excel 中通过拖放字段对大量数据快速汇总、分类和交叉分析的交互式表格。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“透视表”指的是：Excel 中通过拖放字段对大量数据快速汇总、分类和交叉分析的交互式表格。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "透视表",
+      "电子表格（Excel 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“透视表”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-556",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "幻灯片母版",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“幻灯片母版”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "PowerPoint 中统一控制版式、字体、背景和占位符格式的页面，修改后可应用配套版式"
+      },
+      {
+        "key": "B",
+        "text": "演示文稿中相邻两张幻灯片之间转换时播放的效果，可以设置速度与声音"
+      },
+      {
+        "key": "C",
+        "text": "给同一张幻灯片中的文字、图片等对象设置的出现、退出或强调方式"
+      },
+      {
+        "key": "D",
+        "text": "PowerPoint 中记录演讲者每张幻灯片停留时间，并可在放映时按该时间自动换片的功能"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“幻灯片母版”指的是：PowerPoint 中统一控制版式、字体、背景和占位符格式的页面，修改后可应用配套版式。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "幻灯片母版",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“幻灯片母版”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-557",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "幻灯片母版",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "幻灯片母版是指：PowerPoint 中统一控制版式、字体、背景和占位符格式的页面，修改后可应用配套版式。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“幻灯片母版”指的是：PowerPoint 中统一控制版式、字体、背景和占位符格式的页面，修改后可应用配套版式。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "幻灯片母版",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“幻灯片母版”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-558",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "切换效果",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“切换效果”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "演示文稿中相邻两张幻灯片之间转换时播放的效果，可以设置速度与声音"
+      },
+      {
+        "key": "B",
+        "text": "给同一张幻灯片中的文字、图片等对象设置的出现、退出或强调方式"
+      },
+      {
+        "key": "C",
+        "text": "PowerPoint 中记录演讲者每张幻灯片停留时间，并可在放映时按该时间自动换片的功能"
+      },
+      {
+        "key": "D",
+        "text": "PowerPoint 中把不想在本次放映中显示的幻灯片设为不播放，但仍保留在文件中的状态"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“切换效果”指的是：演示文稿中相邻两张幻灯片之间转换时播放的效果，可以设置速度与声音。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "切换效果",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“切换效果”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-559",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "切换效果",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "切换效果是指：给同一张幻灯片中的文字、图片等对象设置的出现、退出或强调方式。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“切换效果”指的是：演示文稿中相邻两张幻灯片之间转换时播放的效果，可以设置速度与声音。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“动画效果”的定义安到了“切换效果”上；正确表述应为：切换效果是指演示文稿中相邻两张幻灯片之间转换时播放的效果，可以设置速度与声音。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "切换效果",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“切换效果”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-560",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "动画效果",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“动画效果”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "给同一张幻灯片中的文字、图片等对象设置的出现、退出或强调方式"
+      },
+      {
+        "key": "B",
+        "text": "PowerPoint 中记录演讲者每张幻灯片停留时间，并可在放映时按该时间自动换片的功能"
+      },
+      {
+        "key": "C",
+        "text": "PowerPoint 中把不想在本次放映中显示的幻灯片设为不播放，但仍保留在文件中的状态"
+      },
+      {
+        "key": "D",
+        "text": "PowerPoint 中供演讲者观看的附加页面，用来填写提示词、讲授要点或讲解稿，不会在正常放映时显示"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“动画效果”指的是：给同一张幻灯片中的文字、图片等对象设置的出现、退出或强调方式。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "动画效果",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“动画效果”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-561",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "动画效果",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "动画效果是指：给同一张幻灯片中的文字、图片等对象设置的出现、退出或强调方式。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“动画效果”指的是：给同一张幻灯片中的文字、图片等对象设置的出现、退出或强调方式。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "动画效果",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“动画效果”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-562",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "排练计时",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“排练计时”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "PowerPoint 中记录演讲者每张幻灯片停留时间，并可在放映时按该时间自动换片的功能"
+      },
+      {
+        "key": "B",
+        "text": "PowerPoint 中把不想在本次放映中显示的幻灯片设为不播放，但仍保留在文件中的状态"
+      },
+      {
+        "key": "C",
+        "text": "PowerPoint 中供演讲者观看的附加页面，用来填写提示词、讲授要点或讲解稿，不会在正常放映时显示"
+      },
+      {
+        "key": "D",
+        "text": "PowerPoint 中点击文字、形状或图片即可跳转到另一张幻灯片、文件或网址的交互链接"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“排练计时”指的是：PowerPoint 中记录演讲者每张幻灯片停留时间，并可在放映时按该时间自动换片的功能。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "排练计时",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“排练计时”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-563",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "排练计时",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "排练计时是指：PowerPoint 中把不想在本次放映中显示的幻灯片设为不播放，但仍保留在文件中的状态。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“排练计时”指的是：PowerPoint 中记录演讲者每张幻灯片停留时间，并可在放映时按该时间自动换片的功能。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“隐藏幻灯片”的定义安到了“排练计时”上；正确表述应为：排练计时是指PowerPoint 中记录演讲者每张幻灯片停留时间，并可在放映时按该时间自动换片的功能。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "排练计时",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“排练计时”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-564",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "隐藏幻灯片",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“隐藏幻灯片”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "PowerPoint 中把不想在本次放映中显示的幻灯片设为不播放，但仍保留在文件中的状态"
+      },
+      {
+        "key": "B",
+        "text": "PowerPoint 中供演讲者观看的附加页面，用来填写提示词、讲授要点或讲解稿，不会在正常放映时显示"
+      },
+      {
+        "key": "C",
+        "text": "PowerPoint 中点击文字、形状或图片即可跳转到另一张幻灯片、文件或网址的交互链接"
+      },
+      {
+        "key": "D",
+        "text": "PowerPoint 中用于快速创建流程图、层次图和关系图等图形化信息结构的工具"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“隐藏幻灯片”指的是：PowerPoint 中把不想在本次放映中显示的幻灯片设为不播放，但仍保留在文件中的状态。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "隐藏幻灯片",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“隐藏幻灯片”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-565",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "隐藏幻灯片",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "隐藏幻灯片是指：PowerPoint 中把不想在本次放映中显示的幻灯片设为不播放，但仍保留在文件中的状态。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“隐藏幻灯片”指的是：PowerPoint 中把不想在本次放映中显示的幻灯片设为不播放，但仍保留在文件中的状态。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "隐藏幻灯片",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“隐藏幻灯片”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-566",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "备注页",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“备注页”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "PowerPoint 中供演讲者观看的附加页面，用来填写提示词、讲授要点或讲解稿，不会在正常放映时显示"
+      },
+      {
+        "key": "B",
+        "text": "PowerPoint 中点击文字、形状或图片即可跳转到另一张幻灯片、文件或网址的交互链接"
+      },
+      {
+        "key": "C",
+        "text": "PowerPoint 中用于快速创建流程图、层次图和关系图等图形化信息结构的工具"
+      },
+      {
+        "key": "D",
+        "text": "PowerPoint 中以缩略图方式显示所有幻灯片的视图，便于排列顺序和查看整体结构"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“备注页”指的是：PowerPoint 中供演讲者观看的附加页面，用来填写提示词、讲授要点或讲解稿，不会在正常放映时显示。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "备注页",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“备注页”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-567",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "备注页",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "备注页是指：PowerPoint 中点击文字、形状或图片即可跳转到另一张幻灯片、文件或网址的交互链接。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“备注页”指的是：PowerPoint 中供演讲者观看的附加页面，用来填写提示词、讲授要点或讲解稿，不会在正常放映时显示。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“超链接”的定义安到了“备注页”上；正确表述应为：备注页是指PowerPoint 中供演讲者观看的附加页面，用来填写提示词、讲授要点或讲解稿，不会在正常放映时显示。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "备注页",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“备注页”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-568",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "超链接",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“超链接”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "PowerPoint 中点击文字、形状或图片即可跳转到另一张幻灯片、文件或网址的交互链接"
+      },
+      {
+        "key": "B",
+        "text": "PowerPoint 中用于快速创建流程图、层次图和关系图等图形化信息结构的工具"
+      },
+      {
+        "key": "C",
+        "text": "PowerPoint 中以缩略图方式显示所有幻灯片的视图，便于排列顺序和查看整体结构"
+      },
+      {
+        "key": "D",
+        "text": "PowerPoint 中一套包含配色、字体和效果设计，可统一应用到整份演示文稿的格式方案"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“超链接”指的是：PowerPoint 中点击文字、形状或图片即可跳转到另一张幻灯片、文件或网址的交互链接。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "超链接",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“超链接”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-569",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "超链接",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "超链接是指：PowerPoint 中点击文字、形状或图片即可跳转到另一张幻灯片、文件或网址的交互链接。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“超链接”指的是：PowerPoint 中点击文字、形状或图片即可跳转到另一张幻灯片、文件或网址的交互链接。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "超链接",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“超链接”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-570",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "SmartArt",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“SmartArt”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "PowerPoint 中用于快速创建流程图、层次图和关系图等图形化信息结构的工具"
+      },
+      {
+        "key": "B",
+        "text": "PowerPoint 中以缩略图方式显示所有幻灯片的视图，便于排列顺序和查看整体结构"
+      },
+      {
+        "key": "C",
+        "text": "PowerPoint 中一套包含配色、字体和效果设计，可统一应用到整份演示文稿的格式方案"
+      },
+      {
+        "key": "D",
+        "text": "PowerPoint 中统一控制版式、字体、背景和占位符格式的页面，修改后可应用配套版式"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“SmartArt”指的是：PowerPoint 中用于快速创建流程图、层次图和关系图等图形化信息结构的工具。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "SmartArt",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“SmartArt”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-571",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "SmartArt",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "SmartArt是指：PowerPoint 中以缩略图方式显示所有幻灯片的视图，便于排列顺序和查看整体结构。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“SmartArt”指的是：PowerPoint 中用于快速创建流程图、层次图和关系图等图形化信息结构的工具。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“幻灯片浏览视图”的定义安到了“SmartArt”上；正确表述应为：SmartArt是指PowerPoint 中用于快速创建流程图、层次图和关系图等图形化信息结构的工具。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "SmartArt",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“SmartArt”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-572",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "幻灯片浏览视图",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“幻灯片浏览视图”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "PowerPoint 中以缩略图方式显示所有幻灯片的视图，便于排列顺序和查看整体结构"
+      },
+      {
+        "key": "B",
+        "text": "PowerPoint 中一套包含配色、字体和效果设计，可统一应用到整份演示文稿的格式方案"
+      },
+      {
+        "key": "C",
+        "text": "PowerPoint 中统一控制版式、字体、背景和占位符格式的页面，修改后可应用配套版式"
+      },
+      {
+        "key": "D",
+        "text": "演示文稿中相邻两张幻灯片之间转换时播放的效果，可以设置速度与声音"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“幻灯片浏览视图”指的是：PowerPoint 中以缩略图方式显示所有幻灯片的视图，便于排列顺序和查看整体结构。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "幻灯片浏览视图",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“幻灯片浏览视图”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-573",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "幻灯片浏览视图",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "幻灯片浏览视图是指：PowerPoint 中以缩略图方式显示所有幻灯片的视图，便于排列顺序和查看整体结构。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“幻灯片浏览视图”指的是：PowerPoint 中以缩略图方式显示所有幻灯片的视图，便于排列顺序和查看整体结构。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "幻灯片浏览视图",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“幻灯片浏览视图”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-574",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "主题",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“主题”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "PowerPoint 中一套包含配色、字体和效果设计，可统一应用到整份演示文稿的格式方案"
+      },
+      {
+        "key": "B",
+        "text": "PowerPoint 中统一控制版式、字体、背景和占位符格式的页面，修改后可应用配套版式"
+      },
+      {
+        "key": "C",
+        "text": "演示文稿中相邻两张幻灯片之间转换时播放的效果，可以设置速度与声音"
+      },
+      {
+        "key": "D",
+        "text": "给同一张幻灯片中的文字、图片等对象设置的出现、退出或强调方式"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“主题”指的是：PowerPoint 中一套包含配色、字体和效果设计，可统一应用到整份演示文稿的格式方案。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "主题",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "先用自己的话说出“主题”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-575",
+    "subject": "computer",
+    "chapter": "演示文稿（PowerPoint 2016）",
+    "knowledgePoint": "主题",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "主题是指：PowerPoint 中统一控制版式、字体、背景和占位符格式的页面，修改后可应用配套版式。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“主题”指的是：PowerPoint 中一套包含配色、字体和效果设计，可统一应用到整份演示文稿的格式方案。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“幻灯片母版”的定义安到了“主题”上；正确表述应为：主题是指PowerPoint 中一套包含配色、字体和效果设计，可统一应用到整份演示文稿的格式方案。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "主题",
+      "演示文稿（PowerPoint 2016）"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“主题”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-576",
+    "subject": "computer",
+    "chapter": "数据库技术",
+    "knowledgePoint": "主键",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“主键”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "数据库表中用于唯一标识每一行记录的字段或字段组合，不能为 NULL，且取值不能重复"
+      },
+      {
+        "key": "B",
+        "text": "数据库表中引用另一张表主键的字段，用于建立表间关系并维护参照完整性"
+      },
+      {
+        "key": "C",
+        "text": "数据库中有名称的虚拟表，其内容由一条查询语句定义，可以简化复杂查询并控制访问范围"
+      },
+      {
+        "key": "D",
+        "text": "数据库中为加速查询而建立的数据结构，可以减少全表扫描，但会增加存储空间和写入维护开销"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“主键”指的是：数据库表中用于唯一标识每一行记录的字段或字段组合，不能为 NULL，且取值不能重复。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "主键",
+      "数据库技术"
+    ],
+    "correctionAdvice": "先用自己的话说出“主键”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-577",
+    "subject": "computer",
+    "chapter": "数据库技术",
+    "knowledgePoint": "主键",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "主键是指：数据库表中用于唯一标识每一行记录的字段或字段组合，不能为 NULL，且取值不能重复。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“主键”指的是：数据库表中用于唯一标识每一行记录的字段或字段组合，不能为 NULL，且取值不能重复。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "主键",
+      "数据库技术"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“主键”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-578",
+    "subject": "computer",
+    "chapter": "数据库技术",
+    "knowledgePoint": "外键",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“外键”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "数据库表中引用另一张表主键的字段，用于建立表间关系并维护参照完整性"
+      },
+      {
+        "key": "B",
+        "text": "数据库中有名称的虚拟表，其内容由一条查询语句定义，可以简化复杂查询并控制访问范围"
+      },
+      {
+        "key": "C",
+        "text": "数据库中为加速查询而建立的数据结构，可以减少全表扫描，但会增加存储空间和写入维护开销"
+      },
+      {
+        "key": "D",
+        "text": "数据库中一组不可分割的逻辑操作，要么全部成功提交，要么在失败时全部回滚"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“外键”指的是：数据库表中引用另一张表主键的字段，用于建立表间关系并维护参照完整性。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "外键",
+      "数据库技术"
+    ],
+    "correctionAdvice": "先用自己的话说出“外键”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-579",
+    "subject": "computer",
+    "chapter": "数据库技术",
+    "knowledgePoint": "外键",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "外键是指：数据库中有名称的虚拟表，其内容由一条查询语句定义，可以简化复杂查询并控制访问范围。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“外键”指的是：数据库表中引用另一张表主键的字段，用于建立表间关系并维护参照完整性。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“视图”的定义安到了“外键”上；正确表述应为：外键是指数据库表中引用另一张表主键的字段，用于建立表间关系并维护参照完整性。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "外键",
+      "数据库技术"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“外键”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-580",
+    "subject": "computer",
+    "chapter": "数据库技术",
+    "knowledgePoint": "视图",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“视图”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "数据库中有名称的虚拟表，其内容由一条查询语句定义，可以简化复杂查询并控制访问范围"
+      },
+      {
+        "key": "B",
+        "text": "数据库中为加速查询而建立的数据结构，可以减少全表扫描，但会增加存储空间和写入维护开销"
+      },
+      {
+        "key": "C",
+        "text": "数据库中一组不可分割的逻辑操作，要么全部成功提交，要么在失败时全部回滚"
+      },
+      {
+        "key": "D",
+        "text": "数据库表中用于唯一标识每一行记录的字段或字段组合，不能为 NULL，且取值不能重复"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“视图”指的是：数据库中有名称的虚拟表，其内容由一条查询语句定义，可以简化复杂查询并控制访问范围。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "视图",
+      "数据库技术"
+    ],
+    "correctionAdvice": "先用自己的话说出“视图”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-581",
+    "subject": "computer",
+    "chapter": "数据库技术",
+    "knowledgePoint": "视图",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "视图是指：数据库中有名称的虚拟表，其内容由一条查询语句定义，可以简化复杂查询并控制访问范围。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“视图”指的是：数据库中有名称的虚拟表，其内容由一条查询语句定义，可以简化复杂查询并控制访问范围。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "视图",
+      "数据库技术"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“视图”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-582",
+    "subject": "computer",
+    "chapter": "数据库技术",
+    "knowledgePoint": "索引",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“索引”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "数据库中为加速查询而建立的数据结构，可以减少全表扫描，但会增加存储空间和写入维护开销"
+      },
+      {
+        "key": "B",
+        "text": "数据库中一组不可分割的逻辑操作，要么全部成功提交，要么在失败时全部回滚"
+      },
+      {
+        "key": "C",
+        "text": "数据库表中用于唯一标识每一行记录的字段或字段组合，不能为 NULL，且取值不能重复"
+      },
+      {
+        "key": "D",
+        "text": "数据库表中引用另一张表主键的字段，用于建立表间关系并维护参照完整性"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“索引”指的是：数据库中为加速查询而建立的数据结构，可以减少全表扫描，但会增加存储空间和写入维护开销。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "索引",
+      "数据库技术"
+    ],
+    "correctionAdvice": "先用自己的话说出“索引”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-583",
+    "subject": "computer",
+    "chapter": "数据库技术",
+    "knowledgePoint": "索引",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "索引是指：数据库中一组不可分割的逻辑操作，要么全部成功提交，要么在失败时全部回滚。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“索引”指的是：数据库中为加速查询而建立的数据结构，可以减少全表扫描，但会增加存储空间和写入维护开销。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“事务”的定义安到了“索引”上；正确表述应为：索引是指数据库中为加速查询而建立的数据结构，可以减少全表扫描，但会增加存储空间和写入维护开销。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "索引",
+      "数据库技术"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“索引”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-584",
+    "subject": "computer",
+    "chapter": "数据库技术",
+    "knowledgePoint": "事务",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“事务”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "数据库中一组不可分割的逻辑操作，要么全部成功提交，要么在失败时全部回滚"
+      },
+      {
+        "key": "B",
+        "text": "数据库表中用于唯一标识每一行记录的字段或字段组合，不能为 NULL，且取值不能重复"
+      },
+      {
+        "key": "C",
+        "text": "数据库表中引用另一张表主键的字段，用于建立表间关系并维护参照完整性"
+      },
+      {
+        "key": "D",
+        "text": "数据库中有名称的虚拟表，其内容由一条查询语句定义，可以简化复杂查询并控制访问范围"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“事务”指的是：数据库中一组不可分割的逻辑操作，要么全部成功提交，要么在失败时全部回滚。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "事务",
+      "数据库技术"
+    ],
+    "correctionAdvice": "先用自己的话说出“事务”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-585",
+    "subject": "computer",
+    "chapter": "数据库技术",
+    "knowledgePoint": "事务",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "事务是指：数据库中一组不可分割的逻辑操作，要么全部成功提交，要么在失败时全部回滚。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“事务”指的是：数据库中一组不可分割的逻辑操作，要么全部成功提交，要么在失败时全部回滚。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "事务",
+      "数据库技术"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“事务”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-586",
+    "subject": "computer",
+    "chapter": "计算机网络与信息检索",
+    "knowledgePoint": "DNS",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“DNS”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "把便于记忆的域名解析为对应的 IP 地址的互联网服务"
+      },
+      {
+        "key": "B",
+        "text": "为联网设备自动分配 IP 地址、子网掩码和默认网关等网络参数的协议"
+      },
+      {
+        "key": "C",
+        "text": "把局域网内部私有地址转换为公网地址进行通信的技术，可以缓解 IPv4 地址不足"
+      },
+      {
+        "key": "D",
+        "text": "用来区分 IP 地址中网络部分和主机部分的 32 位二进制数"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“DNS”指的是：把便于记忆的域名解析为对应的 IP 地址的互联网服务。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "DNS",
+      "计算机网络与信息检索"
+    ],
+    "correctionAdvice": "先用自己的话说出“DNS”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-587",
+    "subject": "computer",
+    "chapter": "计算机网络与信息检索",
+    "knowledgePoint": "DNS",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "DNS是指：把便于记忆的域名解析为对应的 IP 地址的互联网服务。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“DNS”指的是：把便于记忆的域名解析为对应的 IP 地址的互联网服务。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "DNS",
+      "计算机网络与信息检索"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“DNS”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-588",
+    "subject": "computer",
+    "chapter": "计算机网络与信息检索",
+    "knowledgePoint": "DHCP",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“DHCP”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "为联网设备自动分配 IP 地址、子网掩码和默认网关等网络参数的协议"
+      },
+      {
+        "key": "B",
+        "text": "把局域网内部私有地址转换为公网地址进行通信的技术，可以缓解 IPv4 地址不足"
+      },
+      {
+        "key": "C",
+        "text": "用来区分 IP 地址中网络部分和主机部分的 32 位二进制数"
+      },
+      {
+        "key": "D",
+        "text": "连接不同网络并根据 IP 地址为数据包选择转发路径的网络设备"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“DHCP”指的是：为联网设备自动分配 IP 地址、子网掩码和默认网关等网络参数的协议。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "DHCP",
+      "计算机网络与信息检索"
+    ],
+    "correctionAdvice": "先用自己的话说出“DHCP”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-589",
+    "subject": "computer",
+    "chapter": "计算机网络与信息检索",
+    "knowledgePoint": "DHCP",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "DHCP是指：把局域网内部私有地址转换为公网地址进行通信的技术，可以缓解 IPv4 地址不足。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“DHCP”指的是：为联网设备自动分配 IP 地址、子网掩码和默认网关等网络参数的协议。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“NAT”的定义安到了“DHCP”上；正确表述应为：DHCP是指为联网设备自动分配 IP 地址、子网掩码和默认网关等网络参数的协议。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "DHCP",
+      "计算机网络与信息检索"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“DHCP”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-590",
+    "subject": "computer",
+    "chapter": "计算机网络与信息检索",
+    "knowledgePoint": "NAT",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“NAT”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "把局域网内部私有地址转换为公网地址进行通信的技术，可以缓解 IPv4 地址不足"
+      },
+      {
+        "key": "B",
+        "text": "用来区分 IP 地址中网络部分和主机部分的 32 位二进制数"
+      },
+      {
+        "key": "C",
+        "text": "连接不同网络并根据 IP 地址为数据包选择转发路径的网络设备"
+      },
+      {
+        "key": "D",
+        "text": "把便于记忆的域名解析为对应的 IP 地址的互联网服务"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“NAT”指的是：把局域网内部私有地址转换为公网地址进行通信的技术，可以缓解 IPv4 地址不足。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "NAT",
+      "计算机网络与信息检索"
+    ],
+    "correctionAdvice": "先用自己的话说出“NAT”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-591",
+    "subject": "computer",
+    "chapter": "计算机网络与信息检索",
+    "knowledgePoint": "NAT",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "NAT是指：把局域网内部私有地址转换为公网地址进行通信的技术，可以缓解 IPv4 地址不足。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“NAT”指的是：把局域网内部私有地址转换为公网地址进行通信的技术，可以缓解 IPv4 地址不足。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "NAT",
+      "计算机网络与信息检索"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“NAT”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-592",
+    "subject": "computer",
+    "chapter": "计算机网络与信息检索",
+    "knowledgePoint": "子网掩码",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“子网掩码”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "用来区分 IP 地址中网络部分和主机部分的 32 位二进制数"
+      },
+      {
+        "key": "B",
+        "text": "连接不同网络并根据 IP 地址为数据包选择转发路径的网络设备"
+      },
+      {
+        "key": "C",
+        "text": "把便于记忆的域名解析为对应的 IP 地址的互联网服务"
+      },
+      {
+        "key": "D",
+        "text": "为联网设备自动分配 IP 地址、子网掩码和默认网关等网络参数的协议"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“子网掩码”指的是：用来区分 IP 地址中网络部分和主机部分的 32 位二进制数。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "子网掩码",
+      "计算机网络与信息检索"
+    ],
+    "correctionAdvice": "先用自己的话说出“子网掩码”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-593",
+    "subject": "computer",
+    "chapter": "计算机网络与信息检索",
+    "knowledgePoint": "子网掩码",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "子网掩码是指：连接不同网络并根据 IP 地址为数据包选择转发路径的网络设备。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“子网掩码”指的是：用来区分 IP 地址中网络部分和主机部分的 32 位二进制数。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“路由器”的定义安到了“子网掩码”上；正确表述应为：子网掩码是指用来区分 IP 地址中网络部分和主机部分的 32 位二进制数。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "子网掩码",
+      "计算机网络与信息检索"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“子网掩码”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-594",
+    "subject": "computer",
+    "chapter": "计算机网络与信息检索",
+    "knowledgePoint": "路由器",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“路由器”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "连接不同网络并根据 IP 地址为数据包选择转发路径的网络设备"
+      },
+      {
+        "key": "B",
+        "text": "把便于记忆的域名解析为对应的 IP 地址的互联网服务"
+      },
+      {
+        "key": "C",
+        "text": "为联网设备自动分配 IP 地址、子网掩码和默认网关等网络参数的协议"
+      },
+      {
+        "key": "D",
+        "text": "把局域网内部私有地址转换为公网地址进行通信的技术，可以缓解 IPv4 地址不足"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“路由器”指的是：连接不同网络并根据 IP 地址为数据包选择转发路径的网络设备。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "路由器",
+      "计算机网络与信息检索"
+    ],
+    "correctionAdvice": "先用自己的话说出“路由器”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-595",
+    "subject": "computer",
+    "chapter": "计算机网络与信息检索",
+    "knowledgePoint": "路由器",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "路由器是指：连接不同网络并根据 IP 地址为数据包选择转发路径的网络设备。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“路由器”指的是：连接不同网络并根据 IP 地址为数据包选择转发路径的网络设备。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "路由器",
+      "计算机网络与信息检索"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“路由器”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-596",
+    "subject": "computer",
+    "chapter": "信息安全与社会责任",
+    "knowledgePoint": "社会工程学",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“社会工程学”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "通过冒充、诱导、恐吓等心理手段让别人泄露信息或执行操作，而不是主要依靠技术漏洞的攻击方法"
+      },
+      {
+        "key": "B",
+        "text": "位于内部网络与外部网络之间，按照安全规则检查和过滤进出流量的软硬件系统"
+      },
+      {
+        "key": "C",
+        "text": "在用户名和密码之外再要求提供短信验证码、动态口令或指纹等第二类凭证的身份验证方式"
+      },
+      {
+        "key": "D",
+        "text": "加密或锁定用户文件与系统并索要赎金的恶意软件，例如攻击后要求支付解密的蠕虫或木马"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“社会工程学”指的是：通过冒充、诱导、恐吓等心理手段让别人泄露信息或执行操作，而不是主要依靠技术漏洞的攻击方法。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "社会工程学",
+      "信息安全与社会责任"
+    ],
+    "correctionAdvice": "先用自己的话说出“社会工程学”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-597",
+    "subject": "computer",
+    "chapter": "信息安全与社会责任",
+    "knowledgePoint": "社会工程学",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "社会工程学是指：通过冒充、诱导、恐吓等心理手段让别人泄露信息或执行操作，而不是主要依靠技术漏洞的攻击方法。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“社会工程学”指的是：通过冒充、诱导、恐吓等心理手段让别人泄露信息或执行操作，而不是主要依靠技术漏洞的攻击方法。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "社会工程学",
+      "信息安全与社会责任"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“社会工程学”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-598",
+    "subject": "computer",
+    "chapter": "信息安全与社会责任",
+    "knowledgePoint": "防火墙",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“防火墙”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "位于内部网络与外部网络之间，按照安全规则检查和过滤进出流量的软硬件系统"
+      },
+      {
+        "key": "B",
+        "text": "在用户名和密码之外再要求提供短信验证码、动态口令或指纹等第二类凭证的身份验证方式"
+      },
+      {
+        "key": "C",
+        "text": "加密或锁定用户文件与系统并索要赎金的恶意软件，例如攻击后要求支付解密的蠕虫或木马"
+      },
+      {
+        "key": "D",
+        "text": "只授予用户或程序完成当前任务所需的最低限度权限，以减少误操作和攻击面的安全原则"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“防火墙”指的是：位于内部网络与外部网络之间，按照安全规则检查和过滤进出流量的软硬件系统。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "防火墙",
+      "信息安全与社会责任"
+    ],
+    "correctionAdvice": "先用自己的话说出“防火墙”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-599",
+    "subject": "computer",
+    "chapter": "信息安全与社会责任",
+    "knowledgePoint": "防火墙",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "防火墙是指：在用户名和密码之外再要求提供短信验证码、动态口令或指纹等第二类凭证的身份验证方式。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“防火墙”指的是：位于内部网络与外部网络之间，按照安全规则检查和过滤进出流量的软硬件系统。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“双因素认证”的定义安到了“防火墙”上；正确表述应为：防火墙是指位于内部网络与外部网络之间，按照安全规则检查和过滤进出流量的软硬件系统。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "防火墙",
+      "信息安全与社会责任"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“防火墙”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-600",
+    "subject": "computer",
+    "chapter": "信息安全与社会责任",
+    "knowledgePoint": "双因素认证",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“双因素认证”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "在用户名和密码之外再要求提供短信验证码、动态口令或指纹等第二类凭证的身份验证方式"
+      },
+      {
+        "key": "B",
+        "text": "加密或锁定用户文件与系统并索要赎金的恶意软件，例如攻击后要求支付解密的蠕虫或木马"
+      },
+      {
+        "key": "C",
+        "text": "只授予用户或程序完成当前任务所需的最低限度权限，以减少误操作和攻击面的安全原则"
+      },
+      {
+        "key": "D",
+        "text": "通过冒充、诱导、恐吓等心理手段让别人泄露信息或执行操作，而不是主要依靠技术漏洞的攻击方法"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“双因素认证”指的是：在用户名和密码之外再要求提供短信验证码、动态口令或指纹等第二类凭证的身份验证方式。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "双因素认证",
+      "信息安全与社会责任"
+    ],
+    "correctionAdvice": "先用自己的话说出“双因素认证”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-601",
+    "subject": "computer",
+    "chapter": "信息安全与社会责任",
+    "knowledgePoint": "双因素认证",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "双因素认证是指：在用户名和密码之外再要求提供短信验证码、动态口令或指纹等第二类凭证的身份验证方式。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“双因素认证”指的是：在用户名和密码之外再要求提供短信验证码、动态口令或指纹等第二类凭证的身份验证方式。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "双因素认证",
+      "信息安全与社会责任"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“双因素认证”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-602",
+    "subject": "computer",
+    "chapter": "信息安全与社会责任",
+    "knowledgePoint": "勒索软件",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“勒索软件”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "加密或锁定用户文件与系统并索要赎金的恶意软件，例如攻击后要求支付解密的蠕虫或木马"
+      },
+      {
+        "key": "B",
+        "text": "只授予用户或程序完成当前任务所需的最低限度权限，以减少误操作和攻击面的安全原则"
+      },
+      {
+        "key": "C",
+        "text": "通过冒充、诱导、恐吓等心理手段让别人泄露信息或执行操作，而不是主要依靠技术漏洞的攻击方法"
+      },
+      {
+        "key": "D",
+        "text": "位于内部网络与外部网络之间，按照安全规则检查和过滤进出流量的软硬件系统"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“勒索软件”指的是：加密或锁定用户文件与系统并索要赎金的恶意软件，例如攻击后要求支付解密的蠕虫或木马。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "勒索软件",
+      "信息安全与社会责任"
+    ],
+    "correctionAdvice": "先用自己的话说出“勒索软件”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-603",
+    "subject": "computer",
+    "chapter": "信息安全与社会责任",
+    "knowledgePoint": "勒索软件",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "勒索软件是指：只授予用户或程序完成当前任务所需的最低限度权限，以减少误操作和攻击面的安全原则。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“勒索软件”指的是：加密或锁定用户文件与系统并索要赎金的恶意软件，例如攻击后要求支付解密的蠕虫或木马。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“最小权限原则”的定义安到了“勒索软件”上；正确表述应为：勒索软件是指加密或锁定用户文件与系统并索要赎金的恶意软件，例如攻击后要求支付解密的蠕虫或木马。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "勒索软件",
+      "信息安全与社会责任"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“勒索软件”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-604",
+    "subject": "computer",
+    "chapter": "信息安全与社会责任",
+    "knowledgePoint": "最小权限原则",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“最小权限原则”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "只授予用户或程序完成当前任务所需的最低限度权限，以减少误操作和攻击面的安全原则"
+      },
+      {
+        "key": "B",
+        "text": "通过冒充、诱导、恐吓等心理手段让别人泄露信息或执行操作，而不是主要依靠技术漏洞的攻击方法"
+      },
+      {
+        "key": "C",
+        "text": "位于内部网络与外部网络之间，按照安全规则检查和过滤进出流量的软硬件系统"
+      },
+      {
+        "key": "D",
+        "text": "在用户名和密码之外再要求提供短信验证码、动态口令或指纹等第二类凭证的身份验证方式"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“最小权限原则”指的是：只授予用户或程序完成当前任务所需的最低限度权限，以减少误操作和攻击面的安全原则。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "最小权限原则",
+      "信息安全与社会责任"
+    ],
+    "correctionAdvice": "先用自己的话说出“最小权限原则”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-605",
+    "subject": "computer",
+    "chapter": "信息安全与社会责任",
+    "knowledgePoint": "最小权限原则",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "最小权限原则是指：只授予用户或程序完成当前任务所需的最低限度权限，以减少误操作和攻击面的安全原则。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“最小权限原则”指的是：只授予用户或程序完成当前任务所需的最低限度权限，以减少误操作和攻击面的安全原则。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "最小权限原则",
+      "信息安全与社会责任"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“最小权限原则”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-606",
+    "subject": "computer",
+    "chapter": "新一代信息技术",
+    "knowledgePoint": "物联网",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“物联网”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "通过传感器、条码和网络把物品与互联网连接，实现信息感知、传输与识别的网络"
+      },
+      {
+        "key": "B",
+        "text": "把数据按时间顺序打包成区块并用密码学链接、由多个节点共同维护的分布式账本技术"
+      },
+      {
+        "key": "C",
+        "text": "把数据处理移到靠近数据产生端或用户的网络边缘，以降低时延、节省带宽的计算模式"
+      },
+      {
+        "key": "D",
+        "text": "为物理实体在数字空间建立实时对应的虚拟模型，用于监测、仿真和优化其运行"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“物联网”指的是：通过传感器、条码和网络把物品与互联网连接，实现信息感知、传输与识别的网络。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "物联网",
+      "新一代信息技术"
+    ],
+    "correctionAdvice": "先用自己的话说出“物联网”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-607",
+    "subject": "computer",
+    "chapter": "新一代信息技术",
+    "knowledgePoint": "物联网",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "物联网是指：通过传感器、条码和网络把物品与互联网连接，实现信息感知、传输与识别的网络。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“物联网”指的是：通过传感器、条码和网络把物品与互联网连接，实现信息感知、传输与识别的网络。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "物联网",
+      "新一代信息技术"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“物联网”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-608",
+    "subject": "computer",
+    "chapter": "新一代信息技术",
+    "knowledgePoint": "区块链",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“区块链”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "把数据按时间顺序打包成区块并用密码学链接、由多个节点共同维护的分布式账本技术"
+      },
+      {
+        "key": "B",
+        "text": "把数据处理移到靠近数据产生端或用户的网络边缘，以降低时延、节省带宽的计算模式"
+      },
+      {
+        "key": "C",
+        "text": "为物理实体在数字空间建立实时对应的虚拟模型，用于监测、仿真和优化其运行"
+      },
+      {
+        "key": "D",
+        "text": "基于海量文本训练、能够理解和生成自然语言的深度学习模型"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“区块链”指的是：把数据按时间顺序打包成区块并用密码学链接、由多个节点共同维护的分布式账本技术。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "区块链",
+      "新一代信息技术"
+    ],
+    "correctionAdvice": "先用自己的话说出“区块链”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-609",
+    "subject": "computer",
+    "chapter": "新一代信息技术",
+    "knowledgePoint": "区块链",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "区块链是指：把数据处理移到靠近数据产生端或用户的网络边缘，以降低时延、节省带宽的计算模式。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“区块链”指的是：把数据按时间顺序打包成区块并用密码学链接、由多个节点共同维护的分布式账本技术。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“边缘计算”的定义安到了“区块链”上；正确表述应为：区块链是指把数据按时间顺序打包成区块并用密码学链接、由多个节点共同维护的分布式账本技术。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "区块链",
+      "新一代信息技术"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“区块链”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-610",
+    "subject": "computer",
+    "chapter": "新一代信息技术",
+    "knowledgePoint": "边缘计算",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“边缘计算”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "把数据处理移到靠近数据产生端或用户的网络边缘，以降低时延、节省带宽的计算模式"
+      },
+      {
+        "key": "B",
+        "text": "为物理实体在数字空间建立实时对应的虚拟模型，用于监测、仿真和优化其运行"
+      },
+      {
+        "key": "C",
+        "text": "基于海量文本训练、能够理解和生成自然语言的深度学习模型"
+      },
+      {
+        "key": "D",
+        "text": "通过传感器、条码和网络把物品与互联网连接，实现信息感知、传输与识别的网络"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“边缘计算”指的是：把数据处理移到靠近数据产生端或用户的网络边缘，以降低时延、节省带宽的计算模式。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "边缘计算",
+      "新一代信息技术"
+    ],
+    "correctionAdvice": "先用自己的话说出“边缘计算”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-611",
+    "subject": "computer",
+    "chapter": "新一代信息技术",
+    "knowledgePoint": "边缘计算",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "边缘计算是指：把数据处理移到靠近数据产生端或用户的网络边缘，以降低时延、节省带宽的计算模式。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“边缘计算”指的是：把数据处理移到靠近数据产生端或用户的网络边缘，以降低时延、节省带宽的计算模式。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "边缘计算",
+      "新一代信息技术"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“边缘计算”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-612",
+    "subject": "computer",
+    "chapter": "新一代信息技术",
+    "knowledgePoint": "数字孪生",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“数字孪生”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "为物理实体在数字空间建立实时对应的虚拟模型，用于监测、仿真和优化其运行"
+      },
+      {
+        "key": "B",
+        "text": "基于海量文本训练、能够理解和生成自然语言的深度学习模型"
+      },
+      {
+        "key": "C",
+        "text": "通过传感器、条码和网络把物品与互联网连接，实现信息感知、传输与识别的网络"
+      },
+      {
+        "key": "D",
+        "text": "把数据按时间顺序打包成区块并用密码学链接、由多个节点共同维护的分布式账本技术"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“数字孪生”指的是：为物理实体在数字空间建立实时对应的虚拟模型，用于监测、仿真和优化其运行。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "数字孪生",
+      "新一代信息技术"
+    ],
+    "correctionAdvice": "先用自己的话说出“数字孪生”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-613",
+    "subject": "computer",
+    "chapter": "新一代信息技术",
+    "knowledgePoint": "数字孪生",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "数字孪生是指：基于海量文本训练、能够理解和生成自然语言的深度学习模型。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“数字孪生”指的是：为物理实体在数字空间建立实时对应的虚拟模型，用于监测、仿真和优化其运行。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法把“大语言模型”的定义安到了“数字孪生”上；正确表述应为：数字孪生是指为物理实体在数字空间建立实时对应的虚拟模型，用于监测、仿真和优化其运行。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "数字孪生",
+      "新一代信息技术"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“数字孪生”，再逐字核对宾语是否确实是它的定义。"
+  },
+  {
+    "id": "computer-614",
+    "subject": "computer",
+    "chapter": "新一代信息技术",
+    "knowledgePoint": "大语言模型",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列关于“大语言模型”的表述，正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "基于海量文本训练、能够理解和生成自然语言的深度学习模型"
+      },
+      {
+        "key": "B",
+        "text": "通过传感器、条码和网络把物品与互联网连接，实现信息感知、传输与识别的网络"
+      },
+      {
+        "key": "C",
+        "text": "把数据按时间顺序打包成区块并用密码学链接、由多个节点共同维护的分布式账本技术"
+      },
+      {
+        "key": "D",
+        "text": "把数据处理移到靠近数据产生端或用户的网络边缘，以降低时延、节省带宽的计算模式"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“大语言模型”指的是：基于海量文本训练、能够理解和生成自然语言的深度学习模型。"
+      },
+      {
+        "title": "核对选项",
+        "content": "四个选项中只有 A 项准确描述了该概念；其余选项把相关概念的定义张冠李戴。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭术语字面猜测，没有抓住定义中的关键限定词。",
+      "把相近概念的描述张冠李戴。"
+    ],
+    "errorTags": [
+      "大语言模型",
+      "新一代信息技术"
+    ],
+    "correctionAdvice": "先用自己的话说出“大语言模型”的定义，再用定义中的关键词去对照选项。"
+  },
+  {
+    "id": "computer-615",
+    "subject": "computer",
+    "chapter": "新一代信息技术",
+    "knowledgePoint": "大语言模型",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "大语言模型是指：基于海量文本训练、能够理解和生成自然语言的深度学习模型。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回忆概念",
+        "content": "“大语言模型”指的是：基于海量文本训练、能够理解和生成自然语言的深度学习模型。"
+      },
+      {
+        "title": "判断正误",
+        "content": "该说法与概念定义一致，判断为正确。"
+      }
+    ],
+    "commonMistakes": [
+      "只凭语感判断，没有核对定义中的关键词。",
+      "把两个相近术语的定义混淆。"
+    ],
+    "errorTags": [
+      "大语言模型",
+      "新一代信息技术"
+    ],
+    "correctionAdvice": "看到判断句先找出主语“大语言模型”，再逐字核对宾语是否确实是它的定义。"
+  }
+]

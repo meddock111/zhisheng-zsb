@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zhisheng.local/data/study-tips.schema.json",
+  "title": "知升 · 解题技巧数据",
+  "description": "顶层数组，每条为一个可背诵的学习技巧。chapter 对齐 question-bank.json 的四科题库章节（数学另含学习与应试）；category 为章节下的考点/专题。source 均为 original；verified 仅在人工核对后为 true。",
+  "type": "array",
+  "minItems": 110,
+  "maxItems": 500,
+  "allOf": [
+    {
+      "contains": { "type": "object", "required": ["subject"], "properties": { "subject": { "const": "math" } } },
+      "minContains": 45
+    },
+    {
+      "contains": { "type": "object", "required": ["subject"], "properties": { "subject": { "const": "english" } } },
+      "minContains": 25
+    },
+    {
+      "contains": { "type": "object", "required": ["subject"], "properties": { "subject": { "const": "computer" } } },
+      "minContains": 20
+    },
+    {
+      "contains": { "type": "object", "required": ["subject"], "properties": { "subject": { "const": "chinese" } } },
+      "minContains": 20
+    }
+  ],
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "subject",
+      "chapter",
+      "category",
+      "title",
+      "content",
+      "mnemonic",
+      "example",
+      "caution",
+      "keywords",
+      "difficulty",
+      "source",
+      "verified"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^tip-(math|english|computer|chinese)-[0-9]{3}$"
+      },
+      "subject": { "enum": ["math", "english", "computer", "chinese"] },
+      "chapter": { "type": "string", "minLength": 1 },
+      "category": { "type": "string", "minLength": 1 },
+      "title": { "type": "string", "minLength": 1 },
+      "content": { "type": "string", "minLength": 1 },
+      "mnemonic": { "type": "string" },
+      "example": { "type": "string", "minLength": 1 },
+      "caution": { "type": "string", "minLength": 1 },
+      "keywords": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": { "type": "string", "minLength": 1 }
+      },
+      "difficulty": { "type": "integer", "minimum": 1, "maximum": 5 },
+      "source": { "const": "original" },
+      "verified": { "const": true }
+    },
+    "allOf": [
+      {
+        "if": { "properties": { "subject": { "const": "math" } }, "required": ["subject"] },
+        "then": { "properties": { "id": { "pattern": "^tip-math-[0-9]{3}$" } } }
+      },
+      {
+        "if": { "properties": { "subject": { "const": "english" } }, "required": ["subject"] },
+        "then": { "properties": { "id": { "pattern": "^tip-english-[0-9]{3}$" } } }
+      },
+      {
+        "if": { "properties": { "subject": { "const": "computer" } }, "required": ["subject"] },
+        "then": { "properties": { "id": { "pattern": "^tip-computer-[0-9]{3}$" } } }
+      },
+      {
+        "if": { "properties": { "subject": { "const": "chinese" } }, "required": ["subject"] },
+        "then": { "properties": { "id": { "pattern": "^tip-chinese-[0-9]{3}$" } } }
+      }
+    ]
+  }
+}

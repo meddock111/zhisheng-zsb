@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@shared/*": [
+        "src/shared/*"
+      ],
+      "@/*": [
+        "src/renderer/src/*"
+      ]
+    },
+    "types": [
+      "node"
+    ],
+    "outDir": "./node_modules/.cache/tsc-node"
+  },
+  "include": [
+    "electron.vite.config.ts",
+    "vitest.config.mts",
+    "src/main/**/*.ts",
+    "src/preload/**/*.ts",
+    "src/shared/**/*.ts",
+    "src/renderer/src/lib/boardGeometry.ts",
+    "src/renderer/src/lib/bulkImport.ts",
+    "tests/**/*.ts",
+    "data/question-bank.json",
+    "data/real-exam-sources.json",
+    "data/transcribed-real-papers.json",
+    "data/english-vocabulary.json",
+    "schemas/*.json"
+  ]
+}

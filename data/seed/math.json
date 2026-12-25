@@ -1,0 +1,6797 @@
+[
+  {
+    "id": "math-01",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小替换",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "求极限 $\\displaystyle \\lim_{x\\to 0}\\frac{1-\\cos x}{x\\sin 3x}$ 的值为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "判断极限类型",
+        "content": "当 $x\\to 0$ 时，分子 $1-\\cos x\\to 0$，分母 $x\\sin 3x\\to 0$，因此这是 $\\frac{0}{0}$ 型极限。整个分母是乘积，适合使用等价无穷小替换。"
+      },
+      {
+        "title": "等价替换",
+        "content": "由 $1-\\cos x\\sim\\frac{x^2}{2}$ 和 $\\sin 3x\\sim 3x$，得 $x\\sin 3x\\sim x\\cdot 3x=3x^2$。等价无穷小只能替换乘除因子，这里分子、分母都是整体因子，替换合法。"
+      },
+      {
+        "title": "约分求值",
+        "content": "$\\displaystyle\\lim_{x\\to 0}\\frac{1-\\cos x}{x\\sin 3x}=\\lim_{x\\to 0}\\frac{x^2/2}{3x^2}=\\frac{1}{6}$，故选 A。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $1-\\cos x$ 直接换成 $x^2$，漏掉系数 $\\frac12$，会得到 $\\frac13$。",
+      "把 $\\sin 3x$ 误当成 $3\\sin x$，或在加法中直接替换等价无穷小，导致分母阶数判断错误。"
+    ],
+    "errorTags": [
+      "等价无穷小替换",
+      "0/0 型极限"
+    ],
+    "correctionAdvice": "先在式子旁写出两张等价无穷小表，并圈出替换的是哪一个“乘除因子”；替换后检查 $x$ 的次数是否一致。"
+  },
+  {
+    "id": "math-02",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "乘积求导法则",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知函数 $y=x^2\\ln x$，则 $y'(1)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$1$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "识别求导结构",
+        "content": "$y$ 是 $u=x^2$ 与 $v=\\ln x$ 的乘积，使用乘积求导法则 $(uv)'=u'v+uv'$。"
+      },
+      {
+        "title": "分别求导",
+        "content": "$(x^2)'=2x$，$(\\ln x)'=\\frac1x$。因此 $y'=2x\\ln x+x^2\\cdot\\frac1x=2x\\ln x+x$。"
+      },
+      {
+        "title": "代入求值",
+        "content": "代入 $x=1$：$y'(1)=2\\cdot1\\cdot\\ln1+1=0+1=1$，故选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "只写成 $(x^2)'\\ln x=2x\\ln x$，漏掉 $x^2(\\ln x)'$ 这一项，代入后会误得 $0$。",
+      "把 $\\ln x$ 的导数记成 $\\frac{1}{x^2}$ 或 $x$，导致第二项计算错误。"
+    ],
+    "errorTags": [
+      "乘积求导法则",
+      "基本求导公式"
+    ],
+    "correctionAdvice": "求导前先写 $u=\\cdots$、$v=\\cdots$，再写完整公式 $(uv)'=u'v+uv'$，最后才代值；每次用对数求导都先写出 $(\\ln x)'=\\frac1x$。"
+  },
+  {
+    "id": "math-03",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "定积分的分部积分法",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "计算定积分 $\\displaystyle\\int_0^1 x e^x\\,dx$，结果为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$e-1$"
+      },
+      {
+        "key": "B",
+        "text": "$1$"
+      },
+      {
+        "key": "C",
+        "text": "$e$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "选择分部方式",
+        "content": "被积函数是多项式 $x$ 与指数函数 $e^x$ 的乘积。令 $u=x$，$dv=e^x\\,dx$，则 $du=dx$，$v=e^x$。"
+      },
+      {
+        "title": "套用分部积分公式",
+        "content": "$\\displaystyle\\int_0^1 x e^x\\,dx=\\left[x e^x\\right]_0^1-\\int_0^1 e^x\\,dx$。注意减号后仍是定积分。"
+      },
+      {
+        "title": "代入上下限",
+        "content": "$\\left[x e^x\\right]_0^1=1\\cdot e-0\\cdot1=e$，$\\displaystyle\\int_0^1 e^x\\,dx=\\left[e^x\\right]_0^1=e-1$。所以原积分 $=e-(e-1)=1$，故选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "分部积分公式中的减号写成加号，得到 $e+(e-1)=2e-1$。",
+      "只对 $xe^x$ 的上限 $x=1$ 代入，忘记减去 $x=0$ 时的值；或把 $\\int_0^1 e^x\\,dx$ 误算成 $e$。"
+    ],
+    "errorTags": [
+      "分部积分法",
+      "定积分上下限",
+      "符号错误"
+    ],
+    "correctionAdvice": "先写不定积分结果 $(x-1)e^x$ 并求导检验：$\\frac{d}{dx}[(x-1)e^x]=xe^x$，再用牛顿—莱布尼茨公式代入上下限。"
+  },
+  {
+    "id": "math-04",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "可分离变量微分方程与初值问题",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "已知微分方程 $y'-2y=0$ 满足初值条件 $y(0)=3$，则 $y(1)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3e$"
+      },
+      {
+        "key": "B",
+        "text": "$3e^2$"
+      },
+      {
+        "key": "C",
+        "text": "$e^2$"
+      },
+      {
+        "key": "D",
+        "text": "$6e^2$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "分离变量",
+        "content": "把方程写成 $\\frac{dy}{dx}=2y$。当 $y\\ne0$ 时分离变量：$\\frac{dy}{y}=2\\,dx$，两边积分得 $\\ln|y|=2x+C_1$。"
+      },
+      {
+        "title": "写出通解",
+        "content": "两边取指数得 $y=C e^{2x}$（$C$ 为任意常数；$y=0$ 也含在 $C=0$ 中）。"
+      },
+      {
+        "title": "代入初值",
+        "content": "由 $y(0)=3$ 得 $3=C e^0=C$，所以 $y=3e^{2x}$。令 $x=1$，得 $y(1)=3e^2$，故选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "把初值 $y(0)=3$ 误当成 $y(1)=3$，或把 $e^{2x}$ 在 $x=1$ 处误算为 $e$，从而误选 $3e$。",
+      "积分后漏写任意常数，或把通解写成 $y=Ce^x$，导致特征指数错误。"
+    ],
+    "errorTags": [
+      "一阶微分方程",
+      "分离变量法",
+      "初值条件"
+    ],
+    "correctionAdvice": "求出通解后代回原方程检验：$y=Ce^{2x}$ 时 $y'=2Ce^{2x}=2y$；再代入 $x=0$ 确定 $C$，最后才代入 $x=1$。"
+  },
+  {
+    "id": "math-05",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "变上限积分求导与链式法则",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "设 $F(x)=\\displaystyle\\int_0^{x^2}\\sin t\\,dt$，则 $F'(x)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sin(x^2)$"
+      },
+      {
+        "key": "B",
+        "text": "$2x\\sin(x^2)$"
+      },
+      {
+        "key": "C",
+        "text": "$2x\\sin x$"
+      },
+      {
+        "key": "D",
+        "text": "$x^2\\sin(x^2)$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "识别复合结构",
+        "content": "令 $G(u)=\\displaystyle\\int_0^u\\sin t\\,dt$，则 $F(x)=G(x^2)$。这里上限不是 $x$ 而是 $x^2$。"
+      },
+      {
+        "title": "先用微积分基本定理",
+        "content": "由变上限积分求导公式，$G'(u)=\\sin u$。注意求导是对上限变量 $u$ 求导。"
+      },
+      {
+        "title": "再用链式法则",
+        "content": "$F'(x)=G'(x^2)\\cdot(x^2)'=\\sin(x^2)\\cdot2x=2x\\sin(x^2)$，故选 B。不能漏乘内层导数 $2x$。"
+      }
+    ],
+    "commonMistakes": [
+      "直接对上限 $x^2$ 内的 $x$ 求导而漏掉链式法则，误选 $\\sin(x^2)$。",
+      "把 $\\sin(x^2)$ 与 $(\\sin x)^2$ 混淆，或先算出积分 $1-\\cos(x^2)$ 后漏掉内层导数。"
+    ],
+    "errorTags": [
+      "变上限积分求导",
+      "复合函数求导",
+      "链式法则"
+    ],
+    "correctionAdvice": "遇到上限是函数 $u(x)$ 时，按“代入上限 × 上限的导数”写：$\\frac{d}{dx}\\int_a^{u(x)}f(t)dt=f(u(x))u'(x)$，先检查上限是否为 $x$ 本身。"
+  },
+  {
+    "id": "math-06",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "导数的几何意义与切线方程",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "曲线 $y=x^3-3x+1$ 在点 $(1,-1)$ 处的切线方程为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$y=-1$"
+      },
+      {
+        "key": "B",
+        "text": "$y=1$"
+      },
+      {
+        "key": "C",
+        "text": "$y=2x-3$"
+      },
+      {
+        "key": "D",
+        "text": "$y=-2x+1$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导函数与切线斜率",
+        "content": "由 $(x^3)'=3x^2$、$(3x)'=3$，得 $y'=3x^2-3$。在 $x=1$ 处切线的斜率 $k=y'(1)=3\\times1^2-3=0$。"
+      },
+      {
+        "title": "用点斜式写切线",
+        "content": "切线过点 $(1,-1)$，斜率为 $0$：$y-(-1)=0\\cdot(x-1)$，化简得 $y=-1$。"
+      },
+      {
+        "title": "验证点与答案",
+        "content": "$x=1$ 时曲线 $y=1-3+1=-1$，点 $(1,-1)$ 在曲线上；斜率为 0 的切线是水平线 $y=-1$，故选 A。"
+      }
+    ],
+    "commonMistakes": [
+      "求导后忘记把 $x=1$ 代入导函数，误把 $y(1)=-1$ 当成切线斜率，写出斜率为 $-1$ 的直线。",
+      "点斜式代入时把 $y-(-1)$ 写成 $y+1=-(x-1)$ 或漏掉负号，得到不经过 $(1,-1)$ 的直线。"
+    ],
+    "errorTags": [
+      "导数的几何意义",
+      "切线方程",
+      "幂函数求导"
+    ],
+    "correctionAdvice": "切线题固定两步：先求导并代入切点横坐标得到斜率，再写点斜式并化简；最后把切点代回切线方程和曲线方程各检查一次。"
+  },
+  {
+    "id": "math-07",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的数量积",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知向量 $\\vec a=(1,2,-1)$，$\\vec b=(2,-1,1)$，则 $\\vec a\\cdot\\vec b=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$-1$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "写出数量积的坐标公式",
+        "content": "若 $\\vec a=(a_1,a_2,a_3)$、$\\vec b=(b_1,b_2,b_3)$，则 $\\vec a\\cdot\\vec b=a_1b_1+a_2b_2+a_3b_3$。数量积的结果是一个实数，不是向量。"
+      },
+      {
+        "title": "逐项代入并带符号",
+        "content": "$\\vec a\\cdot\\vec b=1\\times2+2\\times(-1)+(-1)\\times1$。"
+      },
+      {
+        "title": "计算求和",
+        "content": "$=2-2-1=-1$，故选 A。第三项两个因数异号，积应为负。"
+      }
+    ],
+    "commonMistakes": [
+      "最后一项把 $(-1)\\times1$ 算成 $+1$，得到 $1$。",
+      "把数量积与向量积混淆，或把 $2\\times(-1)$ 的负号丢掉，得到 $3$。"
+    ],
+    "errorTags": [
+      "向量的数量积",
+      "符号错误",
+      "坐标运算"
+    ],
+    "correctionAdvice": "写数量积时把每个乘积连同括号完整写出，先定符号再求和；最后检查答案应为标量而不是坐标。"
+  },
+  {
+    "id": "math-08",
+    "subject": "math",
+    "chapter": "连续",
+    "knowledgePoint": "分段函数在分界点的连续性",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "设函数 $f(x)=\\begin{cases}\\dfrac{x^2-1}{x-1},&x\\ne1,\\\\ a,&x=1\\end{cases}$ 在 $x=1$ 处连续，则常数 $a=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$1$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "不存在"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "写出连续的条件",
+        "content": "函数在 $x=1$ 处连续，必须满足 $\\displaystyle\\lim_{x\\to1}f(x)=f(1)=a$。先求 $x\\to1$ 时的极限。"
+      },
+      {
+        "title": "化简 $x\\ne1$ 时的表达式",
+        "content": "当 $x\\ne1$ 时，$\\frac{x^2-1}{x-1}=\\frac{(x-1)(x+1)}{x-1}=x+1$。约分成立的前提是 $x\\ne1$，求极限时 $x$ 趋近于 1 但不等于 1。"
+      },
+      {
+        "title": "求极限并定 $a$",
+        "content": "$\\displaystyle\\lim_{x\\to1}(x+1)=2$。由连续性 $a=f(1)=2$，故选 C。"
+      }
+    ],
+    "commonMistakes": [
+      "直接把 $x=1$ 代入分式，看到 $\\frac00$ 就误判极限不存在。",
+      "约分后直接把 $x=1$ 代入原分式，忽略原式在 $x=1$ 处无定义，应由极限值补定义 $a=2$。"
+    ],
+    "errorTags": [
+      "函数连续",
+      "极限与函数值",
+      "0/0 型极限"
+    ],
+    "correctionAdvice": "连续题按三步写：定义域内求极限 → 读出函数值 → 令二者相等。遇到分式先因式分解，再注明约分时 $x\\ne1$。"
+  },
+  {
+    "id": "math-09",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小的识别（多选）",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "stem": "当 $x\\to0$ 时，下列无穷小中与 $x$ 是等价无穷小的有（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sin x$"
+      },
+      {
+        "key": "B",
+        "text": "$\\tan x$"
+      },
+      {
+        "key": "C",
+        "text": "$1-\\cos x$"
+      },
+      {
+        "key": "D",
+        "text": "$\\ln(1+x)$"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "回顾等价无穷小公式",
+        "content": "当 $x\\to0$ 时，$\\sin x\\sim x$，$\\tan x\\sim x$，$\\ln(1+x)\\sim x$，而 $1-\\cos x\\sim\\frac{x^2}{2}$。"
+      },
+      {
+        "title": "用极限定义核对",
+        "content": "分别计算与 $x$ 之比的极限：$\\lim_{x\\to0}\\frac{\\sin x}{x}=1$，$\\lim_{x\\to0}\\frac{\\tan x}{x}=1$，$\\lim_{x\\to0}\\frac{\\ln(1+x)}{x}=1$；而 $\\lim_{x\\to0}\\frac{1-\\cos x}{x}=\\lim_{x\\to0}\\frac{x}{2}=0$，所以 $1-\\cos x$ 是比 $x$ 高阶的无穷小，不是等价无穷小。"
+      },
+      {
+        "title": "汇总选项",
+        "content": "与 $x$ 等价的为 A、B、D，标准答案为 A、B、D。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $1-\\cos x$ 也当成 $x$ 的等价无穷小，忽略它实际与 $\\frac{x^2}{2}$ 等价，阶数不同。",
+      "多选题漏选 D 项，或只凭“等于 0”就误选 C，忘记等价无穷小要求比值的极限为 1。"
+    ],
+    "errorTags": [
+      "等价无穷小",
+      "无穷小阶的比较",
+      "多选题漏选"
+    ],
+    "correctionAdvice": "逐项写成 $\\lim_{x\\to0}\\frac{f(x)}{x}$ 并与 1 比较；把 $1-\\cos x\\sim\\frac{x^2}{2}$ 用方框单独标出，提醒自己它是二阶无穷小。"
+  },
+  {
+    "id": "math-10",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "可导与连续的关系",
+    "type": "true_false",
+    "difficulty": 1,
+    "stem": "若函数 $f(x)$ 在 $x=a$ 处可导，则 $f(x)$ 在 $x=a$ 处必连续。",
+    "material": null,
+    "options": [],
+    "answer": true,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "写出可导的定义",
+        "content": "设 $f'(a)=\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}$ 存在。要证明连续，需要证明 $\\lim_{x\\to a}f(x)=f(a)$。"
+      },
+      {
+        "title": "证明函数值变化量趋于 0",
+        "content": "当 $x\\ne a$ 时，$f(x)-f(a)=\\frac{f(x)-f(a)}{x-a}\\cdot(x-a)$。两边令 $x\\to a$，得 $\\lim_{x\\to a}[f(x)-f(a)]=f'(a)\\cdot0=0$，所以 $\\lim_{x\\to a}f(x)=f(a)$。"
+      },
+      {
+        "title": "作出判断并注意逆命题",
+        "content": "因此可导必连续，题述正确。反过来不成立，例如 $f(x)=|x|$ 在 $x=0$ 处连续但不可导。"
+      }
+    ],
+    "commonMistakes": [
+      "把“可导必连续”与“连续必可导”混淆，认为逆命题也成立，从而误判为错误。",
+      "只记住结论却没有用“函数值之差等于导数乘自变量之差”的极限说明理由。"
+    ],
+    "errorTags": [
+      "可导与连续",
+      "导数定义",
+      "命题真假"
+    ],
+    "correctionAdvice": "记住单向关系：可导 ⇒ 连续，连续 ⇏ 可导；反例用 $y=|x|$ 在原点。判断题遇到“必”字时，先尝试找反例或给出证明。"
+  },
+  {
+    "id": "math-11",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "幂函数求导与代值",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=x^3$，则 $f'(2)=$ ______。",
+    "material": null,
+    "options": [],
+    "answer": "12",
+    "answerAliases": [
+      "12.0",
+      "$12$"
+    ],
+    "explanationSteps": [
+      {
+        "title": "求导函数",
+        "content": "由幂函数求导公式 $(x^n)'=nx^{n-1}$，得 $f'(x)=3x^{2}$。"
+      },
+      {
+        "title": "代入求值",
+        "content": "把 $x=2$ 代入导函数：$f'(2)=3\\times2^2=3\\times4=12$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $f'(2)$ 算成 $f(2)=2^3=8$，没有先求导。",
+      "求导时把系数写成 $3x^3$ 或漏掉指数降次，得到 $24$ 等错误结果。"
+    ],
+    "errorTags": [
+      "幂函数求导",
+      "先求导后代值"
+    ],
+    "correctionAdvice": "养成两步书写：先写 $f'(x)=\\cdots$，再写 $f'(2)=f'(x)|_{x=2}$；不要把函数值当成导数值。填空题答案只写最终数值 12。"
+  },
+  {
+    "id": "math-12",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "第二个重要极限与幂指函数极限",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to\\infty}\\left(\\frac{x+1}{x-2}\\right)^x$ 的值为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$e$"
+      },
+      {
+        "key": "B",
+        "text": "$e^2$"
+      },
+      {
+        "key": "C",
+        "text": "$e^3$"
+      },
+      {
+        "key": "D",
+        "text": "$e^{-3}$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "判断类型并把底数拆成 1+□",
+        "content": "当 $x\\to\\infty$ 时，$\\frac{x+1}{x-2}\\to1$，指数 $x\\to\\infty$，所以是 $1^\\infty$ 型。先把分式写成 $1+$分式：因为 $x+1=(x-2)+3$，所以 $\\frac{x+1}{x-2}=1+\\frac{3}{x-2}$。这里 $u=\\frac3{x-2}\\to0$，指数 $v=x$。"
+      },
+      {
+        "title": "配重要极限并求指数因子",
+        "content": "用 $(1+u)^{1/u}\\to e$：$\\left(1+\\frac3{x-2}\\right)^x=\\left[\\left(1+\\frac3{x-2}\\right)^{\\frac{x-2}{3}}\\right]^{\\frac{3x}{x-2}}$。方括号内趋于 $e$，外层指数 $\\frac{3x}{x-2}=\\frac3{1-2/x}\\to3$。"
+      },
+      {
+        "title": "得出结果",
+        "content": "原式 $=e^3$，选 C。核对：$u\\cdot v=\\frac3{x-2}\\cdot x\\to3$，所以极限是 $e^{u v}\\to e^3$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\frac{x+1}{x-2}$ 直接当成 $1+\\frac1{x-2}$：分子应是“分母 $+$ 余数”，余数是 $(x+1)-(x-2)=3$，不是1。",
+      "只把底数改成 $1+u$，忘记指数还要乘 $v=x$；本例 $uv=\\frac{3x}{x-2}\\to3$，答案 $e^3$，不是 $e$。"
+    ],
+    "errorTags": [
+      "第二个重要极限",
+      "1 的无穷次方型",
+      "幂指函数极限"
+    ],
+    "correctionAdvice": "底数 $\\frac{x+1}{x-2}$ 的分母是 $x-2$：把分子写成 $(x-2)+3$（$x+1=x-2+3$），底数 $=1+\\frac3{x-2}$。令 $u=\\frac3{x-2}$、$v=x$，先算 $uv=\\frac{3x}{x-2}\\to3$，原式 $=[(1+u)^{1/u}]^{uv}\\to e^3$。"
+  },
+  {
+    "id": "math-13",
+    "subject": "math",
+    "chapter": "连续",
+    "knowledgePoint": "可去间断点的判定",
+    "type": "true_false",
+    "difficulty": 1,
+    "stem": "函数 $f(x)=\\dfrac{x}{\\sin x}$ 在 $x=0$ 处没有定义，因此 $x=0$ 是它的第二类间断点。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求极限",
+        "content": "当 $x\\to0$ 时，$\\sin x\\sim x$，所以 $\\displaystyle\\lim_{x\\to0}\\frac{x}{\\sin x}=1$。左、右极限都存在且相等。"
+      },
+      {
+        "title": "判断间断点类型",
+        "content": "$x=0$ 处函数没有定义，但在 $0$ 的去心邻域内 $f$ 有定义；由于极限存在且有限，$x=0$ 是可去间断点，属于第一类间断点，而不是第二类间断点。"
+      },
+      {
+        "title": "给出结论",
+        "content": "补充定义 $f(0)=1$ 后，函数在 $x=0$ 处连续。因此题述错误，判断为“错误”。"
+      }
+    ],
+    "commonMistakes": [
+      "把“没有定义”直接当成第二类间断点；判断类型应看左、右极限是否存在，而不是只看函数值是否有定义。",
+      "由 $\\sin0=0$ 直接断言极限为无穷大，忽略 $x$ 也趋于 0，应先用等价无穷小 $\\sin x\\sim x$ 求出有限极限 1。"
+    ],
+    "errorTags": [
+      "间断点分类",
+      "可去间断点",
+      "等价无穷小"
+    ],
+    "correctionAdvice": "遇到间断点先找去心邻域并分别看左、右极限：两个都存在且有限为第一类（相等可去、不等跳跃），至少一个不存在才进一步判第二类。"
+  },
+  {
+    "id": "math-14",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "隐函数求导与初值代入",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "设 $y=y(x)$ 由方程 $e^y+xy=e$ 确定，则 $y'(0)=$ ______。",
+    "material": null,
+    "options": [],
+    "answer": "-1/e",
+    "answerAliases": [
+      "$-\\frac{1}{e}$",
+      "-\\frac{1}{e}",
+      "$-e^{-1}$",
+      "-e^{-1}"
+    ],
+    "explanationSteps": [
+      {
+        "title": "求出对应函数值",
+        "content": "在方程中令 $x=0$，得 $e^y=e$，所以 $y(0)=1$。记 $F(x,y)=e^y+xy-e$，在点 $(0,1)$ 处 $F_y=e^y+x=e\\ne0$，因此可以用隐函数求导公式。"
+      },
+      {
+        "title": "对方程两边关于 x 求导",
+        "content": "把 $y$ 看作 $x$ 的函数：$e^y y'+y+xy'=0$。其中 $xy$ 的导数是 $y+xy'$，不能漏掉 $y$。"
+      },
+      {
+        "title": "代入求值",
+        "content": "代入 $x=0$、$y=1$：$e\\,y'(0)+1=0$，所以 $y'(0)=-\\frac{1}{e}$。"
+      }
+    ],
+    "commonMistakes": [
+      "先令 $x=0$ 得到 $e^y=e$ 后，直接对常数方程求导，忘记 $xy$ 这一项对 $x$ 的导数，从而误得 $y'(0)=0$。",
+      "把 $e^y$ 对 $x$ 的导数写成 $e^y$，漏乘链式法则因子 $y'$；或把 $(xy)'$ 写成 $xy'$，漏掉 $y$。"
+    ],
+    "errorTags": [
+      "隐函数求导",
+      "链式法则",
+      "乘积求导法则"
+    ],
+    "correctionAdvice": "先求曲线上的点 $(0,1)$，再对含 $y(x)$ 的方程逐项求导，最后把 $x=0,y=1$ 代入；看到 $e^y$、$xy$ 分别用链式法则和乘积法则。"
+  },
+  {
+    "id": "math-15",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "反常积分的计算",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "反常积分 $\\displaystyle\\int_1^{+\\infty}\\frac{1}{x(x+1)}\\,dx$ 的值为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ln 2$"
+      },
+      {
+        "key": "B",
+        "text": "$1$"
+      },
+      {
+        "key": "C",
+        "text": "$\\ln 3$"
+      },
+      {
+        "key": "D",
+        "text": "$+\\infty$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "拆分被积函数",
+        "content": "被积函数可以部分分式分解：$\\frac{1}{x(x+1)}=\\frac1x-\\frac1{x+1}$。因此一个原函数为 $\\ln x-\\ln(x+1)=\\ln\\frac{x}{x+1}$。"
+      },
+      {
+        "title": "按反常积分定义取极限",
+        "content": "$\\displaystyle\\int_1^{+\\infty}\\frac{dx}{x(x+1)}=\\lim_{b\\to+\\infty}\\left[\\ln\\frac{x}{x+1}\\right]_1^b=\\lim_{b\\to+\\infty}\\ln\\frac{b}{b+1}-\\ln\\frac12$。"
+      },
+      {
+        "title": "求出极限",
+        "content": "因为 $\\frac{b}{b+1}\\to1$，所以第一项趋于 0，原积分 $=0-(-\\ln2)=\\ln2$，收敛且选 A。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\frac{1}{x(x+1)}$ 错误拆成 $\\frac1x+\\frac1{x+1}$，从而得到发散的结论或选错项。",
+      "对 $\\ln\\frac{x}{x+1}$ 代入上下限时漏掉下限 $x=1$，仅凭上限趋于 0 就误以为积分为 0；或把 $\\ln\\frac12$ 的符号弄反。"
+    ],
+    "errorTags": [
+      "反常积分",
+      "部分分式",
+      "定积分上下限"
+    ],
+    "correctionAdvice": "先对有理函数做部分分式，再严格写成上限趋于无穷的极限；代入下限时保留符号，可先求不定积分并求导验证：$\\frac{d}{dx}\\ln\\frac{x}{x+1}=\\frac1{x(x+1)}$。"
+  },
+  {
+    "id": "math-16",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "定积分的几何意义与三角积分",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "stem": "下列定积分的值等于 $\\pi$ 的有（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\displaystyle\\int_{-1}^{1}2\\sqrt{1-x^2}\\,dx$"
+      },
+      {
+        "key": "B",
+        "text": "$\\displaystyle\\int_{0}^{2\\pi}\\sin^2x\\,dx$"
+      },
+      {
+        "key": "C",
+        "text": "$\\displaystyle\\int_{-1}^{1}x^2\\,dx$"
+      },
+      {
+        "key": "D",
+        "text": "$\\displaystyle\\int_{0}^{\\pi}\\sin x\\,dx$"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "计算 A 项",
+        "content": "函数 $y=\\sqrt{1-x^2}$ 在 $[-1,1]$ 上的图形是上半圆，面积为 $\\frac{\\pi}{2}$；所以 A 项 $=2\\cdot\\frac{\\pi}{2}=\\pi$，符合。"
+      },
+      {
+        "title": "计算 B 项",
+        "content": "由二倍角公式 $\\sin^2x=\\frac{1-\\cos2x}{2}$，$\\displaystyle\\int_0^{2\\pi}\\sin^2x\\,dx=\\frac12\\int_0^{2\\pi}(1-\\cos2x)\\,dx=\\frac12(2\\pi-0)=\\pi$，符合。"
+      },
+      {
+        "title": "排除 C、D 项",
+        "content": "$\\displaystyle\\int_{-1}^{1}x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_{-1}^{1}=\\frac23$，而 $\\displaystyle\\int_0^{\\pi}\\sin x\\,dx=[-\\cos x]_0^{\\pi}=2$，都不等于 $\\pi$。所以选 A、B。"
+      }
+    ],
+    "commonMistakes": [
+      "把半圆 $y=\\sqrt{1-x^2}$ 的面积记成 $\\pi$，或漏掉 A 项前面的系数 2，得到 $\\frac\\pi2$ 而漏选 A。",
+      "B 项只用 $\\sin x$ 的周期或对称性，忘记 $\\sin^2x$ 在一个周期上的平均值是 $\\frac12$，从而误得 $2\\pi$ 或 $0$；也可能把 D 项的 2 误当成 $\\pi$。"
+    ],
+    "errorTags": [
+      "定积分几何意义",
+      "三角函数积分",
+      "二倍角公式"
+    ],
+    "correctionAdvice": "逐项独立计算：能用面积说明的要注明半径与倍数，三角函数平方先用降幂公式；多选题把每一项的数值写在旁边，只选确实等于 π 的项。"
+  },
+  {
+    "id": "math-17",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量积与平面的点法式方程",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "经过三点 $A(1,0,0)$、$B(0,1,0)$、$C(0,0,2)$ 的平面方程是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2x+2y+z-2=0$"
+      },
+      {
+        "key": "B",
+        "text": "$2x+2y+z+2=0$"
+      },
+      {
+        "key": "C",
+        "text": "$2x-2y+z-2=0$"
+      },
+      {
+        "key": "D",
+        "text": "$x+y+z-1=0$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求两条方向向量",
+        "content": "$\\overrightarrow{AB}=(-1,1,0)$，$\\overrightarrow{AC}=(-1,0,2)$。所求平面的法向量可取它们的向量积。"
+      },
+      {
+        "title": "计算向量积",
+        "content": "$\\boldsymbol n=\\overrightarrow{AB}\\times\\overrightarrow{AC}=\\begin{vmatrix}\\boldsymbol i&\\boldsymbol j&\\boldsymbol k\\\\-1&1&0\\\\-1&0&2\\end{vmatrix}=(2,2,1)$。"
+      },
+      {
+        "title": "写点法式方程",
+        "content": "取点 $A(1,0,0)$：$2(x-1)+2(y-0)+1(z-0)=0$，化简得 $2x+2y+z-2=0$，选 A。将 B、C 两点代入也可核对等式成立。"
+      }
+    ],
+    "commonMistakes": [
+      "向量积顺序或行列式展开时符号出错，例如把 $\\overrightarrow{AC}$ 与 $\\overrightarrow{AB}$ 的分量排错，得到法向量的分量符号相反或某一分量错误。",
+      "把平面方程写成 $2x+2y+z+2=0$，没有把点 $A(1,0,0)$ 代入确定常数项；或直接按截距写成 $x+y+z-1=0$，忽略 $z$ 轴截距是 2。"
+    ],
+    "errorTags": [
+      "向量积",
+      "平面的点法式方程",
+      "法向量"
+    ],
+    "correctionAdvice": "先算 $\\overrightarrow{AB}\\times\\overrightarrow{AC}$，再把 $A$ 点代入点法式；最后把三个已知点分别代入所得方程，检验左边都为 0。"
+  },
+  {
+    "id": "math-18",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "二元函数的偏导数与全微分",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "设 $z=x^2y+\\sin(xy)$，则 $dz\\big|_{(1,0)}=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2\\,dx$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\,dy$"
+      },
+      {
+        "key": "C",
+        "text": "$dx+2\\,dy$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求对 x 的偏导数",
+        "content": "$\\displaystyle\\frac{\\partial z}{\\partial x}=2xy+y\\cos(xy)$。代入 $(1,0)$ 得 $z_x(1,0)=2\\cdot1\\cdot0+0\\cdot1=0$。"
+      },
+      {
+        "title": "求对 y 的偏导数",
+        "content": "$\\displaystyle\\frac{\\partial z}{\\partial y}=x^2+x\\cos(xy)$。代入 $(1,0)$ 得 $z_y(1,0)=1+1\\cdot1=2$。"
+      },
+      {
+        "title": "写全微分",
+        "content": "$dz=z_x\\,dx+z_y\\,dy=0\\,dx+2\\,dy=2\\,dy$，选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "对 $\\sin(xy)$ 关于 $x$ 求导时漏乘内层导数 $y$，得到 $z_x=1$，从而误选 C。",
+      "把两个偏导数的位置对调，把 $z_y=2$ 写成 $z_x=2$，误选 A；或漏写 $dx,dy$ 把答案仅写成常数 2。"
+    ],
+    "errorTags": [
+      "全微分",
+      "偏导数",
+      "复合函数求导"
+    ],
+    "correctionAdvice": "先分别写 $z_x$、$z_y$ 的符号表达式并代入点，再按 $dz=z_xdx+z_ydy$ 组装；对 $\\sin(xy)$ 求偏导时把另一个变量当常数，内层求导后乘上该变量。"
+  },
+  {
+    "id": "math-19",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "交换二重积分次序",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "stem": "交换积分次序并计算：$\\displaystyle\\int_0^1\\!\\!\\int_x^1 e^{y^2}\\,dy\\,dx=$ ______。",
+    "material": null,
+    "options": [],
+    "answer": "(e-1)/2",
+    "answerAliases": [
+      "$\\frac{e-1}{2}$",
+      "\\frac{e-1}{2}",
+      "$(e-1)/2$",
+      "\\dfrac{e-1}{2}"
+    ],
+    "explanationSteps": [
+      {
+        "title": "确定积分区域",
+        "content": "原积分区域为 $D=\\{(x,y)\\mid 0\\le x\\le1,\\ x\\le y\\le1\\}$，即直线 $y=x$、$y=1$、$x=0$ 围成的三角形。"
+      },
+      {
+        "title": "交换积分次序",
+        "content": "改为先对 $x$ 积分：对固定的 $y\\in[0,1]$，$x$ 从 $0$ 变到 $y$，所以原式 $=\\displaystyle\\int_0^1\\!\\!\\int_0^y e^{y^2}\\,dx\\,dy=\\int_0^1 y e^{y^2}\\,dy$。"
+      },
+      {
+        "title": "换元计算",
+        "content": "令 $u=y^2$，则 $du=2y\\,dy$，故 $\\displaystyle\\int_0^1 y e^{y^2}\\,dy=\\frac12\\int_0^1 e^u\\,du=\\frac12(e-1)$。"
+      }
+    ],
+    "commonMistakes": [
+      "交换次序后仍把 $x$ 的上限写成 1，得到 $\\int_0^1\\!\\!\\int_0^1 e^{y^2}dxdy$ 的形式，积分区域从三角形错成了正方形。",
+      "直接对 $e^{y^2}$ 积分时把它当成 $e^u$ 的原函数，漏掉换元 $u=y^2$ 所需的 $2y$ 因子；正确做法是先由 $\\int_0^y dx=y$ 得到一个 $y$，再令 $u=y^2$。"
+    ],
+    "errorTags": [
+      "交换二重积分次序",
+      "积分区域",
+      "换元积分法"
+    ],
+    "correctionAdvice": "先画出由 $y=x$、$y=1$、$x=0$ 围成的区域，再按“竖直条换水平条”读出新的上下限；积分中出现 $y e^{y^2}$ 时立刻想到令 $u=y^2$。"
+  },
+  {
+    "id": "math-20",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "二元函数的极值",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "stem": "设函数 $f(x,y)=x^2+y^2-2x+4y$，则下列结论正确的有（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "驻点为 $(1,-2)$"
+      },
+      {
+        "key": "B",
+        "text": "极小值为 $-5$"
+      },
+      {
+        "key": "C",
+        "text": "极大值为 $-5$"
+      },
+      {
+        "key": "D",
+        "text": "该函数没有极值"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求驻点",
+        "content": "$f_x=2x-2$，$f_y=2y+4$。令二者为 0，得唯一驻点 $(1,-2)$。"
+      },
+      {
+        "title": "判断极值",
+        "content": "在驻点处 $f_{xx}=2$，$f_{yy}=2$，$f_{xy}=0$，判别式 $f_{xx}f_{yy}-f_{xy}^2=4>0$，且 $f_{xx}>0$，所以 $(1,-2)$ 是极小值点。"
+      },
+      {
+        "title": "求极小值并判断选项",
+        "content": "也可配方：$f=(x-1)^2+(y+2)^2-5$，故极小值为 $f(1,-2)=-5$，且无极大值。因此 A、B 正确，C、D 错误。"
+      }
+    ],
+    "commonMistakes": [
+      "解 $f_y=2y+4=0$ 时把符号解错，得到 $y=2$，或把驻点 $(1,-2)$ 的纵坐标写正。",
+      "由 $f_{xx}>0$ 不加检验就下结论，或把正定判别式对应的极小值误当成极大值，从而误选 C。"
+    ],
+    "errorTags": [
+      "二元函数极值",
+      "驻点",
+      "二元函数判别法"
+    ],
+    "correctionAdvice": "先解方程组求驻点，再写 $A=f_{xx},B=f_{xy},C=f_{yy}$ 计算 $AC-B^2$ 与 $A$ 的符号；本题配方也能直接看出最小值点和最小值，代入时逐项带符号。"
+  },
+  {
+    "id": "math-21",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "二元函数可微的充分条件与必要条件",
+    "type": "true_false",
+    "difficulty": 2,
+    "stem": "若二元函数 $f(x,y)$ 在点 $(x_0,y_0)$ 处的两个一阶偏导数都存在，则 $f(x,y)$ 在该点处必可微。",
+    "material": null,
+    "options": [],
+    "answer": false,
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "写出可微与偏导的关系",
+        "content": "偏导数存在只是可微的必要条件，不是充分条件。可微要求全增量满足 $\\Delta z=A\\Delta x+B\\Delta y+o(\\rho)$（$\\rho=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}$），这比沿两条坐标轴考察变化率更强。"
+      },
+      {
+        "title": "构造反例",
+        "content": "令 $f(x,y)=\\frac{xy}{x^2+y^2}$（$(x,y)\\ne(0,0)$），并补充 $f(0,0)=0$。则 $f_x(0,0)=\\lim_{h\\to0}\\frac{f(h,0)-f(0,0)}h=0$，同理 $f_y(0,0)=0$，两个一阶偏导数都存在。"
+      },
+      {
+        "title": "说明反例不可微",
+        "content": "但沿 $y=x$ 有 $f(x,x)=\\frac12\\to\\frac12\\ne f(0,0)=0$，所以 $f$ 在原点不连续；可微必连续，故 $f$ 在原点不可微。因此题述错误，判断为“错误”。"
+      }
+    ],
+    "commonMistakes": [
+      "把“偏导数存在”误当成“可微”的充分条件；一个常用的充分条件是偏导数在邻域内连续，或直接按全增量定义检验。",
+      "只检查沿 $x$ 轴、$y$ 轴的变化，看到偏导存在就下结论；忽略了沿 $y=x$ 等其它路径极限可能不同。"
+    ],
+    "errorTags": [
+      "二元函数可微",
+      "偏导数",
+      "连续与可微"
+    ],
+    "correctionAdvice": "记住逻辑方向：可微必可偏导且必连续；偏导存在不一定可微。判断“必”字的命题时优先尝试构造分段函数反例，并检查全增量定义或沿不同路径的极限。"
+  },
+  {
+    "id": "math-22",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "正项级数的审敛法",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "下列级数中收敛的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\displaystyle\\sum_{n=1}^{\\infty}\\frac{2n+1}{n^2+1}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^2}{3^n}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\displaystyle\\sum_{n=1}^{\\infty}\\sin\\frac{\\pi}{n}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\displaystyle\\sum_{n=1}^{\\infty}\\frac{1}{\\sqrt n}$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "审敛 A、C 项",
+        "content": "A 项与调和级数比较：$\\lim_{n\\to\\infty} n\\cdot\\frac{2n+1}{n^2+1}=2>0$；C 项用 $\\sin\\frac{\\pi}{n}\\sim\\frac{\\pi}{n}$，同样与调和级数同阶。调和级数发散，故 A、C 都发散。"
+      },
+      {
+        "title": "审敛 B 项",
+        "content": "对正项级数 B 用比值判别法：$\\lim_{n\\to\\infty}\\frac{(n+1)^2/3^{n+1}}{n^2/3^n}=\\lim_{n\\to\\infty}\\frac{(n+1)^2}{3n^2}=\\frac13<1$，所以 B 收敛。"
+      },
+      {
+        "title": "审敛 D 项并汇总",
+        "content": "D 项是 $p$ 级数，$p=\\frac12\\le1$，发散。故只有 B 收敛。"
+      }
+    ],
+    "commonMistakes": [
+      "只看通项趋于 0 就判定收敛；四个选项的通项都趋于 0，但 A、C、D 均发散。",
+      "把 D 项的 $\\frac1{\\sqrt n}$ 与 $\\frac1{n^2}$ 混淆，或忘记 $p$ 级数只有在 $p>1$ 时收敛；也有同学用比值法时把 B 的极限 1/3 误算成 3。"
+    ],
+    "errorTags": [
+      "正项级数",
+      "比值判别法",
+      "比较判别法"
+    ],
+    "correctionAdvice": "先确认所有项非负，再选判别法：见到分式与多项式优先找等价无穷小或与 $p$ 级数比较；见到阶乘、指数、$n$ 的幂用比值法，并记住 $p$ 级数 $p>1$ 收敛。"
+  },
+  {
+    "id": "math-23",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "幂级数的收敛半径与收敛域",
+    "type": "single_choice",
+    "difficulty": 3,
+    "stem": "幂级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(x-1)^n}{n\\,2^n}$ 的收敛域为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$(-1,3)$"
+      },
+      {
+        "key": "B",
+        "text": "$[-1,3)$"
+      },
+      {
+        "key": "C",
+        "text": "$[-1,3]$"
+      },
+      {
+        "key": "D",
+        "text": "$(-1,3]$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求收敛半径",
+        "content": "令 $u_n=\\frac{(x-1)^n}{n2^n}$，计算相邻项绝对值之比：$\\displaystyle\\lim_{n\\to\\infty}\\left|\\frac{u_{n+1}}{u_n}\\right|=\\frac{|x-1|}{2}$。由 $\\frac{|x-1|}{2}<1$ 得 $|x-1|<2$，收敛半径 $R=2$，开区间为 $(-1,3)$。"
+      },
+      {
+        "title": "检查右端点",
+        "content": "当 $x=3$ 时，级数为 $\\sum_{n=1}^{\\infty}\\frac1n$，这是调和级数，发散，所以右端点 3 不包含。"
+      },
+      {
+        "title": "检查左端点",
+        "content": "当 $x=-1$ 时，级数为 $\\sum_{n=1}^{\\infty}\\frac{(-1)^n}{n}$，由莱布尼茨判别法知它收敛（条件收敛），所以左端点 $-1$ 包含。因此收敛域为 $[-1,3)$，选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "把幂级数的中心当成 0，求出 $(-2,2)$；本题中心是 $x=1$，收敛区间应为 $(-1,3)$。",
+      "只检查开区间而漏掉端点；或误把 $x=3$ 时得到的调和级数当作收敛级数。$x=-1$ 时为交错调和级数，它收敛，应包含在收敛域内。"
+    ],
+    "errorTags": [
+      "幂级数",
+      "收敛域",
+      "端点审敛"
+    ],
+    "correctionAdvice": "先求收敛半径 $R$ 并用 $|x-x_0|<R$ 写出开区间，再把两个端点分别代回原级数单独判断；端点可能一个收敛、一个发散，不能直接继承开闭性。"
+  },
+  {
+    "id": "math-24",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "逐项求导求和函数",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "幂级数 $\\displaystyle\\sum_{n=1}^{\\infty} n x^n$ 在 $|x|<1$ 内的和函数为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{x}{(1-x)^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\dfrac{1}{(1-x)^2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{x}{1-x}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\dfrac{1}{1-x}$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "从几何级数出发",
+        "content": "在 $|x|<1$ 内，$\\displaystyle\\sum_{n=0}^{\\infty}x^n=\\frac1{1-x}$。幂级数在收敛区间内可逐项求导。"
+      },
+      {
+        "title": "逐项求导并乘 x",
+        "content": "两边求导得 $\\displaystyle\\sum_{n=1}^{\\infty}nx^{n-1}=\\frac1{(1-x)^2}$；再乘以 $x$，得 $\\displaystyle\\sum_{n=1}^{\\infty}nx^n=\\frac{x}{(1-x)^2}$。"
+      },
+      {
+        "title": "确认选项",
+        "content": "所得和函数为 A 项。注意 B 项对应的是 $\\sum nx^{n-1}$，漏乘 $x$ 会误选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "对 $\\frac1{1-x}$ 求导后直接选 B，忘记对原级数 $\\sum nx^{n-1}$ 再乘 $x$ 才得到 $\\sum nx^n$。",
+      "把逐项求导用于端点或区间外；逐项求导只在收敛区间内使用，本题范围 $|x|<1$ 内成立。"
+    ],
+    "errorTags": [
+      "幂级数求和",
+      "逐项求导",
+      "几何级数"
+    ],
+    "correctionAdvice": "先写出几何级数并标出 $|x|<1$，求导后再检查目标级数的通项：若通项是 $nx^n$，就需要把 $nx^{n-1}$ 乘以 $x$；可用 $x=\\frac12$ 代入做数值抽查。"
+  },
+  {
+    "id": "math-25",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "一阶线性微分方程的求解",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "设函数 $y=y(x)$ 满足微分方程 $y'+y=e^{-x}$ 及初值条件 $y(0)=1$，则 $y(1)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$e^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$2e^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$2e$"
+      },
+      {
+        "key": "D",
+        "text": "$e$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求积分因子",
+        "content": "方程是一阶线性方程 $y'+P(x)y=Q(x)$，其中 $P(x)=1$、$Q(x)=e^{-x}$。积分因子为 $\\mu(x)=e^{\\int1\\,dx}=e^x$。"
+      },
+      {
+        "title": "求解通解",
+        "content": "两边乘 $e^x$：$(e^xy)'=1$。积分得 $e^xy=x+C$，即通解 $y=(x+C)e^{-x}$。"
+      },
+      {
+        "title": "代入初值并求 y(1)",
+        "content": "由 $y(0)=1$ 得 $C=1$，故 $y=(x+1)e^{-x}$，于是 $y(1)=2e^{-1}$，选 B。检验：$y'+y=e^{-x}$ 且 $y(0)=1$。"
+      }
+    ],
+    "commonMistakes": [
+      "把齐次方程的通解 $Ce^{-x}$ 当作非齐次方程的通解，漏掉特解 $xe^{-x}$，再用初值得到 $y=e^{-x}$，误选 A。",
+      "积分因子符号取成 $e^{-x}$，或对 $(e^xy)'=1$ 积分后漏写任意常数 $C$，导致无法满足初值。"
+    ],
+    "errorTags": [
+      "一阶线性微分方程",
+      "积分因子",
+      "初值条件"
+    ],
+    "correctionAdvice": "先把方程化为 $y'+P(x)y=Q(x)$，再写积分因子 $e^{\\int Pdx}$；乘完检查左边是否恰为 $(\\mu y)'$，通解求出后再代入初值，并回代原方程检验。"
+  },
+  {
+    "id": "math-easy-001",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "函数值与直接代入求极限",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "设 $f(x)=x^2-2x-1$，则 $\\displaystyle\\lim_{x\\to 1}f(x)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$-2$"
+      },
+      {
+        "key": "B",
+        "text": "$-1$"
+      },
+      {
+        "key": "C",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "直接代入",
+        "content": "多项式在 $x=1$ 处连续，极限等于函数值。"
+      },
+      {
+        "title": "计算",
+        "content": "$1^2-2\\times1-1=-2$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $x=1$ 代成 $-1$ 或漏算二次项。"
+    ],
+    "errorTags": [
+      "直接代入",
+      "符号错误"
+    ],
+    "correctionAdvice": "多项式直接代入；先算 $x^2$ 再算一次项。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-002",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "函数值与直接代入求极限",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to -1}(x^2+2x+3)=$______。",
+    "material": null,
+    "options": [],
+    "answer": "2",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "代入",
+        "content": "把 $x=-1$ 直接代入多项式。"
+      },
+      {
+        "title": "计算",
+        "content": "$(-1)^2+2(-1)+3=1-2+3=2$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $(-1)^2$ 算成 $-1$。"
+    ],
+    "errorTags": [
+      "直接代入",
+      "平方符号"
+    ],
+    "correctionAdvice": "负数代入先加括号，再计算平方。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-003",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "函数值与直接代入求极限",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=x^2+x-4$，则 $\\displaystyle\\lim_{x\\to 2}f(x)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$4$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "直接代入",
+        "content": "多项式连续，直接代入 $x=2$。"
+      },
+      {
+        "title": "计算",
+        "content": "$2^2+2-4=2$。"
+      }
+    ],
+    "commonMistakes": [
+      "漏加一次项或把 $2^2$ 算错。"
+    ],
+    "errorTags": [
+      "直接代入"
+    ],
+    "correctionAdvice": "代入后按运算顺序逐步写。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-004",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "函数值与直接代入求极限",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to 0}(x^2-3x+5)=$______。",
+    "material": null,
+    "options": [],
+    "answer": "5",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "直接代入",
+        "content": "令 $x=0$。"
+      },
+      {
+        "title": "计算",
+        "content": "$0-0+5=5$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $3x$ 在 $x=0$ 处误算成 $3$。"
+    ],
+    "errorTags": [
+      "直接代入",
+      "常数项"
+    ],
+    "correctionAdvice": "含 $x$ 的项在 $x=0$ 时都为 0。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-005",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "约分求极限",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to 1}\\frac{x^2-1}{x-1}=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2$"
+      },
+      {
+        "key": "B",
+        "text": "$1$"
+      },
+      {
+        "key": "C",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "text": "不存在"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "因式分解",
+        "content": "$x^2-1=(x-1)(x+1)$。"
+      },
+      {
+        "title": "约分",
+        "content": "当 $x\\ne 1$ 时约去 $x-1$，得 $x+1$。"
+      },
+      {
+        "title": "代入",
+        "content": "极限为 $1+1=2$。"
+      }
+    ],
+    "commonMistakes": [
+      "直接代入得到 $\\frac00$ 后没有约分。"
+    ],
+    "errorTags": [
+      "约分",
+      "0/0 型"
+    ],
+    "correctionAdvice": "先分解因式、约去零因子，再代入。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-006",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "约分求极限",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to 2}\\frac{x^2-4}{x-2}=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2$"
+      },
+      {
+        "key": "B",
+        "text": "$4$"
+      },
+      {
+        "key": "C",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "text": "不存在"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "因式分解",
+        "content": "$x^2-4=(x-2)(x+2)$。"
+      },
+      {
+        "title": "约分",
+        "content": "当 $x\\ne 2$ 时约去 $x-2$，得 $x+2$。"
+      },
+      {
+        "title": "代入",
+        "content": "极限为 $2+2=4$。"
+      }
+    ],
+    "commonMistakes": [
+      "直接代入得到 $\\frac00$ 后没有约分。"
+    ],
+    "errorTags": [
+      "约分",
+      "0/0 型"
+    ],
+    "correctionAdvice": "先分解因式、约去零因子，再代入。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-007",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "约分求极限",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to 3}\\frac{x^2-9}{x-3}=$______。",
+    "material": null,
+    "options": [],
+    "answer": "6",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "因式分解",
+        "content": "$x^2-9=(x-3)(x+3)$。"
+      },
+      {
+        "title": "约分",
+        "content": "当 $x\\ne 3$ 时约去 $x-3$，得 $x+3$。"
+      },
+      {
+        "title": "代入",
+        "content": "极限为 $3+3=6$。"
+      }
+    ],
+    "commonMistakes": [
+      "没有先约分，误以为极限不存在。"
+    ],
+    "errorTags": [
+      "约分",
+      "0/0 型"
+    ],
+    "correctionAdvice": "看到 $\\frac00$ 先找公因式。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-008",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "约分求极限",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to 4}\\frac{x^2-16}{x-4}=$______。",
+    "material": null,
+    "options": [],
+    "answer": "8",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "因式分解",
+        "content": "$x^2-16=(x-4)(x+4)$。"
+      },
+      {
+        "title": "约分",
+        "content": "当 $x\\ne 4$ 时约去 $x-4$，得 $x+4$。"
+      },
+      {
+        "title": "代入",
+        "content": "极限为 $4+4=8$。"
+      }
+    ],
+    "commonMistakes": [
+      "没有先约分，误以为极限不存在。"
+    ],
+    "errorTags": [
+      "约分",
+      "0/0 型"
+    ],
+    "correctionAdvice": "看到 $\\frac00$ 先找公因式。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-009",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "利用重要极限求值",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to 0}\\frac{\\sin 2x}{x}=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{2}$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "重要极限",
+        "content": "利用 $\\displaystyle\\lim_{x\\to0}\\frac{\\sin u}{u}=1$。"
+      },
+      {
+        "title": "变形",
+        "content": "$\\frac{\\sin 2x}{x}=2\\cdot\\frac{\\sin 2x}{2x}$，极限为 $2$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\sin kx$ 直接替换成 $kx$ 但漏掉系数。"
+    ],
+    "errorTags": [
+      "重要极限",
+      "系数"
+    ],
+    "correctionAdvice": "凑出 $\\frac{\\sin u}{u}$ 的形式，别漏系数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-010",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "利用重要极限求值",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to 0}\\frac{\\sin 3x}{x}=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$3$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{3}$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "重要极限",
+        "content": "利用 $\\displaystyle\\lim_{x\\to0}\\frac{\\sin u}{u}=1$。"
+      },
+      {
+        "title": "变形",
+        "content": "$\\frac{\\sin 3x}{x}=3\\cdot\\frac{\\sin 3x}{3x}$，极限为 $3$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\sin kx$ 直接替换成 $kx$ 但漏掉系数。"
+    ],
+    "errorTags": [
+      "重要极限",
+      "系数"
+    ],
+    "correctionAdvice": "凑出 $\\frac{\\sin u}{u}$ 的形式，别漏系数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-011",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "利用重要极限求值",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to 0}\\frac{\\sin 4x}{x}=$______。",
+    "material": null,
+    "options": [],
+    "answer": "4",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "重要极限",
+        "content": "利用 $\\displaystyle\\lim_{x\\to0}\\frac{\\sin u}{u}=1$。"
+      },
+      {
+        "title": "变形",
+        "content": "$\\frac{\\sin 4x}{x}=4\\cdot\\frac{\\sin 4x}{4x}$，极限为 $4$。"
+      }
+    ],
+    "commonMistakes": [
+      "只写 1，忽略系数 $k$。"
+    ],
+    "errorTags": [
+      "重要极限",
+      "系数"
+    ],
+    "correctionAdvice": "注意 $\\sin(kx)/x$ 的极限是 $k$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-012",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "利用重要极限求值",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to 0}\\frac{\\sin 5x}{x}=$______。",
+    "material": null,
+    "options": [],
+    "answer": "5",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "重要极限",
+        "content": "利用 $\\displaystyle\\lim_{x\\to0}\\frac{\\sin u}{u}=1$。"
+      },
+      {
+        "title": "变形",
+        "content": "$\\frac{\\sin 5x}{x}=5\\cdot\\frac{\\sin 5x}{5x}$，极限为 $5$。"
+      }
+    ],
+    "commonMistakes": [
+      "只写 1，忽略系数 $k$。"
+    ],
+    "errorTags": [
+      "重要极限",
+      "系数"
+    ],
+    "correctionAdvice": "注意 $\\sin(kx)/x$ 的极限是 $k$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-013",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "无穷远处有理分式极限",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to\\infty}\\frac{2x^2+x-1}{4x^2-3x+2}=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$2$"
+      },
+      {
+        "key": "C",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "同除最高次项",
+        "content": "分子分母同时除以 $x^2$。"
+      },
+      {
+        "title": "取极限",
+        "content": "低次项与常数项都趋于 0，只留下最高次项系数之比。"
+      },
+      {
+        "title": "结果",
+        "content": "$\\frac{2}{4}$。"
+      }
+    ],
+    "commonMistakes": [
+      "只看常数项或一次项，没有比较最高次项。"
+    ],
+    "errorTags": [
+      "无穷远极限",
+      "最高次项"
+    ],
+    "correctionAdvice": "分子分母同除最高次幂，保留系数比。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-014",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "无穷远处有理分式极限",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to\\infty}\\frac{3x^2-2x+5}{x^2+4}=$______。",
+    "material": null,
+    "options": [],
+    "answer": "3",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "同除最高次项",
+        "content": "分子分母同时除以 $x^2$。"
+      },
+      {
+        "title": "取极限",
+        "content": "低次项与常数项都趋于 0，只留下最高次项系数之比。"
+      },
+      {
+        "title": "结果",
+        "content": "$\\frac{3}{1}$。"
+      }
+    ],
+    "commonMistakes": [
+      "错把最高次项系数反过来除。"
+    ],
+    "errorTags": [
+      "无穷远极限",
+      "最高次项"
+    ],
+    "correctionAdvice": "最高次幂相同，极限是最高次项系数之比。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-015",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "无穷远处有理分式极限",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\lim_{x\\to\\infty}\\frac{4x^2+3x}{2x^2-5x+1}=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "同除最高次项",
+        "content": "分子分母同时除以 $x^2$。"
+      },
+      {
+        "title": "取极限",
+        "content": "低次项与常数项都趋于 0，只留下最高次项系数之比。"
+      },
+      {
+        "title": "结果",
+        "content": "$\\frac{4}{2}$。"
+      }
+    ],
+    "commonMistakes": [
+      "只看常数项或一次项，没有比较最高次项。"
+    ],
+    "errorTags": [
+      "无穷远极限",
+      "最高次项"
+    ],
+    "correctionAdvice": "分子分母同除最高次幂，保留系数比。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-016",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "幂函数求导",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=2x^{3}$，则 $f'\\left(1\\right)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$8$"
+      },
+      {
+        "key": "B",
+        "text": "$4$"
+      },
+      {
+        "key": "C",
+        "text": "$12$"
+      },
+      {
+        "key": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=6x^{2}$。"
+      },
+      {
+        "title": "代入",
+        "content": "把 $x=1$ 代入，得 $6$。"
+      }
+    ],
+    "commonMistakes": [
+      "忘记把指数提前，或指数没有减 1。"
+    ],
+    "errorTags": [
+      "幂函数求导",
+      "指数"
+    ],
+    "correctionAdvice": "用 $(x^n)'=nx^{n-1}$，再代入。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-017",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "幂函数求导",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=3x^{2}$，则 $f'\\left(2\\right)=$______。",
+    "material": null,
+    "options": [],
+    "answer": "12",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=6x^{1}$。"
+      },
+      {
+        "title": "代入",
+        "content": "把 $x=2$ 代入，得 $12$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $x^2$ 的导数写成 $2x^2$。"
+    ],
+    "errorTags": [
+      "幂函数求导"
+    ],
+    "correctionAdvice": "指数减 1；先求导再代值。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-018",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "幂函数求导",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=4x^{3}$，则 $f'\\left(\\frac{1}{2}\\right)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5$"
+      },
+      {
+        "key": "B",
+        "text": "$3$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=12x^{2}$。"
+      },
+      {
+        "title": "代入",
+        "content": "把 $x=\\frac{1}{2}$ 代入，得 $3$。"
+      }
+    ],
+    "commonMistakes": [
+      "忘记把指数提前，或指数没有减 1。"
+    ],
+    "errorTags": [
+      "幂函数求导",
+      "指数"
+    ],
+    "correctionAdvice": "用 $(x^n)'=nx^{n-1}$，再代入。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-019",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "幂函数求导",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=5x^{2}$，则 $f'\\left(1\\right)=$______。",
+    "material": null,
+    "options": [],
+    "answer": "10",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=10x^{1}$。"
+      },
+      {
+        "title": "代入",
+        "content": "把 $x=1$ 代入，得 $10$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $x^2$ 的导数写成 $2x^2$。"
+    ],
+    "errorTags": [
+      "幂函数求导"
+    ],
+    "correctionAdvice": "指数减 1；先求导再代值。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-020",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "多项式求导",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=1x^2-4x+3$，则 $f'(2)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$-1$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=2x-4$。"
+      },
+      {
+        "title": "代入",
+        "content": "$f'(2)=2\\times(2)-4=0$。"
+      }
+    ],
+    "commonMistakes": [
+      "常数项求导没有变成 0，或一次项系数符号看错。"
+    ],
+    "errorTags": [
+      "多项式求导",
+      "常数项"
+    ],
+    "correctionAdvice": "逐项求导：$(ax^2)'=2ax$，$(bx)'=b$，常数项为 0。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-021",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "多项式求导",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=2x^2+3x-1$，则 $f'(1)=$______。",
+    "material": null,
+    "options": [],
+    "answer": "7",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=4x+3$。"
+      },
+      {
+        "title": "代入",
+        "content": "$f'(1)=4\\times(1)+3=7$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $f'(x)$ 写成原函数。"
+    ],
+    "errorTags": [
+      "多项式求导"
+    ],
+    "correctionAdvice": "先求导函数，再代入数值。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-022",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "多项式求导",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=1x^2+2x+0$，则 $f'(-1)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$-1$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=2x+2$。"
+      },
+      {
+        "title": "代入",
+        "content": "$f'(-1)=2\\times(-1)+2=0$。"
+      }
+    ],
+    "commonMistakes": [
+      "常数项求导没有变成 0，或一次项系数符号看错。"
+    ],
+    "errorTags": [
+      "多项式求导",
+      "常数项"
+    ],
+    "correctionAdvice": "逐项求导：$(ax^2)'=2ax$，$(bx)'=b$，常数项为 0。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-023",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "多项式求导",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=3x^2-1x+2$，则 $f'(2)=$______。",
+    "material": null,
+    "options": [],
+    "answer": "11",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=6x-1$。"
+      },
+      {
+        "title": "代入",
+        "content": "$f'(2)=6\\times(2)-1=11$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $f'(x)$ 写成原函数。"
+    ],
+    "errorTags": [
+      "多项式求导"
+    ],
+    "correctionAdvice": "先求导函数，再代入数值。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-024",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "导数的几何意义（切线斜率）",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "曲线 $y=x^2$ 在点 $(3,9)$ 处的切线斜率为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$8$"
+      },
+      {
+        "key": "B",
+        "text": "$4$"
+      },
+      {
+        "key": "C",
+        "text": "$5$"
+      },
+      {
+        "key": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "切线斜率等于导数 $y'=2x$。"
+      },
+      {
+        "title": "代入",
+        "content": "$y'(3)=2\\times3=6$。"
+      }
+    ],
+    "commonMistakes": [
+      "把切线斜率当成函数值 $x^2$。"
+    ],
+    "errorTags": [
+      "切线斜率",
+      "导数几何意义"
+    ],
+    "correctionAdvice": "曲线在点 $x_0$ 处切线斜率是 $f'(x_0)$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-025",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "导数的几何意义（切线斜率）",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "曲线 $y=x^2$ 在点 $(1,1)$ 处的切线斜率为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2$"
+      },
+      {
+        "key": "B",
+        "text": "$4$"
+      },
+      {
+        "key": "C",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "切线斜率等于导数 $y'=2x$。"
+      },
+      {
+        "title": "代入",
+        "content": "$y'(1)=2\\times1=2$。"
+      }
+    ],
+    "commonMistakes": [
+      "把切线斜率当成函数值 $x^2$。"
+    ],
+    "errorTags": [
+      "切线斜率",
+      "导数几何意义"
+    ],
+    "correctionAdvice": "曲线在点 $x_0$ 处切线斜率是 $f'(x_0)$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-026",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "导数的几何意义（切线斜率）",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "曲线 $y=x^2$ 在 $x=2$ 处的切线斜率为______。",
+    "material": null,
+    "options": [],
+    "answer": "4",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "切线斜率等于导数 $y'=2x$。"
+      },
+      {
+        "title": "代入",
+        "content": "$y'(2)=2\\times2=4$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $x^2$ 的导数和 $x$ 混淆。"
+    ],
+    "errorTags": [
+      "切线斜率"
+    ],
+    "correctionAdvice": "先对函数求导，再代入切点横坐标。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-027",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "三角函数的导数",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=3\\sin x-2\\cos x$，则 $f'(0)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$-2$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$3$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=3\\cos x+2\\sin x$。"
+      },
+      {
+        "title": "代入",
+        "content": "$f'(0)=3\\times1+2\\times0=3$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\cos$ 的导数符号写错。"
+    ],
+    "errorTags": [
+      "三角求导",
+      "特殊角"
+    ],
+    "correctionAdvice": "记住 $(\\sin x)'=\\cos x$，$(\\cos x)'=-\\sin x$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-028",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "三角函数的导数",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=4\\sin x+\\cos x$，则 $f'(0)=$______。",
+    "material": null,
+    "options": [],
+    "answer": "4",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=4\\cos x-\\sin x$。"
+      },
+      {
+        "title": "代入",
+        "content": "$f'(0)=4$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\sin 0$ 与 $\\cos 0$ 记反。"
+    ],
+    "errorTags": [
+      "三角求导",
+      "特殊角"
+    ],
+    "correctionAdvice": "$\\sin 0=0$，$\\cos 0=1$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-029",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "指数函数的导数",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=5e^x$，则 $f'(0)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$5e$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=5e^x$。"
+      },
+      {
+        "title": "代入",
+        "content": "$f'(0)=5$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $e^0$ 算成 0。"
+    ],
+    "errorTags": [
+      "指数求导",
+      "e^0=1"
+    ],
+    "correctionAdvice": "$e^0=1$，指数函数的导数仍是自身。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-030",
+    "subject": "math",
+    "chapter": "导数与微分",
+    "knowledgePoint": "对数函数的导数",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=6\\ln x$，则 $f'(1)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$6$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$\\ln 6$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求导",
+        "content": "$f'(x)=\\frac{6}{x}$。"
+      },
+      {
+        "title": "代入",
+        "content": "$f'(1)=6$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\ln 1$ 的导数当成 1。"
+    ],
+    "errorTags": [
+      "对数求导"
+    ],
+    "correctionAdvice": "$(\\ln x)'=1/x$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-031",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "定积分的基本计算",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1(2x+1)\\,dx=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3$"
+      },
+      {
+        "key": "B",
+        "text": "$1$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "$5$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求原函数",
+        "content": "$\\int(2x+1)dx=1x^2+1x+C$。"
+      },
+      {
+        "title": "代入上下限",
+        "content": "原式 $=\\left.1x^2+1x\\right|_0^1=2$。"
+      }
+    ],
+    "commonMistakes": [
+      "把积分上限 1 直接代成 0，或忘记除以 2。"
+    ],
+    "errorTags": [
+      "定积分",
+      "幂函数积分"
+    ],
+    "correctionAdvice": "先用幂函数积分公式，再代上下限。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-032",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "定积分的基本计算",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1(4x+2)\\,dx=$______。",
+    "material": null,
+    "options": [],
+    "answer": "4",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求原函数",
+        "content": "$\\int(4x+2)dx=2x^2+2x+C$。"
+      },
+      {
+        "title": "代入上下限",
+        "content": "原式 $=\\left.2x^2+2x\\right|_0^1=4$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\int x dx$ 写成 $x^2$。"
+    ],
+    "errorTags": [
+      "定积分",
+      "幂函数积分"
+    ],
+    "correctionAdvice": "记住 $\\int x^m dx=\\frac{x^{m+1}}{m+1}$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-033",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "定积分的基本计算",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1(6x+1)\\,dx=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4$"
+      },
+      {
+        "key": "B",
+        "text": "$5$"
+      },
+      {
+        "key": "C",
+        "text": "$3$"
+      },
+      {
+        "key": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求原函数",
+        "content": "$\\int(6x+1)dx=3x^2+1x+C$。"
+      },
+      {
+        "title": "代入上下限",
+        "content": "原式 $=\\left.3x^2+1x\\right|_0^1=4$。"
+      }
+    ],
+    "commonMistakes": [
+      "把积分上限 1 直接代成 0，或忘记除以 2。"
+    ],
+    "errorTags": [
+      "定积分",
+      "幂函数积分"
+    ],
+    "correctionAdvice": "先用幂函数积分公式，再代上下限。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-034",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "定积分的基本计算",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1(4x+1)\\,dx=$______。",
+    "material": null,
+    "options": [],
+    "answer": "3",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求原函数",
+        "content": "$\\int(4x+1)dx=2x^2+1x+C$。"
+      },
+      {
+        "title": "代入上下限",
+        "content": "原式 $=\\left.2x^2+1x\\right|_0^1=3$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\int x dx$ 写成 $x^2$。"
+    ],
+    "errorTags": [
+      "定积分",
+      "幂函数积分"
+    ],
+    "correctionAdvice": "记住 $\\int x^m dx=\\frac{x^{m+1}}{m+1}$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-035",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "幂函数的定积分",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1 x^{1}\\,dx=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$1$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "原函数",
+        "content": "$\\int x^{1}dx=\\frac{x^{2}}{2}+C$。"
+      },
+      {
+        "title": "代入",
+        "content": "$\\left.\\frac{x^{2}}{2}\\right|_0^1=\\frac{1}{2}$。"
+      }
+    ],
+    "commonMistakes": [
+      "指数加 1 后忘记取倒数。"
+    ],
+    "errorTags": [
+      "幂函数积分",
+      "定积分"
+    ],
+    "correctionAdvice": "指数加 1 后要除以新的指数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-036",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "幂函数的定积分",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1 x^{2}\\,dx=$______。",
+    "material": null,
+    "options": [],
+    "answer": "1/3",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "原函数",
+        "content": "$\\int x^{2}dx=\\frac{x^{3}}{3}+C$。"
+      },
+      {
+        "title": "代入",
+        "content": "$\\left.\\frac{x^{3}}{3}\\right|_0^1=\\frac{1}{3}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\int_0^1 x^n dx$ 写成 $\\frac1n$。"
+    ],
+    "errorTags": [
+      "幂函数积分"
+    ],
+    "correctionAdvice": "积分后指数加 1，再代入上下限。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-037",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "幂函数的定积分",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1 x^{3}\\,dx=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{5}$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "原函数",
+        "content": "$\\int x^{3}dx=\\frac{x^{4}}{4}+C$。"
+      },
+      {
+        "title": "代入",
+        "content": "$\\left.\\frac{x^{4}}{4}\\right|_0^1=\\frac{1}{4}$。"
+      }
+    ],
+    "commonMistakes": [
+      "指数加 1 后忘记取倒数。"
+    ],
+    "errorTags": [
+      "幂函数积分",
+      "定积分"
+    ],
+    "correctionAdvice": "指数加 1 后要除以新的指数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-038",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "幂函数的定积分",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1 x^{4}\\,dx=$______。",
+    "material": null,
+    "options": [],
+    "answer": "1/5",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "原函数",
+        "content": "$\\int x^{4}dx=\\frac{x^{5}}{5}+C$。"
+      },
+      {
+        "title": "代入",
+        "content": "$\\left.\\frac{x^{5}}{5}\\right|_0^1=\\frac{1}{5}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\int_0^1 x^n dx$ 写成 $\\frac1n$。"
+    ],
+    "errorTags": [
+      "幂函数积分"
+    ],
+    "correctionAdvice": "积分后指数加 1，再代入上下限。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-039",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "指数函数的定积分",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1 1e^x\\,dx=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1e$"
+      },
+      {
+        "key": "B",
+        "text": "$1e^2$"
+      },
+      {
+        "key": "C",
+        "text": "$-1 + e$"
+      },
+      {
+        "key": "D",
+        "text": "$1-e$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "原函数",
+        "content": "$\\int 1e^x dx=1e^x+C$。"
+      },
+      {
+        "title": "代入",
+        "content": "原式 $=1(e^1-e^0)=1(e-1)$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $e^0$ 算成 0，忘记减去 1。"
+    ],
+    "errorTags": [
+      "指数积分",
+      "定积分"
+    ],
+    "correctionAdvice": "$e^0=1$；代入上下限要相减。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-040",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "指数函数的定积分",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1 2e^x\\,dx=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2e$"
+      },
+      {
+        "key": "B",
+        "text": "$2e^2$"
+      },
+      {
+        "key": "C",
+        "text": "$2-e$"
+      },
+      {
+        "key": "D",
+        "text": "$-2 + 2 e$"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "原函数",
+        "content": "$\\int 2e^x dx=2e^x+C$。"
+      },
+      {
+        "title": "代入",
+        "content": "原式 $=2(e^1-e^0)=2(e-1)$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $e^0$ 算成 0，忘记减去 1。"
+    ],
+    "errorTags": [
+      "指数积分",
+      "定积分"
+    ],
+    "correctionAdvice": "$e^0=1$；代入上下限要相减。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-041",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "三角函数的定积分",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^\\pi \\sin x\\,dx=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$\\pi$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "原函数",
+        "content": "$\\int\\sin x dx=-\\cos x+C$。"
+      },
+      {
+        "title": "代入",
+        "content": "$(-\\cos\\pi)-(-\\cos0)=1-(-1)=2$。"
+      }
+    ],
+    "commonMistakes": [
+      "漏掉 $\\cos$ 的负号。"
+    ],
+    "errorTags": [
+      "三角积分",
+      "定积分"
+    ],
+    "correctionAdvice": "$\\int\\sin x dx=-\\cos x+C$，代入后注意符号。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-042",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "三角函数的定积分",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$1$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "原函数",
+        "content": "$\\int\\cos x dx=\\sin x+C$。"
+      },
+      {
+        "title": "代入",
+        "content": "$\\sin\\frac{\\pi}{2}-\\sin0=1$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\sin\\frac{\\pi}{2}$ 记成 0。"
+    ],
+    "errorTags": [
+      "三角积分",
+      "特殊角"
+    ],
+    "correctionAdvice": "$\\sin\\frac{\\pi}{2}=1$，$\\sin 0=0$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-043",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "反正切函数的定积分",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1\\frac{1}{1+x^2}\\,dx=$______。",
+    "material": null,
+    "options": [],
+    "answer": "π/4",
+    "answerAliases": [
+      "pi/4"
+    ],
+    "explanationSteps": [
+      {
+        "title": "原函数",
+        "content": "$\\int\\frac1{1+x^2}dx=\\arctan x+C$。"
+      },
+      {
+        "title": "代入",
+        "content": "$\\arctan1-\\arctan0=\\frac{\\pi}{4}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\arctan 1$ 记成 $\\frac{\\pi}{2}$。"
+    ],
+    "errorTags": [
+      "反三角积分",
+      "定积分"
+    ],
+    "correctionAdvice": "熟记 $\\int\\frac1{1+x^2}dx=\\arctan x+C$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-044",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "含二次项的定积分",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1(3x^2+1)\\,dx=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$3$"
+      },
+      {
+        "key": "C",
+        "text": "$4$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "原函数",
+        "content": "$\\int(3x^2+1)dx=1x^3/3+1x+C$。"
+      },
+      {
+        "title": "代入",
+        "content": "原式 $=2$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\int x^2 dx$ 写成 $2x$，或漏掉除以 3。"
+    ],
+    "errorTags": [
+      "幂函数积分",
+      "定积分"
+    ],
+    "correctionAdvice": "$\\int x^2dx=\\frac{x^3}{3}$；逐项积分后代入。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-045",
+    "subject": "math",
+    "chapter": "积分学",
+    "knowledgePoint": "含二次项的定积分",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "$\\displaystyle\\int_0^1(6x^2+2)\\,dx=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4$"
+      },
+      {
+        "key": "B",
+        "text": "$3$"
+      },
+      {
+        "key": "C",
+        "text": "$5$"
+      },
+      {
+        "key": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "原函数",
+        "content": "$\\int(6x^2+2)dx=2x^3/3+2x+C$。"
+      },
+      {
+        "title": "代入",
+        "content": "原式 $=4$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\int x^2 dx$ 写成 $2x$，或漏掉除以 3。"
+    ],
+    "errorTags": [
+      "幂函数积分",
+      "定积分"
+    ],
+    "correctionAdvice": "$\\int x^2dx=\\frac{x^3}{3}$；逐项积分后代入。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-046",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的数量积",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $\\vec a=(1,2,3)$，$\\vec b=(4,-1,2)$，则 $\\vec a\\cdot\\vec b=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10$"
+      },
+      {
+        "key": "B",
+        "text": "$8$"
+      },
+      {
+        "key": "C",
+        "text": "$6$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "数量积公式",
+        "content": "$\\vec a\\cdot\\vec b=x_1x_2+y_1y_2+z_1z_2$。"
+      },
+      {
+        "title": "代入计算",
+        "content": "$=1\\times4+2\\times(-1)+3\\times2=8$。"
+      }
+    ],
+    "commonMistakes": [
+      "点积公式漏项或符号算错。"
+    ],
+    "errorTags": [
+      "数量积",
+      "向量运算"
+    ],
+    "correctionAdvice": "数量积是对应坐标相乘再相加。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-047",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的数量积",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "已知 $\\vec a=(1,2,3)$，$\\vec b=(2,0,-1)$，则 $\\vec a\\cdot\\vec b=$______。",
+    "material": null,
+    "options": [],
+    "answer": "-1",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "数量积公式",
+        "content": "$\\vec a\\cdot\\vec b=x_1x_2+y_1y_2+z_1z_2$。"
+      },
+      {
+        "title": "代入计算",
+        "content": "$=1\\times2+2\\times(0)+3\\times-1=-1$。"
+      }
+    ],
+    "commonMistakes": [
+      "把数量积算成向量积。"
+    ],
+    "errorTags": [
+      "数量积"
+    ],
+    "correctionAdvice": "数量积的结果是数，不是向量。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-048",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的数量积",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "已知 $\\vec a=(2,-1,0)$，$\\vec b=(1,3,4)$，则 $\\vec a\\cdot\\vec b=$______。",
+    "material": null,
+    "options": [],
+    "answer": "-1",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "数量积公式",
+        "content": "$\\vec a\\cdot\\vec b=x_1x_2+y_1y_2+z_1z_2$。"
+      },
+      {
+        "title": "代入计算",
+        "content": "$=2\\times1+-1\\times(3)+0\\times4=-1$。"
+      }
+    ],
+    "commonMistakes": [
+      "把数量积算成向量积。"
+    ],
+    "errorTags": [
+      "数量积"
+    ],
+    "correctionAdvice": "数量积的结果是数，不是向量。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-049",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的数量积",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $\\vec a=(1,1,2)$，$\\vec b=(3,-2,1)$，则 $\\vec a\\cdot\\vec b=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3$"
+      },
+      {
+        "key": "B",
+        "text": "$5$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "数量积公式",
+        "content": "$\\vec a\\cdot\\vec b=x_1x_2+y_1y_2+z_1z_2$。"
+      },
+      {
+        "title": "代入计算",
+        "content": "$=1\\times3+1\\times(-2)+2\\times1=3$。"
+      }
+    ],
+    "commonMistakes": [
+      "点积公式漏项或符号算错。"
+    ],
+    "errorTags": [
+      "数量积",
+      "向量运算"
+    ],
+    "correctionAdvice": "数量积是对应坐标相乘再相加。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-050",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的模",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "向量 $\\vec a=(3,4,0)$ 的模 $|\\vec a|=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$7$"
+      },
+      {
+        "key": "B",
+        "text": "$5$"
+      },
+      {
+        "key": "C",
+        "text": "$10$"
+      },
+      {
+        "key": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "模的公式",
+        "content": "$|\\vec a|=\\sqrt{x^2+y^2+z^2}$。"
+      },
+      {
+        "title": "代入",
+        "content": "$\\sqrt{3^2+4^2+0^2}=5$。"
+      }
+    ],
+    "commonMistakes": [
+      "忘记开平方或把坐标平方和算错。"
+    ],
+    "errorTags": [
+      "向量的模",
+      "平方根"
+    ],
+    "correctionAdvice": "模是坐标平方和的算术平方根。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-051",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的模",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "向量 $\\vec a=(1,2,2)$ 的模 $|\\vec a|=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5$"
+      },
+      {
+        "key": "B",
+        "text": "$6$"
+      },
+      {
+        "key": "C",
+        "text": "$3$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "模的公式",
+        "content": "$|\\vec a|=\\sqrt{x^2+y^2+z^2}$。"
+      },
+      {
+        "title": "代入",
+        "content": "$\\sqrt{1^2+2^2+2^2}=3$。"
+      }
+    ],
+    "commonMistakes": [
+      "忘记开平方或把坐标平方和算错。"
+    ],
+    "errorTags": [
+      "向量的模",
+      "平方根"
+    ],
+    "correctionAdvice": "模是坐标平方和的算术平方根。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-052",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的模",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "向量 $\\vec a=(2,3,6)$ 的模 $|\\vec a|=$______。",
+    "material": null,
+    "options": [],
+    "answer": "7",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "模的公式",
+        "content": "$|\\vec a|=\\sqrt{x^2+y^2+z^2}$。"
+      },
+      {
+        "title": "代入",
+        "content": "$\\sqrt{2^2+3^2+6^2}=7$。"
+      }
+    ],
+    "commonMistakes": [
+      "把模算成各坐标之和。"
+    ],
+    "errorTags": [
+      "向量的模"
+    ],
+    "correctionAdvice": "先平方求和，再开平方。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-053",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的模",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "向量 $\\vec a=(3,4,12)$ 的模 $|\\vec a|=$______。",
+    "material": null,
+    "options": [],
+    "answer": "13",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "模的公式",
+        "content": "$|\\vec a|=\\sqrt{x^2+y^2+z^2}$。"
+      },
+      {
+        "title": "代入",
+        "content": "$\\sqrt{3^2+4^2+12^2}=13$。"
+      }
+    ],
+    "commonMistakes": [
+      "把模算成各坐标之和。"
+    ],
+    "errorTags": [
+      "向量的模"
+    ],
+    "correctionAdvice": "先平方求和，再开平方。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-054",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的向量积",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $\\vec a=(1,0,0)$，$\\vec b=(0,1,0)$，则 $\\vec a\\times\\vec b=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$(0,1,0)$"
+      },
+      {
+        "key": "B",
+        "text": "$(0,0,1)$"
+      },
+      {
+        "key": "C",
+        "text": "$(1,0,0)$"
+      },
+      {
+        "key": "D",
+        "text": "$(0,0,-1)$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "向量积",
+        "content": "$\\vec a\\times\\vec b=(a_2b_3-a_3b_2,\\ a_3b_1-a_1b_3,\\ a_1b_2-a_2b_1)$。"
+      },
+      {
+        "title": "计算",
+        "content": "结果为 $(0, 0, 1)$。"
+      }
+    ],
+    "commonMistakes": [
+      "向量积的顺序反了，结果多一个负号。"
+    ],
+    "errorTags": [
+      "向量积",
+      "叉乘"
+    ],
+    "correctionAdvice": "按行列式展开，注意叉乘不满足交换律。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-055",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的向量积",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $\\vec a=(2,0,0)$，$\\vec b=(0,3,0)$，则 $\\vec a\\times\\vec b=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$(0,3,0)$"
+      },
+      {
+        "key": "B",
+        "text": "$(2,0,0)$"
+      },
+      {
+        "key": "C",
+        "text": "$(0,0,6)$"
+      },
+      {
+        "key": "D",
+        "text": "$(0,0,-1)$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "向量积",
+        "content": "$\\vec a\\times\\vec b=(a_2b_3-a_3b_2,\\ a_3b_1-a_1b_3,\\ a_1b_2-a_2b_1)$。"
+      },
+      {
+        "title": "计算",
+        "content": "结果为 $(0, 0, 6)$。"
+      }
+    ],
+    "commonMistakes": [
+      "向量积的顺序反了，结果多一个负号。"
+    ],
+    "errorTags": [
+      "向量积",
+      "叉乘"
+    ],
+    "correctionAdvice": "按行列式展开，注意叉乘不满足交换律。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-056",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量的向量积",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "已知 $\\vec a=(1,1,0)$，$\\vec b=(0,1,0)$，则 $\\vec a\\times\\vec b=$______。",
+    "material": null,
+    "options": [],
+    "answer": "(0, 0, 1)",
+    "answerAliases": [
+      "(0,0,1)"
+    ],
+    "explanationSteps": [
+      {
+        "title": "向量积",
+        "content": "$\\vec a\\times\\vec b=(a_2b_3-a_3b_2,\\ a_3b_1-a_1b_3,\\ a_1b_2-a_2b_1)$。"
+      },
+      {
+        "title": "计算",
+        "content": "结果为 $(0, 0, 1)$。"
+      }
+    ],
+    "commonMistakes": [
+      "向量积算成点积（一个数）。"
+    ],
+    "errorTags": [
+      "向量积"
+    ],
+    "correctionAdvice": "向量积的结果是向量；注意坐标顺序。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-057",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量垂直的条件",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "若向量 $\\vec a=(2,1,m)$ 与 $\\vec b=(1,-2,3)$ 垂直，则 $m=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$1$"
+      },
+      {
+        "key": "C",
+        "text": "$-1$"
+      },
+      {
+        "key": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "垂直条件",
+        "content": "$\\vec a\\cdot\\vec b=0$。"
+      },
+      {
+        "title": "解方程",
+        "content": "$2\\times(1)+1\\times(-2)+m\\times3=0$，得 $m=0$。"
+      }
+    ],
+    "commonMistakes": [
+      "把垂直条件当成坐标成比例（平行）。"
+    ],
+    "errorTags": [
+      "向量垂直",
+      "数量积为0"
+    ],
+    "correctionAdvice": "两向量垂直 ⇔ 数量积为 0；平行才用坐标成比例。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-058",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量垂直的条件",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "若向量 $\\vec a=(1,3,m)$ 与 $\\vec b=(1,-2,1)$ 垂直，则 $m=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$5$"
+      },
+      {
+        "key": "C",
+        "text": "$-1$"
+      },
+      {
+        "key": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "垂直条件",
+        "content": "$\\vec a\\cdot\\vec b=0$。"
+      },
+      {
+        "title": "解方程",
+        "content": "$1\\times(1)+3\\times(-2)+m\\times1=0$，得 $m=5$。"
+      }
+    ],
+    "commonMistakes": [
+      "把垂直条件当成坐标成比例（平行）。"
+    ],
+    "errorTags": [
+      "向量垂直",
+      "数量积为0"
+    ],
+    "correctionAdvice": "两向量垂直 ⇔ 数量积为 0；平行才用坐标成比例。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-059",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量平行的条件",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "若向量 $\\vec a=(2,4,m)$ 与 $\\vec b=(1,2,3)$ 平行，则 $m=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3$"
+      },
+      {
+        "key": "B",
+        "text": "$2$"
+      },
+      {
+        "key": "C",
+        "text": "$6$"
+      },
+      {
+        "key": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "平行条件",
+        "content": "对应坐标成比例：$\\frac{x_1}{x_2}=\\frac{y_1}{y_2}=\\frac{z_1}{z_2}$。"
+      },
+      {
+        "title": "求值",
+        "content": "$m=6$。"
+      }
+    ],
+    "commonMistakes": [
+      "把平行的坐标比例关系算错。"
+    ],
+    "errorTags": [
+      "向量平行",
+      "坐标成比例"
+    ],
+    "correctionAdvice": "平行向量对应坐标成比例（分母不为 0）。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-060",
+    "subject": "math",
+    "chapter": "空间解析几何与向量代数",
+    "knowledgePoint": "向量平行的条件",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "若向量 $\\vec a=(m,6,3)$ 与 $\\vec b=(2,4,1)$ 平行，则 $m=$______。",
+    "material": null,
+    "options": [],
+    "answer": "3",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "平行条件",
+        "content": "对应坐标成比例：$\\frac{x_1}{x_2}=\\frac{y_1}{y_2}=\\frac{z_1}{z_2}$。"
+      },
+      {
+        "title": "求值",
+        "content": "$m=3$。"
+      }
+    ],
+    "commonMistakes": [
+      "平行与垂直条件混淆。"
+    ],
+    "errorTags": [
+      "向量平行",
+      "坐标成比例"
+    ],
+    "correctionAdvice": "先看前两个坐标的比例，再求第三个坐标。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-061",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "一阶偏导数",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "设 $z=2x^2+1xy+3y^2$，则 $\\left.\\frac{\\partial z}{\\partial x}\\right|_{(x0,y0)}=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$6$"
+      },
+      {
+        "key": "B",
+        "text": "$8$"
+      },
+      {
+        "key": "C",
+        "text": "$4$"
+      },
+      {
+        "key": "D",
+        "text": "$7$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "对 x 求偏导",
+        "content": "把 y 看作常数，$\\frac{\\partial z}{\\partial x}=4x+1y$。"
+      },
+      {
+        "title": "代入",
+        "content": "$=4\\times(1)+(1)\\times(2)=6$。"
+      }
+    ],
+    "commonMistakes": [
+      "求 $\\partial z/\\partial x$ 时把 $y$ 也当成变量。"
+    ],
+    "errorTags": [
+      "偏导数",
+      "对x求偏导"
+    ],
+    "correctionAdvice": "对 $x$ 求偏导时把 $y$ 当常数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-062",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "一阶偏导数",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "设 $z=1x^2+3xy+2y^2$，则 $\\left.\\frac{\\partial z}{\\partial x}\\right|_{(x0,y0)}=$______。",
+    "material": null,
+    "options": [],
+    "answer": "7",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "对 x 求偏导",
+        "content": "把 y 看作常数，$\\frac{\\partial z}{\\partial x}=2x+3y$。"
+      },
+      {
+        "title": "代入",
+        "content": "$=2\\times(2)+(3)\\times(1)=7$。"
+      }
+    ],
+    "commonMistakes": [
+      "对 $x$ 求导时把含 $y$ 的项也求导。"
+    ],
+    "errorTags": [
+      "偏导数",
+      "对x求偏导"
+    ],
+    "correctionAdvice": "把另一个变量视为常数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-063",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "一阶偏导数",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "设 $z=3x^2+2xy+1y^2$，则 $\\left.\\frac{\\partial z}{\\partial x}\\right|_{(x0,y0)}=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10$"
+      },
+      {
+        "key": "B",
+        "text": "$6$"
+      },
+      {
+        "key": "C",
+        "text": "$8$"
+      },
+      {
+        "key": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "对 x 求偏导",
+        "content": "把 y 看作常数，$\\frac{\\partial z}{\\partial x}=6x+2y$。"
+      },
+      {
+        "title": "代入",
+        "content": "$=6\\times(1)+(2)\\times(1)=8$。"
+      }
+    ],
+    "commonMistakes": [
+      "求 $\\partial z/\\partial x$ 时把 $y$ 也当成变量。"
+    ],
+    "errorTags": [
+      "偏导数",
+      "对x求偏导"
+    ],
+    "correctionAdvice": "对 $x$ 求偏导时把 $y$ 当常数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-064",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "一阶偏导数",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "设 $z=2x^2+4xy+1y^2$，则 $\\left.\\frac{\\partial z}{\\partial x}\\right|_{(x0,y0)}=$______。",
+    "material": null,
+    "options": [],
+    "answer": "4",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "对 x 求偏导",
+        "content": "把 y 看作常数，$\\frac{\\partial z}{\\partial x}=4x+4y$。"
+      },
+      {
+        "title": "代入",
+        "content": "$=4\\times(-1)+(4)\\times(2)=4$。"
+      }
+    ],
+    "commonMistakes": [
+      "对 $x$ 求导时把含 $y$ 的项也求导。"
+    ],
+    "errorTags": [
+      "偏导数",
+      "对x求偏导"
+    ],
+    "correctionAdvice": "把另一个变量视为常数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-065",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "幂函数的偏导数",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "设 $z=x^{2}y^{3}$，则 $\\frac{\\partial z}{\\partial x}(1,1)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2$"
+      },
+      {
+        "key": "B",
+        "text": "$3$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "偏导",
+        "content": "对 $x$ 求偏导，把另一个变量视为常数，得 $2 x y^{3}$。"
+      },
+      {
+        "title": "代入",
+        "content": "在 $(1,1)$ 处等于 $2$。"
+      }
+    ],
+    "commonMistakes": [
+      "对某个变量求偏导时把另一个变量也求导。"
+    ],
+    "errorTags": [
+      "偏导数",
+      "幂函数"
+    ],
+    "correctionAdvice": "对一个变量求偏导，其他变量当常数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-066",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "幂函数的偏导数",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "设 $z=x^{2}y^{3}$，则 $\\frac{\\partial z}{\\partial y}(1,1)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4$"
+      },
+      {
+        "key": "B",
+        "text": "$3$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "$5$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "偏导",
+        "content": "对 $y$ 求偏导，把另一个变量视为常数，得 $3 x^{2} y^{2}$。"
+      },
+      {
+        "title": "代入",
+        "content": "在 $(1,1)$ 处等于 $3$。"
+      }
+    ],
+    "commonMistakes": [
+      "对某个变量求偏导时把另一个变量也求导。"
+    ],
+    "errorTags": [
+      "偏导数",
+      "幂函数"
+    ],
+    "correctionAdvice": "对一个变量求偏导，其他变量当常数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-067",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "幂函数的偏导数",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "设 $z=x^{3}y^{2}$，则 $\\frac{\\partial z}{\\partial x}(1,1)=$______。",
+    "material": null,
+    "options": [],
+    "answer": "3",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "偏导",
+        "content": "对 $x$ 求偏导，把另一个变量视为常数，得 $3 x^{2} y^{2}$。"
+      },
+      {
+        "title": "代入",
+        "content": "在 $(1,1)$ 处等于 $3$。"
+      }
+    ],
+    "commonMistakes": [
+      "对 y 求偏导时把 x 的指数也减 1。"
+    ],
+    "errorTags": [
+      "偏导数"
+    ],
+    "correctionAdvice": "对谁求偏导，就把谁当变量。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-068",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "幂函数的偏导数",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "设 $z=x^{3}y^{2}$，则 $\\frac{\\partial z}{\\partial y}(1,1)=$______。",
+    "material": null,
+    "options": [],
+    "answer": "2",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "偏导",
+        "content": "对 $y$ 求偏导，把另一个变量视为常数，得 $2 x^{3} y$。"
+      },
+      {
+        "title": "代入",
+        "content": "在 $(1,1)$ 处等于 $2$。"
+      }
+    ],
+    "commonMistakes": [
+      "对 y 求偏导时把 x 的指数也减 1。"
+    ],
+    "errorTags": [
+      "偏导数"
+    ],
+    "correctionAdvice": "对谁求偏导，就把谁当变量。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-069",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "二重积分（矩形区域）",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "设 $D=[0,1]\\times[0,1]$，则 $\\displaystyle\\iint_D(2x+4y)\\,d\\sigma=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3$"
+      },
+      {
+        "key": "B",
+        "text": "$4$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "化累次积分",
+        "content": "$\\int_0^1\\!\\int_0^1(2x+4y)\\,dx\\,dy$。"
+      },
+      {
+        "title": "计算",
+        "content": "$=\\frac{2}{2}+\\frac{4}{2}=3$。"
+      }
+    ],
+    "commonMistakes": [
+      "先对 x 积分时忘了 $y$ 是常数。"
+    ],
+    "errorTags": [
+      "二重积分",
+      "矩形区域"
+    ],
+    "correctionAdvice": "矩形区域可化为累次积分；注意积分变量。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-070",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "二重积分（矩形区域）",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "设 $D=[0,1]\\times[0,1]$，则 $\\displaystyle\\iint_D(4x+2y)\\,d\\sigma=$______。",
+    "material": null,
+    "options": [],
+    "answer": "3",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "化累次积分",
+        "content": "$\\int_0^1\\!\\int_0^1(4x+2y)\\,dx\\,dy$。"
+      },
+      {
+        "title": "计算",
+        "content": "$=\\frac{4}{2}+\\frac{2}{2}=3$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\iint$ 当成一次积分，漏掉另一层。"
+    ],
+    "errorTags": [
+      "二重积分"
+    ],
+    "correctionAdvice": "先对内层变量积分，再对外层积分。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-071",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "二重积分（矩形区域）",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "设 $D=[0,1]\\times[0,1]$，则 $\\displaystyle\\iint_D(6x+2y)\\,d\\sigma=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5$"
+      },
+      {
+        "key": "B",
+        "text": "$3$"
+      },
+      {
+        "key": "C",
+        "text": "$4$"
+      },
+      {
+        "key": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "化累次积分",
+        "content": "$\\int_0^1\\!\\int_0^1(6x+2y)\\,dx\\,dy$。"
+      },
+      {
+        "title": "计算",
+        "content": "$=\\frac{6}{2}+\\frac{2}{2}=4$。"
+      }
+    ],
+    "commonMistakes": [
+      "先对 x 积分时忘了 $y$ 是常数。"
+    ],
+    "errorTags": [
+      "二重积分",
+      "矩形区域"
+    ],
+    "correctionAdvice": "矩形区域可化为累次积分；注意积分变量。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-072",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "二重积分的计算",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "设 $D=[0,1]\\times[0,2]$，则 $\\displaystyle\\iint_D 3\\,d\\sigma=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$7$"
+      },
+      {
+        "key": "B",
+        "text": "$8$"
+      },
+      {
+        "key": "C",
+        "text": "$9$"
+      },
+      {
+        "key": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "化为累次积分",
+        "content": "区域 $D=[0,1]\\times[0,2]$，被积函数 $3$。"
+      },
+      {
+        "title": "计算",
+        "content": "积分为 $6$。"
+      }
+    ],
+    "commonMistakes": [
+      "常数被积函数忘记乘区域面积，或上下限代错。"
+    ],
+    "errorTags": [
+      "二重积分",
+      "区域面积"
+    ],
+    "correctionAdvice": "常数二重积分=常数×区域面积；变函数按累次积分。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-073",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "二重积分的计算",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "设 $D=[0,2]\\times[0,2]$，则 $\\displaystyle\\iint_D 5\\,d\\sigma=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$20$"
+      },
+      {
+        "key": "B",
+        "text": "$21$"
+      },
+      {
+        "key": "C",
+        "text": "$22$"
+      },
+      {
+        "key": "D",
+        "text": "$23$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "化为累次积分",
+        "content": "区域 $D=[0,2]\\times[0,2]$，被积函数 $5$。"
+      },
+      {
+        "title": "计算",
+        "content": "积分为 $20$。"
+      }
+    ],
+    "commonMistakes": [
+      "常数被积函数忘记乘区域面积，或上下限代错。"
+    ],
+    "errorTags": [
+      "二重积分",
+      "区域面积"
+    ],
+    "correctionAdvice": "常数二重积分=常数×区域面积；变函数按累次积分。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-074",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "二重积分的计算",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "设 $D=[0,2]\\times[0,1]$，则 $\\displaystyle\\iint_D x\\,d\\sigma=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3$"
+      },
+      {
+        "key": "B",
+        "text": "$2$"
+      },
+      {
+        "key": "C",
+        "text": "$4$"
+      },
+      {
+        "key": "D",
+        "text": "$5$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "化为累次积分",
+        "content": "区域 $D=[0,2]\\times[0,1]$，被积函数 $x$。"
+      },
+      {
+        "title": "计算",
+        "content": "积分为 $2$。"
+      }
+    ],
+    "commonMistakes": [
+      "常数被积函数忘记乘区域面积，或上下限代错。"
+    ],
+    "errorTags": [
+      "二重积分",
+      "区域面积"
+    ],
+    "correctionAdvice": "常数二重积分=常数×区域面积；变函数按累次积分。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-075",
+    "subject": "math",
+    "chapter": "多元函数微积分",
+    "knowledgePoint": "二重积分的计算",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "设 $D=[0,1]\\times[0,2]$，则 $\\displaystyle\\iint_D y\\,d\\sigma=$______。",
+    "material": null,
+    "options": [],
+    "answer": "2",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "化为累次积分",
+        "content": "区域 $D=[0,1]\\times[0,2]$，被积函数 $y$。"
+      },
+      {
+        "title": "计算",
+        "content": "积分为 $2$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 y 的积分区间和 x 的积分区间弄反。"
+    ],
+    "errorTags": [
+      "二重积分"
+    ],
+    "correctionAdvice": "先写对区域上下限，再逐层积分。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-076",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "等比级数的和",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "级数 $\\displaystyle\\sum_{n=0}^{\\infty}\\left(\\frac{1}{2}\\right)^n$ 的和为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\infty$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "等比级数",
+        "content": "首项 $a=1$，公比 $q=\\frac1{2}$，且 $|q|<1$。"
+      },
+      {
+        "title": "求和",
+        "content": "$S=\\frac{a}{1-q}=\\frac{1}{1-\\frac1{2}}=\\frac{2}{1}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把首项当成 $\\frac1k$，或公比看错。"
+    ],
+    "errorTags": [
+      "等比级数",
+      "求和公式"
+    ],
+    "correctionAdvice": "先找首项和公比，$|q|<1$ 时 $S=a/(1-q)$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-077",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "等比级数的和",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "级数 $\\displaystyle\\sum_{n=0}^{\\infty}\\left(\\frac{1}{3}\\right)^n$ 的和为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$1$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\infty$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "等比级数",
+        "content": "首项 $a=1$，公比 $q=\\frac1{3}$，且 $|q|<1$。"
+      },
+      {
+        "title": "求和",
+        "content": "$S=\\frac{a}{1-q}=\\frac{1}{1-\\frac1{3}}=\\frac{3}{2}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把首项当成 $\\frac1k$，或公比看错。"
+    ],
+    "errorTags": [
+      "等比级数",
+      "求和公式"
+    ],
+    "correctionAdvice": "先找首项和公比，$|q|<1$ 时 $S=a/(1-q)$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-078",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "等比级数的和",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "级数 $\\displaystyle\\sum_{n=0}^{\\infty}\\left(\\frac{1}{4}\\right)^n$ 的和为______。",
+    "material": null,
+    "options": [],
+    "answer": "4/3",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "等比级数",
+        "content": "首项 $a=1$，公比 $q=\\frac1{4}$，且 $|q|<1$。"
+      },
+      {
+        "title": "求和",
+        "content": "$S=\\frac{a}{1-q}=\\frac{1}{1-\\frac1{4}}=\\frac{4}{3}$。"
+      }
+    ],
+    "commonMistakes": [
+      "求和公式的分子分母颠倒。"
+    ],
+    "errorTags": [
+      "等比级数",
+      "求和公式"
+    ],
+    "correctionAdvice": "记住 $S=\\frac{a}{1-q}$，并确认 $|q|<1$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-079",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "等比级数的和",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "级数 $\\displaystyle\\sum_{n=0}^{\\infty}\\left(\\frac{1}{5}\\right)^n$ 的和为______。",
+    "material": null,
+    "options": [],
+    "answer": "5/4",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "等比级数",
+        "content": "首项 $a=1$，公比 $q=\\frac1{5}$，且 $|q|<1$。"
+      },
+      {
+        "title": "求和",
+        "content": "$S=\\frac{a}{1-q}=\\frac{1}{1-\\frac1{5}}=\\frac{5}{4}$。"
+      }
+    ],
+    "commonMistakes": [
+      "求和公式的分子分母颠倒。"
+    ],
+    "errorTags": [
+      "等比级数",
+      "求和公式"
+    ],
+    "correctionAdvice": "记住 $S=\\frac{a}{1-q}$，并确认 $|q|<1$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-080",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "等比级数的和",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "级数 $\\displaystyle\\sum_{n=0}^{\\infty}\\left(\\frac{1}{6}\\right)^n$ 的和为______。",
+    "material": null,
+    "options": [],
+    "answer": "6/5",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "等比级数",
+        "content": "首项 $a=1$，公比 $q=\\frac1{6}$，且 $|q|<1$。"
+      },
+      {
+        "title": "求和",
+        "content": "$S=\\frac{a}{1-q}=\\frac{1}{1-\\frac1{6}}=\\frac{6}{5}$。"
+      }
+    ],
+    "commonMistakes": [
+      "求和公式的分子分母颠倒。"
+    ],
+    "errorTags": [
+      "等比级数",
+      "求和公式"
+    ],
+    "correctionAdvice": "记住 $S=\\frac{a}{1-q}$，并确认 $|q|<1$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-081",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "等比级数的和",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac{1}{2}\\right)^n$ 的和为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "$\\infty$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "等比级数",
+        "content": "首项 $a=\\frac1{2}$，公比 $q=\\frac1{2}$。"
+      },
+      {
+        "title": "求和",
+        "content": "$S=\\frac{a}{1-q}=\\frac{1/2}{1-1/2}=\\frac1{1}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把从 $n=1$ 开始的首项误当成 1。"
+    ],
+    "errorTags": [
+      "等比级数",
+      "首项"
+    ],
+    "correctionAdvice": "从 $n=1$ 开始时首项是 $q$，不是 1。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-082",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "等比级数的和",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac{1}{3}\\right)^n$ 的和为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "$\\infty$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "等比级数",
+        "content": "首项 $a=\\frac1{3}$，公比 $q=\\frac1{3}$。"
+      },
+      {
+        "title": "求和",
+        "content": "$S=\\frac{a}{1-q}=\\frac{1/3}{1-1/3}=\\frac1{2}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把从 $n=1$ 开始的首项误当成 1。"
+    ],
+    "errorTags": [
+      "等比级数",
+      "首项"
+    ],
+    "correctionAdvice": "从 $n=1$ 开始时首项是 $q$，不是 1。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-083",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "等比级数的和",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac{1}{4}\\right)^n$ 的和为______。",
+    "material": null,
+    "options": [],
+    "answer": "1/3",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "等比级数",
+        "content": "首项 $a=\\frac1{4}$，公比 $q=\\frac1{4}$。"
+      },
+      {
+        "title": "求和",
+        "content": "$S=\\frac{a}{1-q}=\\frac{1/4}{1-1/4}=\\frac1{3}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\sum_{n=1}^\\infty(1/k)^n$ 当成 $k/(k-1)$。"
+    ],
+    "errorTags": [
+      "等比级数",
+      "首项"
+    ],
+    "correctionAdvice": "从 $n=1$ 开始，首项是 $1/k$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-084",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "等比级数的和",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac{1}{5}\\right)^n$ 的和为______。",
+    "material": null,
+    "options": [],
+    "answer": "1/4",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "等比级数",
+        "content": "首项 $a=\\frac1{5}$，公比 $q=\\frac1{5}$。"
+      },
+      {
+        "title": "求和",
+        "content": "$S=\\frac{a}{1-q}=\\frac{1/5}{1-1/5}=\\frac1{4}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\sum_{n=1}^\\infty(1/k)^n$ 当成 $k/(k-1)$。"
+    ],
+    "errorTags": [
+      "等比级数",
+      "首项"
+    ],
+    "correctionAdvice": "从 $n=1$ 开始，首项是 $1/k$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-085",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "p-级数的敛散性",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "关于 $p$-级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{1}{n^{2}}$，下列说法正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "收敛"
+      },
+      {
+        "key": "B",
+        "text": "发散"
+      },
+      {
+        "key": "C",
+        "text": "和为 0"
+      },
+      {
+        "key": "D",
+        "text": "无法判断"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "p-级数判别",
+        "content": "当 $p>1$ 时收敛；当 $p\\le 1$ 时发散。"
+      },
+      {
+        "title": "判断",
+        "content": "这里 $p=2$，所以$收敛$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $p=1$ 的调和级数误判为收敛。"
+    ],
+    "errorTags": [
+      "p-级数",
+      "敛散性"
+    ],
+    "correctionAdvice": "记住 $p>1$ 收敛，$p\\le1$ 发散；$p=1$ 是调和级数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-086",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "p-级数的敛散性",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "关于 $p$-级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{1}{n^{3}}$，下列说法正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "发散"
+      },
+      {
+        "key": "B",
+        "text": "收敛"
+      },
+      {
+        "key": "C",
+        "text": "和为 0"
+      },
+      {
+        "key": "D",
+        "text": "无法判断"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "p-级数判别",
+        "content": "当 $p>1$ 时收敛；当 $p\\le 1$ 时发散。"
+      },
+      {
+        "title": "判断",
+        "content": "这里 $p=3$，所以$收敛$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $p=1$ 的调和级数误判为收敛。"
+    ],
+    "errorTags": [
+      "p-级数",
+      "敛散性"
+    ],
+    "correctionAdvice": "记住 $p>1$ 收敛，$p\\le1$ 发散；$p=1$ 是调和级数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-087",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "p-级数的敛散性",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "关于 $p$-级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{1}{n^{1}}$，下列说法正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "收敛"
+      },
+      {
+        "key": "B",
+        "text": "和为 0"
+      },
+      {
+        "key": "C",
+        "text": "发散"
+      },
+      {
+        "key": "D",
+        "text": "无法判断"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "p-级数判别",
+        "content": "当 $p>1$ 时收敛；当 $p\\le 1$ 时发散。"
+      },
+      {
+        "title": "判断",
+        "content": "这里 $p=1$，所以$发散$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $p=1$ 的调和级数误判为收敛。"
+    ],
+    "errorTags": [
+      "p-级数",
+      "敛散性"
+    ],
+    "correctionAdvice": "记住 $p>1$ 收敛，$p\\le1$ 发散；$p=1$ 是调和级数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-088",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "p-级数的敛散性",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "关于 $p$-级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{1}{n^{\\frac{1}{2}}}$，下列说法正确的是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "收敛"
+      },
+      {
+        "key": "B",
+        "text": "和为 0"
+      },
+      {
+        "key": "C",
+        "text": "无法判断"
+      },
+      {
+        "key": "D",
+        "text": "发散"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "p-级数判别",
+        "content": "当 $p>1$ 时收敛；当 $p\\le 1$ 时发散。"
+      },
+      {
+        "title": "判断",
+        "content": "这里 $p=\\frac{1}{2}$，所以$发散$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $p=1$ 的调和级数误判为收敛。"
+    ],
+    "errorTags": [
+      "p-级数",
+      "敛散性"
+    ],
+    "correctionAdvice": "记住 $p>1$ 收敛，$p\\le1$ 发散；$p=1$ 是调和级数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-089",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "等比级数的敛散性",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac{2}{3}\\right)^n$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "收敛"
+      },
+      {
+        "key": "B",
+        "text": "发散"
+      },
+      {
+        "key": "C",
+        "text": "和为 0"
+      },
+      {
+        "key": "D",
+        "text": "无法判断"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "等比级数",
+        "content": "公比 $q=\\frac{2}{3}$。"
+      },
+      {
+        "title": "判别",
+        "content": "$|q|1$，所以级数$收敛$。"
+      }
+    ],
+    "commonMistakes": [
+      "只看通项趋于 0，忽略公比绝对值。"
+    ],
+    "errorTags": [
+      "等比级数",
+      "敛散性"
+    ],
+    "correctionAdvice": "等比级数 $|q|<1$ 收敛，$|q|\\ge1$ 发散。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-090",
+    "subject": "math",
+    "chapter": "无穷级数",
+    "knowledgePoint": "等比级数的敛散性",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac{3}{2}\\right)^n$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "收敛"
+      },
+      {
+        "key": "B",
+        "text": "发散"
+      },
+      {
+        "key": "C",
+        "text": "和为 0"
+      },
+      {
+        "key": "D",
+        "text": "无法判断"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "等比级数",
+        "content": "公比 $q=\\frac{3}{2}$。"
+      },
+      {
+        "title": "判别",
+        "content": "$|q|>1$，所以级数$发散$。"
+      }
+    ],
+    "commonMistakes": [
+      "只看通项趋于 0，忽略公比绝对值。"
+    ],
+    "errorTags": [
+      "等比级数",
+      "敛散性"
+    ],
+    "correctionAdvice": "等比级数 $|q|<1$ 收敛，$|q|\\ge1$ 发散。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-091",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "可分离变量的微分方程",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "微分方程 $y'=2y$ 的通解为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$y=C e^{-2x}$"
+      },
+      {
+        "key": "B",
+        "text": "$y=2C e^x$"
+      },
+      {
+        "key": "C",
+        "text": "$y=C e^{2x}$"
+      },
+      {
+        "key": "D",
+        "text": "$y=C x^{2}$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "分离变量",
+        "content": "$\\frac{dy}{y}=k\\,dx$。"
+      },
+      {
+        "title": "积分",
+        "content": "$\\ln|y|=2x+C_0$，即 $y=C e^{2x}$。"
+      }
+    ],
+    "commonMistakes": [
+      "指数上的符号写反，或者把 $y'=ky$ 当成幂函数。"
+    ],
+    "errorTags": [
+      "分离变量",
+      "通解"
+    ],
+    "correctionAdvice": "先分离变量再积分；$y'=ky$ 的通解是 $Ce^{kx}$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-092",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "可分离变量的微分方程",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "微分方程 $y'=3y$ 的通解为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$y=C e^{-3x}$"
+      },
+      {
+        "key": "B",
+        "text": "$y=3C e^x$"
+      },
+      {
+        "key": "C",
+        "text": "$y=C x^{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$y=C e^{3x}$"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "分离变量",
+        "content": "$\\frac{dy}{y}=k\\,dx$。"
+      },
+      {
+        "title": "积分",
+        "content": "$\\ln|y|=3x+C_0$，即 $y=C e^{3x}$。"
+      }
+    ],
+    "commonMistakes": [
+      "指数上的符号写反，或者把 $y'=ky$ 当成幂函数。"
+    ],
+    "errorTags": [
+      "分离变量",
+      "通解"
+    ],
+    "correctionAdvice": "先分离变量再积分；$y'=ky$ 的通解是 $Ce^{kx}$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-093",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "可分离变量的微分方程",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "微分方程 $y'=5y$ 的通解为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$y=C e^{5x}$"
+      },
+      {
+        "key": "B",
+        "text": "$y=C e^{-5x}$"
+      },
+      {
+        "key": "C",
+        "text": "$y=5C e^x$"
+      },
+      {
+        "key": "D",
+        "text": "$y=C x^{5}$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "分离变量",
+        "content": "$\\frac{dy}{y}=k\\,dx$。"
+      },
+      {
+        "title": "积分",
+        "content": "$\\ln|y|=5x+C_0$，即 $y=C e^{5x}$。"
+      }
+    ],
+    "commonMistakes": [
+      "指数上的符号写反，或者把 $y'=ky$ 当成幂函数。"
+    ],
+    "errorTags": [
+      "分离变量",
+      "通解"
+    ],
+    "correctionAdvice": "先分离变量再积分；$y'=ky$ 的通解是 $Ce^{kx}$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-094",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "初值问题",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "微分方程 $y'=2y$ 满足 $y(0)=1$ 的解在 $x=1$ 处的值为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2e$"
+      },
+      {
+        "key": "B",
+        "text": "$e^{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$e$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "通解",
+        "content": "$y=C e^{2x}$。"
+      },
+      {
+        "title": "定常数",
+        "content": "由 $y(0)=1$ 得 $C=1$。"
+      },
+      {
+        "title": "求值",
+        "content": "$y(1)=e^{2}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $e^{kx}$ 在 $x=1$ 处算成 $ke$。"
+    ],
+    "errorTags": [
+      "初值问题",
+      "指数函数"
+    ],
+    "correctionAdvice": "先求通解，再用初始条件确定常数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-095",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "初值问题",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "微分方程 $y'=3y$ 满足 $y(0)=1$ 的解在 $x=1$ 处的值为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3e$"
+      },
+      {
+        "key": "B",
+        "text": "$e$"
+      },
+      {
+        "key": "C",
+        "text": "$e^{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "通解",
+        "content": "$y=C e^{3x}$。"
+      },
+      {
+        "title": "定常数",
+        "content": "由 $y(0)=1$ 得 $C=1$。"
+      },
+      {
+        "title": "求值",
+        "content": "$y(1)=e^{3}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $e^{kx}$ 在 $x=1$ 处算成 $ke$。"
+    ],
+    "errorTags": [
+      "初值问题",
+      "指数函数"
+    ],
+    "correctionAdvice": "先求通解，再用初始条件确定常数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-096",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "初值问题",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "微分方程 $y'=4y$ 满足 $y(0)=1$ 的解在 $x=1$ 处的值为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4e$"
+      },
+      {
+        "key": "B",
+        "text": "$e$"
+      },
+      {
+        "key": "C",
+        "text": "$4$"
+      },
+      {
+        "key": "D",
+        "text": "$e^{4}$"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "通解",
+        "content": "$y=C e^{4x}$。"
+      },
+      {
+        "title": "定常数",
+        "content": "由 $y(0)=1$ 得 $C=1$。"
+      },
+      {
+        "title": "求值",
+        "content": "$y(1)=e^{4}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $e^{kx}$ 在 $x=1$ 处算成 $ke$。"
+    ],
+    "errorTags": [
+      "初值问题",
+      "指数函数"
+    ],
+    "correctionAdvice": "先求通解，再用初始条件确定常数。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-097",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "直接积分型微分方程",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "微分方程 $y'=2x$ 的通解为______。",
+    "material": null,
+    "options": [],
+    "answer": "x^2+C",
+    "answerAliases": [
+      "x^2+C"
+    ],
+    "explanationSteps": [
+      {
+        "title": "积分",
+        "content": "$y=\\int 2x\\,dx=x^2+C$。"
+      }
+    ],
+    "commonMistakes": [
+      "积分后漏写任意常数 $C$。"
+    ],
+    "errorTags": [
+      "直接积分",
+      "任意常数"
+    ],
+    "correctionAdvice": "不定积分结果要加任意常数 $C$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-098",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "直接积分型微分方程",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "微分方程 $y'=4x$ 的通解为______。",
+    "material": null,
+    "options": [],
+    "answer": "2x^2+C",
+    "answerAliases": [
+      "2x^2+C"
+    ],
+    "explanationSteps": [
+      {
+        "title": "积分",
+        "content": "$y=\\int 4x\\,dx=2x^2+C$。"
+      }
+    ],
+    "commonMistakes": [
+      "积分后漏写任意常数 $C$。"
+    ],
+    "errorTags": [
+      "直接积分",
+      "任意常数"
+    ],
+    "correctionAdvice": "不定积分结果要加任意常数 $C$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-099",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "直接积分型微分方程",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "微分方程 $y'=6x$ 的通解为______。",
+    "material": null,
+    "options": [],
+    "answer": "3x^2+C",
+    "answerAliases": [
+      "3x^2+C"
+    ],
+    "explanationSteps": [
+      {
+        "title": "积分",
+        "content": "$y=\\int 6x\\,dx=3x^2+C$。"
+      }
+    ],
+    "commonMistakes": [
+      "积分后漏写任意常数 $C$。"
+    ],
+    "errorTags": [
+      "直接积分",
+      "任意常数"
+    ],
+    "correctionAdvice": "不定积分结果要加任意常数 $C$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-100",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "直接积分型微分方程",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "微分方程 $y'=2$ 的通解为______。",
+    "material": null,
+    "options": [],
+    "answer": "2x+C",
+    "answerAliases": [
+      "2x+C"
+    ],
+    "explanationSteps": [
+      {
+        "title": "积分",
+        "content": "对两边积分：$y=\\int 2\\,dx=2x+C$。"
+      }
+    ],
+    "commonMistakes": [
+      "积分后漏写任意常数 $C$。"
+    ],
+    "errorTags": [
+      "直接积分",
+      "任意常数"
+    ],
+    "correctionAdvice": "不定积分结果要加任意常数 $C$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-101",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "直接积分型微分方程",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "微分方程 $y'=1$ 的通解为______。",
+    "material": null,
+    "options": [],
+    "answer": "x+C",
+    "answerAliases": [
+      "x+C"
+    ],
+    "explanationSteps": [
+      {
+        "title": "积分",
+        "content": "对两边积分：$y=\\int 1\\,dx=x+C$。"
+      }
+    ],
+    "commonMistakes": [
+      "积分后漏写任意常数 $C$。"
+    ],
+    "errorTags": [
+      "直接积分",
+      "任意常数"
+    ],
+    "correctionAdvice": "不定积分结果要加任意常数 $C$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-102",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "二阶常系数齐次线性微分方程",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "微分方程 $y''-3y'+2y=0$ 的通解为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$$C_1e^{2x}+C_2e^{3x}$$"
+      },
+      {
+        "key": "B",
+        "text": "$C_1e^{x}+C_2e^{2x}$"
+      },
+      {
+        "key": "C",
+        "text": "$$C_1e^{x}+C_2xe^{2x}$$"
+      },
+      {
+        "key": "D",
+        "text": "$$C_1+C_2e^{2x}$$"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "特征方程",
+        "content": "$r^2-3r+2=0$，解得 $r_1=1$，$r_2=2$。"
+      },
+      {
+        "title": "写通解",
+        "content": "$y=C_1e^{x}+C_2e^{2x}$。"
+      }
+    ],
+    "commonMistakes": [
+      "特征方程的根求错，或把两个不相等的实根写成重根形式。"
+    ],
+    "errorTags": [
+      "特征方程",
+      "二阶常系数"
+    ],
+    "correctionAdvice": "先解特征方程；两个不同实根 $r_1,r_2$ 时通解为 $C_1e^{r_1x}+C_2e^{r_2x}$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-103",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "二阶常系数齐次线性微分方程",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "微分方程 $y''-5y'+6y=0$ 的通解为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$$C_1e^{2x}+C_2e^{5x}$$"
+      },
+      {
+        "key": "B",
+        "text": "$$C_1e^{x}+C_2e^{3x}$$"
+      },
+      {
+        "key": "C",
+        "text": "$C_1e^{2x}+C_2e^{3x}$"
+      },
+      {
+        "key": "D",
+        "text": "$$C_1e^{2x}+C_2xe^{3x}$$"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "特征方程",
+        "content": "$r^2-5r+6=0$，解得 $r_1=2$，$r_2=3$。"
+      },
+      {
+        "title": "写通解",
+        "content": "$y=C_1e^{2x}+C_2e^{3x}$。"
+      }
+    ],
+    "commonMistakes": [
+      "特征方程的根求错，或把两个不相等的实根写成重根形式。"
+    ],
+    "errorTags": [
+      "特征方程",
+      "二阶常系数"
+    ],
+    "correctionAdvice": "先解特征方程；两个不同实根 $r_1,r_2$ 时通解为 $C_1e^{r_1x}+C_2e^{r_2x}$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-104",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "二阶常系数齐次线性微分方程",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "微分方程 $y''-4y'+3y=0$ 的通解为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$$C_1e^{x}+C_2e^{4x}$$"
+      },
+      {
+        "key": "B",
+        "text": "$$C_1e^{3x}+C_2xe^{x}$$"
+      },
+      {
+        "key": "C",
+        "text": "$$C_1e^{x}+C_2e^{2x}$$"
+      },
+      {
+        "key": "D",
+        "text": "$C_1e^{x}+C_2e^{3x}$"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "特征方程",
+        "content": "$r^2-4r+3=0$，解得 $r_1=1$，$r_2=3$。"
+      },
+      {
+        "title": "写通解",
+        "content": "$y=C_1e^{x}+C_2e^{3x}$。"
+      }
+    ],
+    "commonMistakes": [
+      "特征方程的根求错，或把两个不相等的实根写成重根形式。"
+    ],
+    "errorTags": [
+      "特征方程",
+      "二阶常系数"
+    ],
+    "correctionAdvice": "先解特征方程；两个不同实根 $r_1,r_2$ 时通解为 $C_1e^{r_1x}+C_2e^{r_2x}$。",
+    "version": 1
+  },
+  {
+    "id": "math-easy-105",
+    "subject": "math",
+    "chapter": "常微分方程",
+    "knowledgePoint": "二阶常系数齐次线性微分方程",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "微分方程 $y''-7y'+10y=0$ 的通解为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$C_1e^{2x}+C_2e^{5x}$"
+      },
+      {
+        "key": "B",
+        "text": "$$C_1e^{2x}+C_2e^{7x}$$"
+      },
+      {
+        "key": "C",
+        "text": "$$C_1e^{x}+C_2e^{5x}$$"
+      },
+      {
+        "key": "D",
+        "text": "$$C_1e^{2x}+C_2xe^{5x}$$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "特征方程",
+        "content": "$r^2-7r+10=0$，解得 $r_1=2$，$r_2=5$。"
+      },
+      {
+        "title": "写通解",
+        "content": "$y=C_1e^{2x}+C_2e^{5x}$。"
+      }
+    ],
+    "commonMistakes": [
+      "特征方程的根求错，或把两个不相等的实根写成重根形式。"
+    ],
+    "errorTags": [
+      "特征方程",
+      "二阶常系数"
+    ],
+    "correctionAdvice": "先解特征方程；两个不同实根 $r_1,r_2$ 时通解为 $C_1e^{r_1x}+C_2e^{r_2x}$。",
+    "version": 1
+  },
+  {
+    "id": "math-split-001",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "分式函数的定义域",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "函数 $f(x)=\\dfrac{1}{x-2}$ 的定义域为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$x\\ne 2$"
+      },
+      {
+        "key": "B",
+        "text": "$x>2$"
+      },
+      {
+        "key": "C",
+        "text": "$x\\ne 0$"
+      },
+      {
+        "key": "D",
+        "text": "$x\\ge 2$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "分母不能为 0",
+        "content": "分式要有意义，必须 $x-2\\ne0$。"
+      },
+      {
+        "title": "解得",
+        "content": "$x\\ne2$，定义域为 $(-\\infty,2)\\cup(2,+\\infty)$。"
+      }
+    ],
+    "commonMistakes": [
+      "把分母不等于 0 记成 $x>2$，或误以为定义域只能是正数。"
+    ],
+    "errorTags": [
+      "函数定义域",
+      "分式"
+    ],
+    "correctionAdvice": "分式函数先看分母，令分母不为 0。",
+    "version": 1
+  },
+  {
+    "id": "math-split-002",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "根式函数的定义域",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "函数 $f(x)=\\sqrt{x-3}$ 的定义域为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$x\\ge 3$"
+      },
+      {
+        "key": "B",
+        "text": "$x>3$"
+      },
+      {
+        "key": "C",
+        "text": "$x\\le 3$"
+      },
+      {
+        "key": "D",
+        "text": "$x\\ne 3$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "根号内非负",
+        "content": "偶次根式要有意义，必须 $x-3\\ge0$。"
+      },
+      {
+        "title": "解得",
+        "content": "$x\\ge3$，定义域为 $[3,+\\infty)$。"
+      }
+    ],
+    "commonMistakes": [
+      "把“非负”写成 $x>3$，漏掉端点 3。"
+    ],
+    "errorTags": [
+      "函数定义域",
+      "根式"
+    ],
+    "correctionAdvice": "偶次根号内 ≥0；等号要保留。",
+    "version": 1
+  },
+  {
+    "id": "math-split-003",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "对数函数的定义域",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "函数 $f(x)=\\ln(x+1)$ 的定义域为______。",
+    "material": null,
+    "options": [],
+    "answer": "x>-1",
+    "answerAliases": [
+      "x > -1",
+      "(-1,+∞)"
+    ],
+    "explanationSteps": [
+      {
+        "title": "真数大于 0",
+        "content": "对数要有意义，必须 $x+1>0$。"
+      },
+      {
+        "title": "解得",
+        "content": "$x>-1$，定义域为 $(-1,+\\infty)$。"
+      }
+    ],
+    "commonMistakes": [
+      "把真数大于 0 写成 $\\ge0$。"
+    ],
+    "errorTags": [
+      "函数定义域",
+      "对数"
+    ],
+    "correctionAdvice": "对数真数必须严格大于 0。",
+    "version": 1
+  },
+  {
+    "id": "math-split-004",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "直接代入求函数值",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=x^2+1$，则 $f(2)=$______。",
+    "material": null,
+    "options": [],
+    "answer": "5",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "代入",
+        "content": "把 $x=2$ 代入 $f(x)=x^2+1$。"
+      },
+      {
+        "title": "计算",
+        "content": "$2^2+1=4+1=5$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $2^2$ 算成 4 之后忘记加 1。"
+    ],
+    "errorTags": [
+      "函数值",
+      "代入"
+    ],
+    "correctionAdvice": "先算平方，再加常数。",
+    "version": 1
+  },
+  {
+    "id": "math-split-005",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "直接代入求函数值",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=2x-3$，则 $f(1)=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$-1$"
+      },
+      {
+        "key": "B",
+        "text": "$1$"
+      },
+      {
+        "key": "C",
+        "text": "$-3$"
+      },
+      {
+        "key": "D",
+        "text": "$5$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "代入",
+        "content": "把 $x=1$ 代入。"
+      },
+      {
+        "title": "计算",
+        "content": "$2\\times1-3=-1$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $2\\times1-3$ 算成 $1-3=-2$。"
+    ],
+    "errorTags": [
+      "函数值",
+      "代入"
+    ],
+    "correctionAdvice": "代入后按顺序计算。",
+    "version": 1
+  },
+  {
+    "id": "math-split-006",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "复合函数求值",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "已知 $f(x)=x^2+1$，则 $f(f(1))=$（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5$"
+      },
+      {
+        "key": "B",
+        "text": "$2$"
+      },
+      {
+        "key": "C",
+        "text": "$4$"
+      },
+      {
+        "key": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "先算内层",
+        "content": "$f(1)=1^2+1=2$。"
+      },
+      {
+        "title": "再算外层",
+        "content": "$f(2)=2^2+1=5$。"
+      }
+    ],
+    "commonMistakes": [
+      "直接算成 $f(1)=2$，忘记再代入一次。"
+    ],
+    "errorTags": [
+      "复合函数",
+      "由内到外"
+    ],
+    "correctionAdvice": "从最内层的 $f(1)$ 开始，一层一层向外算。",
+    "version": 1
+  },
+  {
+    "id": "math-split-007",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "函数的奇偶性",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "函数 $f(x)=x^3+x$ 的奇偶性是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "奇函数"
+      },
+      {
+        "key": "B",
+        "text": "偶函数"
+      },
+      {
+        "key": "C",
+        "text": "非奇非偶函数"
+      },
+      {
+        "key": "D",
+        "text": "既奇又偶函数"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "定义域",
+        "content": "定义域为 $\\mathbb{R}$，关于原点对称。"
+      },
+      {
+        "title": "判断",
+        "content": "$f(-x)=(-x)^3+(-x)=-x^3-x=-f(x)$，所以为奇函数。"
+      }
+    ],
+    "commonMistakes": [
+      "只检查定义域，没有比较 $f(-x)$ 与 $f(x)$。"
+    ],
+    "errorTags": [
+      "函数奇偶性",
+      "定义域对称"
+    ],
+    "correctionAdvice": "先看定义域是否关于原点对称，再算 $f(-x)$。",
+    "version": 1
+  },
+  {
+    "id": "math-split-008",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "函数的奇偶性",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "函数 $f(x)=x^2+2$ 的奇偶性是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "偶函数"
+      },
+      {
+        "key": "B",
+        "text": "奇函数"
+      },
+      {
+        "key": "C",
+        "text": "非奇非偶函数"
+      },
+      {
+        "key": "D",
+        "text": "既奇又偶函数"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "定义域",
+        "content": "定义域为 $\\mathbb{R}$，关于原点对称。"
+      },
+      {
+        "title": "判断",
+        "content": "$f(-x)=(-x)^2+2=x^2+2=f(x)$，所以为偶函数。"
+      }
+    ],
+    "commonMistakes": [
+      "把偶函数误记成奇函数。"
+    ],
+    "errorTags": [
+      "函数奇偶性",
+      "定义域对称"
+    ],
+    "correctionAdvice": "若 $f(-x)=f(x)$ 为偶函数；若 $f(-x)=-f(x)$ 为奇函数。",
+    "version": 1
+  },
+  {
+    "id": "math-split-009",
+    "subject": "math",
+    "chapter": "函数",
+    "knowledgePoint": "求反函数",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "函数 $y=2x+1$ 的反函数为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$y=\\dfrac{x-1}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$y=\\dfrac{x+1}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$y=2x-1$"
+      },
+      {
+        "key": "D",
+        "text": "$y=\\dfrac{1}{2}x+1$"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "解出 x",
+        "content": "由 $y=2x+1$ 得 $2x=y-1$，即 $x=\\frac{y-1}{2}$。"
+      },
+      {
+        "title": "交换变量",
+        "content": "交换 $x,y$，得反函数 $y=\\frac{x-1}{2}$。"
+      }
+    ],
+    "commonMistakes": [
+      "没有交换 $x,y$，或把移项符号写错。"
+    ],
+    "errorTags": [
+      "反函数",
+      "解方程"
+    ],
+    "correctionAdvice": "先从原式解出 $x$，再交换 $x$ 与 $y$。",
+    "version": 1
+  },
+  {
+    "id": "math-split-010",
+    "subject": "math",
+    "chapter": "连续",
+    "knowledgePoint": "连续性与待定常数",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "stem": "设 $f(x)=\\begin{cases}\\dfrac{x^2-4}{x-2},&x\\ne2,\\\\ a,&x=2\\end{cases}$ 在 $x=2$ 处连续，则 $a=$______。",
+    "material": null,
+    "options": [],
+    "answer": "4",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求极限",
+        "content": "$\\lim_{x\\to2}\\frac{x^2-4}{x-2}=\\lim_{x\\to2}(x+2)=4$。"
+      },
+      {
+        "title": "连续条件",
+        "content": "连续要求 $a=\\lim_{x\\to2}f(x)=4$。"
+      }
+    ],
+    "commonMistakes": [
+      "直接代入得到 $\\frac00$ 后没有约分。"
+    ],
+    "errorTags": [
+      "连续",
+      "待定常数",
+      "约分"
+    ],
+    "correctionAdvice": "连续 ⇔ 极限值等于该点函数值；先约分求极限。",
+    "version": 1
+  },
+  {
+    "id": "math-split-011",
+    "subject": "math",
+    "chapter": "连续",
+    "knowledgePoint": "间断点类型",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "函数 $f(x)=\\dfrac{1}{x-2}$ 在 $x=2$ 处为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "无穷间断点"
+      },
+      {
+        "key": "B",
+        "text": "可去间断点"
+      },
+      {
+        "key": "C",
+        "text": "跳跃间断点"
+      },
+      {
+        "key": "D",
+        "text": "振荡间断点"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "看极限",
+        "content": "当 $x\\to2$ 时，分母趋于 0，函数值趋于无穷。"
+      },
+      {
+        "title": "判断",
+        "content": "极限为无穷，所以是无穷间断点。"
+      }
+    ],
+    "commonMistakes": [
+      "以为分母为 0 就是可去间断点。"
+    ],
+    "errorTags": [
+      "间断点",
+      "无穷间断点"
+    ],
+    "correctionAdvice": "先看 $x$ 趋近该点时函数是否趋于无穷。",
+    "version": 1
+  },
+  {
+    "id": "math-split-012",
+    "subject": "math",
+    "chapter": "连续",
+    "knowledgePoint": "间断点类型",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "函数 $f(x)=\\dfrac{|x|}{x}$ 在 $x=0$ 处为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "跳跃间断点"
+      },
+      {
+        "key": "B",
+        "text": "可去间断点"
+      },
+      {
+        "key": "C",
+        "text": "无穷间断点"
+      },
+      {
+        "key": "D",
+        "text": "振荡间断点"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求左右极限",
+        "content": "$\\lim_{x\\to0^-}\\frac{|x|}{x}=-1$，$\\lim_{x\\to0^+}\\frac{|x|}{x}=1$。"
+      },
+      {
+        "title": "判断",
+        "content": "左右极限都存在但不相等，所以是跳跃间断点。"
+      }
+    ],
+    "commonMistakes": [
+      "把左右极限算成相等，误判为可去间断点。"
+    ],
+    "errorTags": [
+      "间断点",
+      "左右极限",
+      "绝对值"
+    ],
+    "correctionAdvice": "遇到绝对值先分左右极限。",
+    "version": 1
+  },
+  {
+    "id": "math-split-013",
+    "subject": "math",
+    "chapter": "连续",
+    "knowledgePoint": "间断点类型",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "函数 $f(x)=\\dfrac{x^2-1}{x-1}$ 在 $x=1$ 处为（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "可去间断点"
+      },
+      {
+        "key": "B",
+        "text": "跳跃间断点"
+      },
+      {
+        "key": "C",
+        "text": "无穷间断点"
+      },
+      {
+        "key": "D",
+        "text": "振荡间断点"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "求极限",
+        "content": "$\\lim_{x\\to1}\\frac{x^2-1}{x-1}=\\lim_{x\\to1}(x+1)=2$，极限存在。"
+      },
+      {
+        "title": "判断",
+        "content": "极限存在但函数在 $x=1$ 无定义，所以为可去间断点。"
+      }
+    ],
+    "commonMistakes": [
+      "看到分母为 0 就直接判为无穷间断点。"
+    ],
+    "errorTags": [
+      "间断点",
+      "约分",
+      "可去间断点"
+    ],
+    "correctionAdvice": "先求极限；极限存在但无定义，属于可去间断点。",
+    "version": 1
+  },
+  {
+    "id": "math-split-014",
+    "subject": "math",
+    "chapter": "连续",
+    "knowledgePoint": "连续的定义",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "设函数 $f(x)$ 在 $x=a$ 的某邻域内有定义，若 $\\displaystyle\\lim_{x\\to a}f(x)=f(a)$，则称 $f(x)$ 在 $x=a$ 处（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "连续"
+      },
+      {
+        "key": "B",
+        "text": "可导"
+      },
+      {
+        "key": "C",
+        "text": "取得极大值"
+      },
+      {
+        "key": "D",
+        "text": "间断"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "连续定义",
+        "content": "若 $\\lim_{x\\to a}f(x)=f(a)$，则称 $f(x)$ 在 $x=a$ 处连续。"
+      },
+      {
+        "title": "结论",
+        "content": "选“连续”。"
+      }
+    ],
+    "commonMistakes": [
+      "把连续与可导混为一谈：可导一定连续，但连续不一定可导。"
+    ],
+    "errorTags": [
+      "连续的定义"
+    ],
+    "correctionAdvice": "连续要求极限值等于函数值；可导还需要左右导数存在且相等。",
+    "version": 1
+  },
+  {
+    "id": "math-add-1801",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小代换（指数对数型）",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to 0}\\frac{e^{x}-e^{-x}}{\\ln(1+\\sin x)}$。",
+    "material": null,
+    "options": [],
+    "answer": "2",
+    "answerAliases": [
+      "2"
+    ],
+    "explanationSteps": [
+      {
+        "title": "分子与分母分别等价代换",
+        "content": "当 $x\\to 0$ 时，$e^{x}-e^{-x}=e^{x}(1-e^{-2x})\\sim e^{x}\\cdot 2x\\sim 2x$，且 $\\ln(1+\\sin x)\\sim\\sin x\\sim x$。"
+      },
+      {
+        "title": "代入求极限",
+        "content": "原式 $=\\displaystyle\\lim_{x\\to 0}\\frac{2x}{x}=2$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $e^{x}-e^{-x}$ 误写成 $e^{x}-1$，或忘记提取 $e^{x}$ 后 $1-e^{-2x}\\sim 2x$ 的系数 2；分母忘记先化 $\\ln(1+\\sin x)\\sim\\sin x\\sim x$。"
+    ],
+    "errorTags": [
+      "等价无穷小代换",
+      "指数差",
+      "对数代换"
+    ],
+    "correctionAdvice": "先写成标准形式：$e^u-1\\sim u$（把 $e^x-e^{-x}$ 提公因式）、$\\ln(1+u)\\sim u$、$\\sin u\\sim u$；再逐项替换并核对系数。",
+    "version": 1,
+    "reviewNote": "用户截图提供题（高数一 等价无穷小代换（指数对数型））；按用户要求加入题库，答案经 SymPy 验算；解析为项目整理；非官方真题。",
+    "copyrightNote": "题干来自用户提供的课程视频截图；解析与录入整理为项目撰写；非官方真题。"
+  },
+  {
+    "id": "math-add-1802",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小代换：指数差与对数正弦",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to 0}\\frac{e^{2x}-e^{-2x}}{\\ln(1+\\sin 3x)}$。",
+    "material": null,
+    "options": [],
+    "answer": "4/3",
+    "answerAliases": [
+      "4/3"
+    ],
+    "explanationSteps": [
+      {
+        "title": "分子提公因式",
+        "content": "$e^{2x}-e^{-2x}=e^{2x}(1-e^{-4x})\\sim 1\\cdot 4x=4x$。"
+      },
+      {
+        "title": "分母与结果",
+        "content": "$\\ln(1+\\sin 3x)\\sim\\sin 3x\\sim 3x$，故原式 $=\\displaystyle\\lim_{x\\to 0}\\frac{4x}{3x}=\\dfrac{4}{3}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $1-e^{-4x}$ 的等价量写成 $4x$ 后忘记分子还有系数 1；分母把 $\\sin 3x$ 直接当作 $x$，漏掉系数 3。"
+    ],
+    "errorTags": [
+      "等价无穷小代换",
+      "指数差",
+      "系数遗漏"
+    ],
+    "correctionAdvice": "看到 $e^{ax}-e^{-ax}$ 先提 $e^{ax}$，化为 $e^{ax}(1-e^{-2ax})$；分母 $\\ln(1+\\sin bx)\\sim bx$。",
+    "version": 1,
+    "reviewNote": "按用户截图题型设计的同类独立原创题；答案经 SymPy 验算；解析为项目撰写。",
+    "copyrightNote": "题干与解析为项目按用户要求设计的同类原创题；非官方真题。"
+  },
+  {
+    "id": "math-add-1803",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小代换：对数与指数型",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to 0}\\frac{\\ln(1+\\sin 2x)}{e^{3x}-1}$。",
+    "material": null,
+    "options": [],
+    "answer": "2/3",
+    "answerAliases": [
+      "2/3"
+    ],
+    "explanationSteps": [
+      {
+        "title": "分别等价代换",
+        "content": "$\\ln(1+\\sin 2x)\\sim\\sin 2x\\sim 2x$，$e^{3x}-1\\sim 3x$。"
+      },
+      {
+        "title": "求极限",
+        "content": "原式 $=\\displaystyle\\lim_{x\\to 0}\\frac{2x}{3x}=\\dfrac{2}{3}$。"
+      }
+    ],
+    "commonMistakes": [
+      "分母 $e^{3x}-1$ 漏掉系数 3，算成 2；或把 $\\ln(1+\\sin 2x)$ 只换成 $\\ln(1+2x)$ 后忘记再等价为 $2x$。"
+    ],
+    "errorTags": [
+      "等价无穷小代换",
+      "对数代换",
+      "指数代换"
+    ],
+    "correctionAdvice": "先确认当 $x\\to 0$ 时 $\\sin 2x\\to 0$，可连续使用 $\\ln(1+u)\\sim u$、$\\sin u\\sim u$；分母用 $e^u-1\\sim u$。",
+    "version": 1,
+    "reviewNote": "按用户截图题型设计的同类独立原创题；答案经 SymPy 验算；解析为项目撰写。",
+    "copyrightNote": "题干与解析为项目按用户要求设计的同类原创题；非官方真题。"
+  },
+  {
+    "id": "math-add-1804",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小代换：e^x-1 与 ln(1+3x)",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to 0}\\frac{e^{x}-1}{\\ln(1+3x)}$。",
+    "material": null,
+    "options": [],
+    "answer": "1/3",
+    "answerAliases": [
+      "1/3"
+    ],
+    "explanationSteps": [
+      {
+        "title": "标准等价无穷小",
+        "content": "$e^{x}-1\\sim x$，$\\ln(1+3x)\\sim 3x$。"
+      },
+      {
+        "title": "求极限",
+        "content": "原式 $=\\displaystyle\\lim_{x\\to 0}\\frac{x}{3x}=\\dfrac{1}{3}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\ln(1+3x)$ 直接写成 $x$，忘记系数 3；或把 $e^x-1$ 当成 $e^x$。"
+    ],
+    "errorTags": [
+      "等价无穷小代换",
+      "基础公式",
+      "系数遗漏"
+    ],
+    "correctionAdvice": "牢记 $e^u-1\\sim u$、$\\ln(1+u)\\sim u$；这里的 $u$ 分别是 $x$ 和 $3x$。",
+    "version": 1,
+    "reviewNote": "按用户截图题型设计的同类独立原创题；答案经 SymPy 验算；解析为项目撰写。",
+    "copyrightNote": "题干与解析为项目按用户要求设计的同类原创题；非官方真题。"
+  },
+  {
+    "id": "math-add-1805",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小代换：对数与正弦",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to 0}\\frac{\\ln(1+2x)}{\\sin 5x}$。",
+    "material": null,
+    "options": [],
+    "answer": "2/5",
+    "answerAliases": [
+      "2/5",
+      "0.4"
+    ],
+    "explanationSteps": [
+      {
+        "title": "分别等价代换",
+        "content": "$\\ln(1+2x)\\sim 2x$，$\\sin 5x\\sim 5x$。"
+      },
+      {
+        "title": "求极限",
+        "content": "原式 $=\\displaystyle\\lim_{x\\to 0}\\frac{2x}{5x}=\\dfrac{2}{5}$。"
+      }
+    ],
+    "commonMistakes": [
+      "只把 $\\ln(1+2x)$ 换成 $2x$，却忘记把 $\\sin 5x$ 换成 $5x$；或把分子分母的系数约错。"
+    ],
+    "errorTags": [
+      "等价无穷小代换",
+      "对数代换",
+      "正弦代换"
+    ],
+    "correctionAdvice": "分子用 $\\ln(1+u)\\sim u$（$u=2x$），分母用 $\\sin u\\sim u$（$u=5x$），再约去 $x$。",
+    "version": 1,
+    "reviewNote": "按用户截图题型设计的同类独立原创题；答案经 SymPy 验算；解析为项目撰写。",
+    "copyrightNote": "题干与解析为项目按用户要求设计的同类原创题；非官方真题。"
+  },
+  {
+    "id": "math-add-1806",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小代换：指数与正切",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to 0}\\frac{e^{2x}-1}{\\tan 3x}$。",
+    "material": null,
+    "options": [],
+    "answer": "2/3",
+    "answerAliases": [
+      "2/3"
+    ],
+    "explanationSteps": [
+      {
+        "title": "分别等价代换",
+        "content": "$e^{2x}-1\\sim 2x$，$\\tan 3x\\sim 3x$。"
+      },
+      {
+        "title": "求极限",
+        "content": "原式 $=\\displaystyle\\lim_{x\\to 0}\\frac{2x}{3x}=\\dfrac{2}{3}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\tan 3x$ 当成 $\\sin x$ 或漏掉系数 3；或者把 $e^{2x}-1$ 的系数 2 漏掉。"
+    ],
+    "errorTags": [
+      "等价无穷小代换",
+      "正切代换",
+      "系数遗漏"
+    ],
+    "correctionAdvice": "遇到 $\\tan u$ 用 $\\tan u\\sim u$；本题两个标准形式分别是 $e^{2x}-1$ 与 $\\tan 3x$。",
+    "version": 1,
+    "reviewNote": "按用户截图题型设计的同类独立原创题；答案经 SymPy 验算；解析为项目撰写。",
+    "copyrightNote": "题干与解析为项目按用户要求设计的同类原创题；非官方真题。"
+  },
+  {
+    "id": "math-add-1807",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小代换：指数差提取公因式",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to 0}\\frac{e^{3x}-e^{x}}{\\ln(1+\\sin 2x)}$。",
+    "material": null,
+    "options": [],
+    "answer": "1",
+    "answerAliases": [
+      "1"
+    ],
+    "explanationSteps": [
+      {
+        "title": "分子提公因式",
+        "content": "$e^{3x}-e^{x}=e^{x}(e^{2x}-1)\\sim 1\\cdot 2x=2x$。"
+      },
+      {
+        "title": "分母与结果",
+        "content": "$\\ln(1+\\sin 2x)\\sim\\sin 2x\\sim 2x$，故原式 $=\\displaystyle\\lim_{x\\to 0}\\frac{2x}{2x}=1$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $e^{3x}-e^x$ 直接写成 $3x-x=2x$ 是可以的，但误写成 $e^{3x}-e^x\\sim 3x$（漏掉另一项）；分母忘记 $\\ln(1+\\sin 2x)\\sim 2x$。"
+    ],
+    "errorTags": [
+      "等价无穷小代换",
+      "指数差",
+      "公因式"
+    ],
+    "correctionAdvice": "指数相减先提公因式：$e^{3x}-e^x=e^x(e^{2x}-1)$；再用 $e^u-1\\sim u$，两个因子中 $e^x\\to1$。",
+    "version": 1,
+    "reviewNote": "按用户截图题型设计的同类独立原创题；答案经 SymPy 验算；解析为项目撰写。",
+    "copyrightNote": "题干与解析为项目按用户要求设计的同类原创题；非官方真题。"
+  },
+  {
+    "id": "math-add-1808",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小代换：ln(1+tan 2x)",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to 0}\\frac{\\ln(1+\\tan 2x)}{e^{4x}-1}$。",
+    "material": null,
+    "options": [],
+    "answer": "1/2",
+    "answerAliases": [
+      "1/2",
+      "0.5"
+    ],
+    "explanationSteps": [
+      {
+        "title": "分别等价代换",
+        "content": "$\\ln(1+\\tan 2x)\\sim\\tan 2x\\sim 2x$，$e^{4x}-1\\sim 4x$。"
+      },
+      {
+        "title": "求极限",
+        "content": "原式 $=\\displaystyle\\lim_{x\\to 0}\\frac{2x}{4x}=\\dfrac{1}{2}$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\ln(1+\\tan 2x)$ 只换成 $\\tan 2x$ 后停止，但下一步还需 $\\tan 2x\\sim 2x$；或分母 $e^{4x}-1$ 漏掉系数 4。"
+    ],
+    "errorTags": [
+      "等价无穷小代换",
+      "对数代换",
+      "正切代换"
+    ],
+    "correctionAdvice": "复合嵌套时逐层换：$\\ln(1+\\tan 2x)\\sim\\tan 2x\\sim 2x$；分母用 $e^{4x}-1\\sim 4x$。",
+    "version": 1,
+    "reviewNote": "按用户截图题型设计的同类独立原创题；答案经 SymPy 验算；解析为项目撰写。",
+    "copyrightNote": "题干与解析为项目按用户要求设计的同类原创题；非官方真题。"
+  },
+  {
+    "id": "math-add-1809",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小代换：正弦差",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to 0}\\frac{\\sin 3x-\\sin x}{e^{2x}-1}$。",
+    "material": null,
+    "options": [],
+    "answer": "1",
+    "answerAliases": [
+      "1"
+    ],
+    "explanationSteps": [
+      {
+        "title": "分子拆项等价",
+        "content": "$\\sin 3x-\\sin x\\sim 3x-x=2x$（因为 $\\sin 3x\\sim 3x$，$\\sin x\\sim x$）。"
+      },
+      {
+        "title": "分母与结果",
+        "content": "$e^{2x}-1\\sim 2x$，故原式 $=\\displaystyle\\lim_{x\\to 0}\\frac{2x}{2x}=1$。"
+      }
+    ],
+    "commonMistakes": [
+      "把 $\\sin 3x-\\sin x$ 误当成 $\\sin(3x-x)=\\sin 2x$，虽然本题两者都等价于 $2x$，但写法不对；或忘记 $\\sin 3x$ 的系数 3。"
+    ],
+    "errorTags": [
+      "等价无穷小代换",
+      "正弦差",
+      "拆项"
+    ],
+    "correctionAdvice": "$\\sin ax-\\sin bx$ 可直接分别等价：$ax-bx=(a-b)x$；不要使用错误的 $\\sin A-\\sin B=\\sin(A-B)$。",
+    "version": 1,
+    "reviewNote": "按用户截图题型设计的同类独立原创题；答案经 SymPy 验算；解析为项目撰写。",
+    "copyrightNote": "题干与解析为项目按用户要求设计的同类原创题；非官方真题。"
+  },
+  {
+    "id": "math-add-1810",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小代换：指数与 ln(1+sin 4x)",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to 0}\\frac{e^{3x}-1}{\\ln(1+\\sin 4x)}$。",
+    "material": null,
+    "options": [],
+    "answer": "3/4",
+    "answerAliases": [
+      "3/4",
+      "0.75"
+    ],
+    "explanationSteps": [
+      {
+        "title": "分别等价代换",
+        "content": "$e^{3x}-1\\sim 3x$，$\\ln(1+\\sin 4x)\\sim\\sin 4x\\sim 4x$。"
+      },
+      {
+        "title": "求极限",
+        "content": "原式 $=\\displaystyle\\lim_{x\\to 0}\\frac{3x}{4x}=\\dfrac{3}{4}$。"
+      }
+    ],
+    "commonMistakes": [
+      "分母只化到 $\\sin 4x$ 就停止，或漏掉 $\\sin 4x\\sim 4x$ 的系数 4；分子幂次 3 与系数 3 混淆成 $3^3$。"
+    ],
+    "errorTags": [
+      "等价无穷小代换",
+      "指数代换",
+      "对数正弦"
+    ],
+    "correctionAdvice": "$e^{3x}-1\\sim 3x$（不是 $3^x-1$）；分母 $\\ln(1+\\sin 4x)\\sim\\sin 4x\\sim 4x$。",
+    "version": 1,
+    "reviewNote": "按用户截图题型设计的同类独立原创题；答案经 SymPy 验算；解析为项目撰写。",
+    "copyrightNote": "题干与解析为项目按用户要求设计的同类原创题；非官方真题。"
+  },
+  {
+    "id": "math-add-1811",
+    "subject": "math",
+    "chapter": "极限",
+    "knowledgePoint": "等价无穷小代换：对数正弦与指数差",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "求极限 $\\displaystyle\\lim_{x\\to 0}\\frac{\\ln(1+\\sin 4x)}{e^{2x}-e^{-2x}}$。",
+    "material": null,
+    "options": [],
+    "answer": "1",
+    "answerAliases": [
+      "1"
+    ],
+    "explanationSteps": [
+      {
+        "title": "分子分母分别等价",
+        "content": "$\\ln(1+\\sin 4x)\\sim\\sin 4x\\sim 4x$，$e^{2x}-e^{-2x}=e^{2x}(1-e^{-4x})\\sim 4x$。"
+      },
+      {
+        "title": "求极限",
+        "content": "原式 $=\\displaystyle\\lim_{x\\to 0}\\frac{4x}{4x}=1$。"
+      }
+    ],
+    "commonMistakes": [
+      "把分母 $e^{2x}-e^{-2x}$ 误当成 $e^{2x}-e^x$（指数不同），等价量会变成 $x$ 而非 $4x$；或分子忘记 $\\sin 4x\\sim4x$。"
+    ],
+    "errorTags": [
+      "等价无穷小代换",
+      "对数正弦",
+      "指数差"
+    ],
+    "correctionAdvice": "指数差先提公因式：$e^{2x}-e^{-2x}=e^{2x}(1-e^{-4x})\\sim 4x$；分子 $\\ln(1+\\sin 4x)\\sim4x$。",
+    "version": 1,
+    "reviewNote": "按用户截图题型设计的同类独立原创题；答案经 SymPy 验算；解析为项目撰写。",
+    "copyrightNote": "题干与解析为项目按用户要求设计的同类原创题；非官方真题。"
+  }
+]

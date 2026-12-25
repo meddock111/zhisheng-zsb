@@ -1,0 +1,1290 @@
+[
+  {
+    "id": "english-01",
+    "subject": "english",
+    "chapter": "词汇与语法",
+    "knowledgePoint": "现在完成时与 since",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "She ______ in this city since 2020.",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "lives"
+      },
+      {
+        "key": "B",
+        "text": "lived"
+      },
+      {
+        "key": "C",
+        "text": "has lived"
+      },
+      {
+        "key": "D",
+        "text": "is living"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "找时间标志",
+        "content": "since 2020 表示动作从 2020 年开始并持续到现在，是与现在完成时连用的典型时间状语。"
+      },
+      {
+        "title": "确定助动词与过去分词",
+        "content": "主语 She 是第三人称单数，现在完成时的结构为 has/have + 过去分词；live 的过去分词是 lived，所以用 has lived。"
+      },
+      {
+        "title": "排除干扰项",
+        "content": "一般现在时 lives 不能表示“从过去持续到现在”；一般过去时 lived 只陈述过去；现在进行时 is living 强调此刻正在发生，不能与 since 2020 表示持续至今。故选 C。"
+      }
+    ],
+    "commonMistakes": [
+      "看到 She 就选一般现在时 lives，忽略 since 2020 的时间含义。",
+      "知道要用完成时，却因主语是第三人称单数而误写成 have lived。"
+    ],
+    "errorTags": [
+      "现在完成时",
+      "since 时间状语",
+      "主谓一致"
+    ],
+    "correctionAdvice": "看到 since + 过去时间点，先标记“持续到现在”；再按主语人称写 has/have + 过去分词。"
+  },
+  {
+    "id": "english-02",
+    "subject": "english",
+    "chapter": "词汇与语法",
+    "knowledgePoint": "neither...nor... 的主谓一致",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "Neither the teacher nor the students ______ aware of the change at that time.",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "was"
+      },
+      {
+        "key": "B",
+        "text": "were"
+      },
+      {
+        "key": "C",
+        "text": "is"
+      },
+      {
+        "key": "D",
+        "text": "has been"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "确定主谓一致规则",
+        "content": "neither A nor B 作主语时，谓语动词遵循“就近原则”，与离它最近的 B 保持一致。本题离谓语最近的是 the students，为复数。"
+      },
+      {
+        "title": "判断时态",
+        "content": "句末 at that time 指过去某个时间，应使用一般过去时。复数主语加一般过去时，be 动词用 were。"
+      },
+      {
+        "title": "排除其他选项",
+        "content": "was 是单数过去式，不能与 students 搭配；is 是现在时；has been 是现在完成时且助动词与复数主语不符。故选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "只看到句首 the teacher 就选 was，忽略 nor 后的 students 才是就近主语。",
+      "忽略 at that time 的过去时间指向，误选 is。"
+    ],
+    "errorTags": [
+      "主谓一致",
+      "就近原则",
+      "一般过去时"
+    ],
+    "correctionAdvice": "先圈出 neither...nor... 并用箭头标出离谓语最近的名词，再找时间状语确定时态；两个条件都满足后再选 be 动词。"
+  },
+  {
+    "id": "english-03",
+    "subject": "english",
+    "chapter": "词汇与语法",
+    "knowledgePoint": "come into effect 固定搭配",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "The new policy will come into ______ next month.",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "effect"
+      },
+      {
+        "key": "B",
+        "text": "affect"
+      },
+      {
+        "key": "C",
+        "text": "effort"
+      },
+      {
+        "key": "D",
+        "text": "afford"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "识别固定搭配",
+        "content": "come into effect 是固定短语，意为“生效、开始实施”，与主语 The new policy 搭配自然。"
+      },
+      {
+        "title": "辨析词性与词义",
+        "content": "effect 作名词时意为“效果、效力”；affect 主要是动词，意为“影响”；effort 是名词“努力”；afford 是动词“负担得起”。介词 into 后需要名词，且只有 effect 构成符合句意的搭配。"
+      },
+      {
+        "title": "验证句意",
+        "content": "句意为“新政策将于下个月生效”，故选 A。"
+      }
+    ],
+    "commonMistakes": [
+      "因 affect 与 effect 拼写相近而误选 affect，忽略 into 后应接名词且 come into effect 才是固定搭配。",
+      "把 effort 代入后按字面理解为“付出努力”，忽略主语是 policy。"
+    ],
+    "errorTags": [
+      "固定搭配",
+      "词性辨析",
+      "形近词"
+    ],
+    "correctionAdvice": "把短语作为一个整体记忆：come into effect = take effect = 生效；遇到 affect/effect 先判断词性，再判断搭配。"
+  },
+  {
+    "id": "english-04",
+    "subject": "english",
+    "chapter": "阅读理解",
+    "knowledgePoint": "主旨大意与转折关系",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "What is the main idea of the passage?",
+    "material": "Many students believe that studying longer always leads to better results. However, research on learning suggests that short, focused sessions followed by active recall can be more effective than hours of passive re-reading. This does not mean that time on task is unimportant; it means that how the time is used matters just as much.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Longer study time always produces better results."
+      },
+      {
+        "key": "B",
+        "text": "Active recall can make study time more effective."
+      },
+      {
+        "key": "C",
+        "text": "Passive re-reading is the most effective learning method."
+      },
+      {
+        "key": "D",
+        "text": "Time on task is not important at all."
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "定位作者观点",
+        "content": "首句说“Many students believe...”，这是很多学生的看法；第二句用 However 转折，提出研究结论：短时专注学习配合主动回忆，可能比被动重复阅读更有效。作者强调的重心在转折之后。"
+      },
+      {
+        "title": "理解补充说明",
+        "content": "第三句说“This does not mean that time on task is unimportant; it means that how the time is used matters just as much.” 作者并未否定时间投入，而是强调使用时间的方式同样重要。"
+      },
+      {
+        "title": "逐项比对",
+        "content": "B“主动回忆能让学习时间更有效”与转折后的中心一致。A 被 However 后的内容否定；C 与“more effective than ... passive re-reading”相反；D 把“不是不重要”偷换成“完全不重要”。故选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "只读首句就选 A，忽略 However 引出的转折才是作者观点。",
+      "把第三句的“not ... unimportant”误读为“time on task is not important”，从而错选 D。"
+    ],
+    "errorTags": [
+      "主旨大意",
+      "转折关系",
+      "细节辨析"
+    ],
+    "correctionAdvice": "阅读时圈出 However、but 等转折词，先判断哪一句是作者真正要强调的观点；遇到双重否定要还原成肯定含义。"
+  },
+  {
+    "id": "english-05",
+    "subject": "english",
+    "chapter": "翻译",
+    "knowledgePoint": "only 置于句首的部分倒装",
+    "type": "single_choice",
+    "difficulty": 3,
+    "stem": "“只有坚持练习，你才能提高英语口语。”下列翻译最恰当的一项是（　）。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Only you keep practicing, you can improve your spoken English."
+      },
+      {
+        "key": "B",
+        "text": "Only by keeping practicing can you improve your spoken English."
+      },
+      {
+        "key": "C",
+        "text": "Only if you keep practicing, you can improve your spoken English."
+      },
+      {
+        "key": "D",
+        "text": "By keeping practicing only you can improve your spoken English."
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "确定条件表达",
+        "content": "“只有坚持练习”表达必要条件，可用 Only by keeping practicing（方式/手段状语）或 Only if you keep practicing（条件状语从句）。"
+      },
+      {
+        "title": "检查倒装与词序",
+        "content": "Only 修饰状语并置于句首时，主句要用部分倒装，即“助动词/情态动词 + 主语 + 动词原形”。B 中 can you improve 正确；C 的主句 you can improve 没有倒装，且逗号使用不当，应改为 Only if you keep practicing can you improve...。A 中 Only 修饰主语 you，句意变成“只有你坚持练习”，且主句无倒装；D 语序混乱，only 位置造成歧义。"
+      },
+      {
+        "title": "确认句意与语法",
+        "content": "B 还原为正常语序：You can improve your spoken English only by keeping practicing，句意完整、语法正确，故选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "只记住 Only if 引导条件从句，却漏掉主句倒装而误选 C。",
+      "把 Only 放在主语前，误以为仍在修饰方式状语，从而选 A 或 D。"
+    ],
+    "errorTags": [
+      "倒装句",
+      "only 置于句首",
+      "翻译选择"
+    ],
+    "correctionAdvice": "先判断 Only 修饰的是主语还是状语；若修饰状语且位于句首，就在主句上写“情态动词/助动词提前”的标记，再核对主语和动词形式。"
+  },
+  {
+    "id": "english-06",
+    "subject": "english",
+    "chapter": "词汇与语法",
+    "knowledgePoint": "词性转换与形容词修饰名词",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "The manager praised the team for their ______ solutions.",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "create"
+      },
+      {
+        "key": "B",
+        "text": "creative"
+      },
+      {
+        "key": "C",
+        "text": "creatively"
+      },
+      {
+        "key": "D",
+        "text": "creation"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "分析空格成分",
+        "content": "空格位于物主代词 their 与名词 solutions 之间，需要一个形容词修饰名词 solutions，表示“有创意的解决方案”。"
+      },
+      {
+        "title": "辨析同根词词性",
+        "content": "create 是动词；creative 是形容词“有创意的”；creatively 是副词，通常修饰动词或形容词；creation 是名词“创造；作品”。"
+      },
+      {
+        "title": "代入验证",
+        "content": "their creative solutions 意为“他们有创意的解决方案”，因此选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "看到空格前是 their 就选名词 creation，忽略 solutions 前需要形容词修饰。",
+      "把 creatively 当作形容词，忽略了 -ly 结尾的副词通常不能直接修饰名词。"
+    ],
+    "errorTags": [
+      "词性转换",
+      "形容词修饰名词",
+      "同根词辨析"
+    ],
+    "correctionAdvice": "先看空格前后的词：限定词 + ______ + 名词时，空格通常是形容词；把派生词按“动词 create / 形容词 creative / 副词 creatively / 名词 creation”成组记忆。"
+  },
+  {
+    "id": "english-07",
+    "subject": "english",
+    "chapter": "词汇与语法",
+    "knowledgePoint": "虚拟语气：(should) + 动词原形",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "stem": "Which TWO sentences are grammatically correct?",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "She suggested that he goes to see a doctor."
+      },
+      {
+        "key": "B",
+        "text": "She suggested that he go to see a doctor."
+      },
+      {
+        "key": "C",
+        "text": "It is important that every student be present on time."
+      },
+      {
+        "key": "D",
+        "text": "It is important that every student to be present on time."
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "判断 A、B：suggest 表示“建议”",
+        "content": "suggest 表示“建议”时，后面的宾语从句常用虚拟语气，结构为 that + 主语 + (should) + 动词原形。B 中 he 后接动词原形 go，正确；A 中用第三人称单数 goes，错误。"
+      },
+      {
+        "title": "判断 C、D：It is important that...",
+        "content": "在 It is important/necessary/essential that... 的主语从句中，谓语也常用 (should) + 动词原形。C 中 every student 后接 be，正确；D 在 that 从句中误用不定式 to be 作谓语，句子没有限定谓语动词，语法错误。"
+      },
+      {
+        "title": "汇总答案",
+        "content": "正确的两项是 B、C。"
+      }
+    ],
+    "commonMistakes": [
+      "看到 he 或 every student 是第三人称单数，就在从句中选 goes 或 is，忽略虚拟语气要求动词原形。",
+      "只注意到 suggest 的一种用法，忘记 It is important that... 的主语从句同样可用 (should) + 动词原形，导致漏选 C。"
+    ],
+    "errorTags": [
+      "虚拟语气",
+      "宾语从句",
+      "主语从句",
+      "多选题漏选"
+    ],
+    "correctionAdvice": "整理两类触发词：建议/要求/命令类动词（suggest, advise, require, order 等）后的 that 从句；It is important/necessary that... 的主语从句。先在从句动词前补出 should，再省去 should 检查是否用原形。"
+  },
+  {
+    "id": "english-08",
+    "subject": "english",
+    "chapter": "词汇与语法",
+    "knowledgePoint": "the number of 与 a number of 的主谓一致",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "The number of students in our class ______ increasing.",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "are"
+      },
+      {
+        "key": "B",
+        "text": "is"
+      },
+      {
+        "key": "C",
+        "text": "were"
+      },
+      {
+        "key": "D",
+        "text": "be"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "确定主语中心词",
+        "content": "the number of students 意为“学生的数量”，中心词是单数名词 the number，of students 是介词短语作后置定语，不决定谓语单复数。"
+      },
+      {
+        "title": "选择正确的谓语形式",
+        "content": "主语 the number 是第三人称单数，表示“数量正在增加”应使用 is increasing，因此空格处填 is。"
+      },
+      {
+        "title": "排除其他选项",
+        "content": "are 和 were 都是复数谓语，与单数中心词 the number 不一致；be 不能直接作该句的限定谓语。故选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "看到 students 是复数就选 are，忽略了真正的主语中心词是 the number。",
+      "把 the number of（……的数量，谓语用单数）与 a number of（许多，谓语用复数）混淆。"
+    ],
+    "errorTags": [
+      "主谓一致",
+      "the number of",
+      "固定结构"
+    ],
+    "correctionAdvice": "做主语题先划掉 of 介词短语找到中心词：the number of + 复数名词 → 谓语单数；a number of + 复数名词 → 谓语复数。"
+  },
+  {
+    "id": "english-09",
+    "subject": "english",
+    "chapter": "词汇与语法",
+    "knowledgePoint": "分词形容词 -ing 与 -ed 的区别",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "Complete the sentence with the correct form of “encourage”: The teacher’s words were very ______, and we decided to try again.",
+    "material": null,
+    "options": [],
+    "answer": "encouraging",
+    "answerAliases": [
+      "Encouraging"
+    ],
+    "explanationSteps": [
+      {
+        "title": "分析句子结构",
+        "content": "系动词 were 后面需要形容词作表语；主语 The teacher’s words 指“老师说的话”，是引起我们感受的事物。"
+      },
+      {
+        "title": "区分 -ing 与 -ed 形容词",
+        "content": "encouraging 意为“令人鼓舞的”，常修饰物或描述事物给人的感受；encouraged 意为“受到鼓舞的”，常描述人的感受。这里主语 words 是物，故用 encouraging。"
+      },
+      {
+        "title": "检查句意",
+        "content": "句意为“老师的话非常鼓舞人心，我们决定再试一次。”因此填 encouraging。"
+      }
+    ],
+    "commonMistakes": [
+      "看到 we 受到鼓舞就填 encouraged，没注意空格在系动词 were 后作表语、主语是 The teacher’s words。",
+      "填 encouragement 或 encourage，忽略系动词后需要形容词作表语。"
+    ],
+    "errorTags": [
+      "分词形容词",
+      "词形转换",
+      "表语"
+    ],
+    "correctionAdvice": "判断 -ing / -ed 形容词时先找被描述的对象：物或事件→常用 -ing；人的感受→常用 -ed。再确认系动词后需要形容词。"
+  },
+  {
+    "id": "english-10",
+    "subject": "english",
+    "chapter": "阅读理解",
+    "knowledgePoint": "主旨大意与篇章主旨",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "What is the passage mainly about?",
+    "material": "On the first Saturday of every month, the community hall on Cedar Street becomes a repair café. Neighbors bring broken lamps, chairs, bicycles and small appliances. Volunteer fixers examine each item, but they do not simply repair it while its owner waits outside. Instead, owners sit beside the fixers, watch the work and learn how to tighten a screw or replace a worn cable. If a repair is impossible, the fixer explains why and suggests where the parts might be recycled. The café charges no fee, though visitors may put money in a box that pays for the next month's supplies. Last year, its volunteers repaired 214 items. More importantly, many visitors return—not only to have something else fixed, but to help newcomers learn the same skills.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A café that sells drinks and snacks to local neighbors."
+      },
+      {
+        "key": "B",
+        "text": "A community event where people repair possessions and learn practical skills."
+      },
+      {
+        "key": "C",
+        "text": "A repair shop that offers paid jobs to its volunteers."
+      },
+      {
+        "key": "D",
+        "text": "A museum exhibition of recycled lamps and bicycles."
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "梳理事物的两个方面",
+        "content": "开头介绍每月一次的社区 repair café：邻居带来坏掉的物品，志愿者帮助检查修理；中间说明物主坐在旁边观看、学习，最后说不少来访者回来帮助新来者学习同样的技能。全文的主线是“社区成员一起修理物品并传授技能”。"
+      },
+      {
+        "title": "逐项比对主旨",
+        "content": "B 同时概括“修复物品”和“学习实用技能”两个方面。A 被 café 一词误导，文中没有卖饮品或零食；C 与 volunteer、charges no fee 不符，没有提到付薪岗位；D 把社区大厅里的活动说成博物馆展览，没有原文依据。故选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "只看到 repair café 里的 café，就误以为文章介绍餐饮场所而错选 A。",
+      "把最后一句 visitors return 误解为重新送来物品，忽视 help newcomers learn 的目的。"
+    ],
+    "errorTags": [
+      "主旨大意",
+      "篇章结构",
+      "干扰项排除"
+    ],
+    "correctionAdvice": "先通读首尾句并标出反复出现的核心词 repair、learn，再把选项与这两个核心信息对照；只对应一个局部细节或只对应词语字面意思的选项，通常不是主旨。"
+  },
+  {
+    "id": "english-11",
+    "subject": "english",
+    "chapter": "阅读理解",
+    "knowledgePoint": "细节理解与同义转述",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "What do owners do while their items are being repaired?",
+    "material": "On the first Saturday of every month, the community hall on Cedar Street becomes a repair café. Neighbors bring broken lamps, chairs, bicycles and small appliances. Volunteer fixers examine each item, but they do not simply repair it while its owner waits outside. Instead, owners sit beside the fixers, watch the work and learn how to tighten a screw or replace a worn cable. If a repair is impossible, the fixer explains why and suggests where the parts might be recycled. The café charges no fee, though visitors may put money in a box that pays for the next month's supplies. Last year, its volunteers repaired 214 items. More importantly, many visitors return—not only to have something else fixed, but to help newcomers learn the same skills.",
+    "options": [
+      {
+        "key": "A",
+        "text": "They leave the hall and return for the item later."
+      },
+      {
+        "key": "B",
+        "text": "They pay a fee before the work begins."
+      },
+      {
+        "key": "C",
+        "text": "They sit beside the fixer and watch the work."
+      },
+      {
+        "key": "D",
+        "text": "They bring their own replacement parts from home."
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "定位题干关键词",
+        "content": "题干问 owner 在物品修理时做什么。回到第三、四句：先说不让 owner 在外面等，再用 Instead 引出“owners sit beside the fixers, watch the work and learn...”。"
+      },
+      {
+        "title": "匹配并排除选项",
+        "content": "C 是该信息的同义转述。A 与 Instead 前的 waits outside 相反；B 与 charges no fee 矛盾；D 没有原文依据，文中只说物主观看和学习，没有说他们从家带替换零件。故选 C。"
+      }
+    ],
+    "commonMistakes": [
+      "受 waits outside 的干扰而选 A，忽略了 Instead 之后才是实际做法。",
+      "把 volunteer fixers 的动作安到 owner 身上，误以为物主必须自带替换零件而选 D。"
+    ],
+    "errorTags": [
+      "细节理解",
+      "定位信息",
+      "同义转述"
+    ],
+    "correctionAdvice": "细节题先圈出题干中的主语和动作，再回原文找同义表达；注意 Instead、however 等词后面的内容常是对前文的更正或替代。"
+  },
+  {
+    "id": "english-12",
+    "subject": "english",
+    "chapter": "阅读理解",
+    "knowledgePoint": "隐含意义与推理判断",
+    "type": "single_choice",
+    "difficulty": 3,
+    "stem": "What does the last sentence suggest about some visitors?",
+    "material": "On the first Saturday of every month, the community hall on Cedar Street becomes a repair café. Neighbors bring broken lamps, chairs, bicycles and small appliances. Volunteer fixers examine each item, but they do not simply repair it while its owner waits outside. Instead, owners sit beside the fixers, watch the work and learn how to tighten a screw or replace a worn cable. If a repair is impossible, the fixer explains why and suggests where the parts might be recycled. The café charges no fee, though visitors may put money in a box that pays for the next month's supplies. Last year, its volunteers repaired 214 items. More importantly, many visitors return—not only to have something else fixed, but to help newcomers learn the same skills.",
+    "options": [
+      {
+        "key": "A",
+        "text": "They later help new visitors learn repair skills."
+      },
+      {
+        "key": "B",
+        "text": "They sell their repaired items to the café."
+      },
+      {
+        "key": "C",
+        "text": "They stop bringing broken items after one visit."
+      },
+      {
+        "key": "D",
+        "text": "They open their own repair cafés in other towns."
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "定位最后一句",
+        "content": "最后一句说：many visitors return—not only to have something else fixed, but to help newcomers learn the same skills。破折号后 not only...but... 的重点在 but 之后：回来帮助新来者学习同样的技能。"
+      },
+      {
+        "title": "推出合理结论",
+        "content": "既然一些来访者会帮助新来者学习修理技能，就说明他们后来会把自己的技能教给别人，A 正确。B 的出售、C 的停止带坏物品、D 的去别处开店都超出了原文信息，属于无中生有或过度推断。故选 A。"
+      }
+    ],
+    "commonMistakes": [
+      "忽略 not only...but... 中 but 后的信息，以为 return 只是再次修东西，漏掉“帮助新来者”这一层。",
+      "把帮助新来者学习夸大为独立开店或出售物品，误选 B 或 D，忽略原文没有依据。"
+    ],
+    "errorTags": [
+      "推理判断",
+      "not only...but...",
+      "过度推断"
+    ],
+    "correctionAdvice": "推断题要回到原句找证据，答案必须是原文信息的合理转述；含有出售、开店等原文没有出现的新信息时，要特别警惕过度推断。"
+  },
+  {
+    "id": "english-13",
+    "subject": "english",
+    "chapter": "阅读理解",
+    "knowledgePoint": "细节理解与时间先后",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "Why did Mr. Lin put the bench outside his bakery at first?",
+    "material": "When Mr. Lin opened his small bakery on Willow Road, he put a wooden bench outside. He expected older customers to use it while waiting for bread. Within a week, however, it had become a meeting place for teenagers after school. Rather than ask them to leave, Mr. Lin placed a box of chalk beside the bench and invited them to draw on the pavement. Soon the pavement was covered with suns, boats and cartoon animals. Customers began stopping to look—and some went inside to buy bread they had not planned to buy. Mr. Lin says the bench takes up a little space in front of his shop, but it has given the street something it lacked: a place where people of different ages pause and talk.",
+    "options": [
+      {
+        "key": "A",
+        "text": "To give teenagers a place to draw pictures."
+      },
+      {
+        "key": "B",
+        "text": "To provide a seat for older customers waiting for bread."
+      },
+      {
+        "key": "C",
+        "text": "To display the bread he had baked that morning."
+      },
+      {
+        "key": "D",
+        "text": "To keep customers from blocking the entrance."
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "抓住 at first 的提示",
+        "content": "题干问最初放长椅的目的。第一、二句说明：Mr. Lin 开业时把木长椅放在外面，He expected older customers to use it while waiting for bread。因此 B 直接对应原文。"
+      },
+      {
+        "title": "区分后来发生的变化",
+        "content": "一周后长椅成了青少年放学后的聚会点，之后 Mr. Lin 才放粉笔邀请他们画画，所以 A 是后来发生的事，不是最初目的；C、D 在原文中没有依据。故选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "把一周后青少年使用长椅的结果当成最初目的，误选 A。",
+      "看到顾客后来顺便买面包，就倒推长椅是为了展示面包而误选 C，忽视 first 和开头两句。"
+    ],
+    "errorTags": [
+      "细节理解",
+      "时间先后",
+      "目的判断"
+    ],
+    "correctionAdvice": "遇到 at first、initially 等词，先在原文标出时间轴：最初目的→后来的变化。不要把结果当成原因，也不要用后文细节替换题干所问的时点。"
+  },
+  {
+    "id": "english-14",
+    "subject": "english",
+    "chapter": "阅读理解",
+    "knowledgePoint": "语境词义猜测",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "In the last sentence, the word “lacked” is closest in meaning to ______.",
+    "material": "When Mr. Lin opened his small bakery on Willow Road, he put a wooden bench outside. He expected older customers to use it while waiting for bread. Within a week, however, it had become a meeting place for teenagers after school. Rather than ask them to leave, Mr. Lin placed a box of chalk beside the bench and invited them to draw on the pavement. Soon the pavement was covered with suns, boats and cartoon animals. Customers began stopping to look—and some went inside to buy bread they had not planned to buy. Mr. Lin says the bench takes up a little space in front of his shop, but it has given the street something it lacked: a place where people of different ages pause and talk.",
+    "options": [
+      {
+        "key": "A",
+        "text": "did not have"
+      },
+      {
+        "key": "B",
+        "text": "had recently lost"
+      },
+      {
+        "key": "C",
+        "text": "was proud of"
+      },
+      {
+        "key": "D",
+        "text": "had already forgotten"
+      }
+    ],
+    "answer": "A",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "利用冒号后的解释",
+        "content": "末句说：it has given the street something it lacked: a place where people of different ages pause and talk。冒号后的 a place... 正是在解释 something it lacked，即街道原先缺少一个让不同年龄的人停下来交谈的地方。"
+      },
+      {
+        "title": "辨析词义并排除",
+        "content": "lack 表示“缺少、没有”，所以 did not have 最接近。B 的 had recently lost 强调曾经拥有后来失去，原文没有这种信息；C 的 was proud of 与“缺少”相反；D 的 had already forgotten 与“忘记”无关。故选 A。"
+      }
+    ],
+    "commonMistakes": [
+      "把 lack 与 lose 混淆，误选 had recently lost；lack 强调“没有”，并不表示曾经拥有后失去。",
+      "没有利用冒号后的解释，只凭感觉选 was proud of，偏离街道缺少交谈场所的语境。"
+    ],
+    "errorTags": [
+      "词义猜测",
+      "语境线索",
+      "冒号解释"
+    ],
+    "correctionAdvice": "遇到生词先看它前后的标点与解释性内容：冒号、破折号、such as 往往给出线索。再把候选词义代回原句，检查逻辑是否通顺。"
+  },
+  {
+    "id": "english-15",
+    "subject": "english",
+    "chapter": "翻译",
+    "knowledgePoint": "英译汉：一词多义与转折",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "把下面的句子翻译成汉语，选出最恰当的一项：The museum is free on the first Sunday of each month, but visitors still need to book a ticket online.",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "博物馆在每个月的第一个星期日空闲，但参观者仍然需要在网上预订一本书。"
+      },
+      {
+        "key": "B",
+        "text": "博物馆在每个月的第一个星期日之前免费开放，但参观者仍然需要在网上付款。"
+      },
+      {
+        "key": "C",
+        "text": "博物馆在每个月的第一个星期日免费开放，但参观者仍然需要在网上订票。"
+      },
+      {
+        "key": "D",
+        "text": "博物馆在每个月的第一个星期日免费开放，但参观者已经不需要在网上订票。"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "抓主干与转折",
+        "content": "句子主干是 The museum is free on the first Sunday of each month, but visitors still need to book a ticket online。but 引出转折：虽然免费，参观者仍须在网上订票。"
+      },
+      {
+        "title": "核对关键词",
+        "content": "be free 在这里表示“免费开放”，不是“空闲”；on the first Sunday 是“在每月的第一个星期日”；book a ticket 是“订票”，不是“预订一本书”，也不等于“付款”；still need to 是“仍然需要”。"
+      },
+      {
+        "title": "逐项比对",
+        "content": "C 准确传达了免费时间、转折关系和订票要求。A 把 free 误解为“空闲”、把 book 误解为“书”；B 把 on 误译为“之前”，并擅加“付款”；D 把 still need 译反为“不需要”。故选 C。"
+      }
+    ],
+    "commonMistakes": [
+      "将 free 译成“空闲”，或把 book a ticket 中的 book 误作名词“书”，误选 A。",
+      "忽略 still 的“仍然”和 need to 的肯定要求，把句意译成“不需要订票”，误选 D。"
+    ],
+    "errorTags": [
+      "英译汉",
+      "一词多义",
+      "转折关系"
+    ],
+    "correctionAdvice": "先划出 but 判断前后转折，再查常见多义词在具体语境中的搭配：be free 和 book a ticket 都要按整体短语理解，不能逐词对译。"
+  },
+  {
+    "id": "english-16",
+    "subject": "english",
+    "chapter": "翻译",
+    "knowledgePoint": "英译汉：the more..., the more... 比较结构",
+    "type": "single_choice",
+    "difficulty": 3,
+    "stem": "把下面的句子翻译成汉语，选出最恰当的一项：The more carefully you check the figures, the fewer mistakes you will make in the final report.",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "你越仔细地检查数字，最终报告中的错误就会越多。"
+      },
+      {
+        "key": "B",
+        "text": "你越仔细地检查数字，最终报告就会犯越少的错误。"
+      },
+      {
+        "key": "C",
+        "text": "你检查数字越仔细，最终报告中的数字就越少。"
+      },
+      {
+        "key": "D",
+        "text": "你检查数字越仔细，在最终报告中犯的错误就越少。"
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "识别比较结构",
+        "content": "“The more carefully you check..., the fewer mistakes you will make...” 是“the + 比较级..., the + 比较级...”结构，表示“越……，就越……”。"
+      },
+      {
+        "title": "确认比较对象",
+        "content": "carefully 是副词，修饰 check the figures（核对数字）；fewer 修饰可数复数 mistakes（错误）。因此前半句是“你核对数字越仔细”，后半句是“在最终报告中犯的错误就越少”。figures 在此指数字或数据，不是“人物”。"
+      },
+      {
+        "title": "逐项核对",
+        "content": "D 保持了两组比较的对应关系，也保留了 make mistakes 的主语 you。A 把 fewer 误译为“越多”；B 把犯错误的主语变成了 final report；C 把 mistakes 误译成“数字”。故选 D。"
+      }
+    ],
+    "commonMistakes": [
+      "把 figures 译成“人物”，忽略它在这里指数字或数据。",
+      "没有保持 the more..., the fewer... 的对应关系，把 fewer mistakes 误译成“错误越多”，误选 A。"
+    ],
+    "errorTags": [
+      "英译汉",
+      "比较结构",
+      "the more..., the more..."
+    ],
+    "correctionAdvice": "看到句首两个 the + 比较级，先确认这是“越……就越……”结构，再分别找比较级修饰的对象；同时按原句主干确定 make mistakes 的主语是 you。"
+  },
+  {
+    "id": "english-17",
+    "subject": "english",
+    "chapter": "翻译",
+    "knowledgePoint": "汉译英：advise 的句型与 compare...with...",
+    "type": "single_choice",
+    "difficulty": 3,
+    "stem": "把下面的句子翻译成英语，选出最恰当的一项：李教授建议我们将调查结果与去年的数据作比较。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Professor Li advised us comparing the survey results with last year's data."
+      },
+      {
+        "key": "B",
+        "text": "Professor Li suggested us to compare the survey results with last year's data."
+      },
+      {
+        "key": "C",
+        "text": "Professor Li advised us to compare the survey results with last year's data."
+      },
+      {
+        "key": "D",
+        "text": "Professor Li advised that we comparing the survey results with last year's data."
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "确定动词句型",
+        "content": "“建议某人做某事”用 advise sb to do sth；advise 直接接动作时用 advise doing sth，不能说 advise sb doing sth。suggest 通常接 doing 或 that 从句，不能说 suggest sb to do sth。"
+      },
+      {
+        "title": "核对固定搭配",
+        "content": "“将 A 与 B 作比较”用 compare A with B；“调查结果”是 the survey results，“去年的数据”是 last year's data。C 的 advised us to compare...with... 全部符合。"
+      },
+      {
+        "title": "排除其余选项",
+        "content": "A 在 advised us 后误用现在分词 comparing；B 在 suggested 后误用 us to compare；D 的 that 从句中只有 comparing，没有限定谓语。故选 C。"
+      }
+    ],
+    "commonMistakes": [
+      "套用 advise doing sth，写出 advise us comparing，忽略 advise 带宾语时要用 to do。",
+      "把 suggest 与 advise 的句型混用，误选 suggested us to compare，或误选 advised that we comparing。"
+    ],
+    "errorTags": [
+      "汉译英",
+      "动词句型",
+      "固定搭配"
+    ],
+    "correctionAdvice": "把动词句型成组记忆：advise sb to do / advise doing / advise that sb (should) do；suggest doing / suggest that sb (should) do。翻译后再检查从句是否有完整谓语。"
+  },
+  {
+    "id": "english-18",
+    "subject": "english",
+    "chapter": "翻译",
+    "knowledgePoint": "汉译英：be expected to 与 by the end of",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "把下面的句子翻译成英语，选出最恰当的一项：预计这条新铁路将在明年年底前通车。",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "The new railway expects to open to traffic by the end of next year."
+      },
+      {
+        "key": "B",
+        "text": "The new railway is expected to open to traffic in the end of next year."
+      },
+      {
+        "key": "C",
+        "text": "The new railway is expected opening to traffic by the end of next year."
+      },
+      {
+        "key": "D",
+        "text": "The new railway is expected to open to traffic by the end of next year."
+      }
+    ],
+    "answer": "D",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "处理“预计”",
+        "content": "汉语“预计……”可译为 It is expected that... 或“主语 + be expected to do...”。主语 railway 不是“预计”的发出者，所以要用被动 is expected，不能用主动 expects。"
+      },
+      {
+        "title": "核对时间与短语",
+        "content": "“在……年底前”用 by the end of...；“通车”用 open to traffic。D 的 is expected to open to traffic by the end of next year 结构完整、搭配正确。"
+      },
+      {
+        "title": "排除其余选项",
+        "content": "A 的 expects 使铁路成了“预计”的发出者，语义不当；B 的 in the end of 搭配错误；C 的 is expected opening 不符合 expect to do 的用法。故选 D。"
+      }
+    ],
+    "commonMistakes": [
+      "看到“预计”就逐字用 expects，忽略铁路是被预计的对象，应当使用被动语态。",
+      "把“在……年底前”写成 in the end of next year，混淆 in the end（最终）与 by the end of（在……结束前）。"
+    ],
+    "errorTags": [
+      "汉译英",
+      "被动语态",
+      "时间介词"
+    ],
+    "correctionAdvice": "翻译无生命主语的“预计”时优先考虑 It is expected that... 或 be expected to do；再核对 by the end of 与 in the end 的区别以及 expect to do 的固定形式。"
+  },
+  {
+    "id": "english-19",
+    "subject": "english",
+    "chapter": "语法进阶",
+    "knowledgePoint": "非限制性定语从句 which 与 that",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "The old bridge, ______ was built in 1920, is still used by local farmers.",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "that"
+      },
+      {
+        "key": "B",
+        "text": "who"
+      },
+      {
+        "key": "C",
+        "text": "which"
+      },
+      {
+        "key": "D",
+        "text": "what"
+      }
+    ],
+    "answer": "C",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "辨认从句类型",
+        "content": "The old bridge 后有一对逗号，说明 ______ was built in 1920 是非限制性定语从句，先行词是物 the old bridge。"
+      },
+      {
+        "title": "选择关系词",
+        "content": "关系词在从句中作主语，指物，用 which；逗号后的非限制性定语从句不能用 that。"
+      },
+      {
+        "title": "排除其余选项",
+        "content": "who 指人，what 不能引导带先行词的定语从句，that 不能用于这里的非限制性定语从句。故选 C。"
+      }
+    ],
+    "commonMistakes": [
+      "看到定语从句就选 that，忽略逗号后是非限制性定语从句，that 不可用。",
+      "把先行词 the old bridge 误当作人，因而选择 who。"
+    ],
+    "errorTags": [
+      "定语从句",
+      "非限制性定语从句",
+      "关系代词"
+    ],
+    "correctionAdvice": "先看逗号判断是否非限制性，再看先行词指人还是指物、关系词在从句中充当什么成分：指物作主语且非限制时用 which。"
+  },
+  {
+    "id": "english-20",
+    "subject": "english",
+    "chapter": "语法进阶",
+    "knowledgePoint": "句首否定或 only 状语引起部分倒装",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "stem": "Which TWO sentences have correct word order?",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Not until the rain stopped did we leave the tent."
+      },
+      {
+        "key": "B",
+        "text": "Not until the rain stopped we left the tent."
+      },
+      {
+        "key": "C",
+        "text": "Only after the rain stopped did we leave the tent."
+      },
+      {
+        "key": "D",
+        "text": "Only after the rain stopped we left the tent."
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "识别触发倒装的结构",
+        "content": "Not until the rain stopped 和 Only after the rain stopped 都是放在句首的状语；Not until 是否定时间状语，Only + 状语也要求后面的主句用部分倒装。"
+      },
+      {
+        "title": "检查主句语序",
+        "content": "部分倒装是“助动词 + 主语 + 动词原形”。A、C 都用 did we leave：did 提前，we 是主语，leave 用原形，正确。"
+      },
+      {
+        "title": "排除 B、D",
+        "content": "B、D 的主句仍是 we left 的正常语序，没有倒装，错误；从句 the rain stopped 保持陈述语序，无需倒装。故正确项为 A、C。"
+      }
+    ],
+    "commonMistakes": [
+      "只把 Not until 或 Only after 当作普通时间状语，主句仍用正常语序而误选 B、D。",
+      "误把从句也倒装，或漏选 Only after 同样需要主句部分倒装的一项。"
+    ],
+    "errorTags": [
+      "倒装句",
+      "句首否定状语",
+      "Only after"
+    ],
+    "correctionAdvice": "遇到句首的 Not until 或 Only + 状语，先在主句上标出“助动词提前”；从句保持陈述语序，主句用“助动词 + 主语 + 动词原形”。"
+  },
+  {
+    "id": "english-21",
+    "subject": "english",
+    "chapter": "语法进阶",
+    "knowledgePoint": "过去分词作状语与被动关系",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "用括号中所给动词的适当形式填空（每空一词）：______ (see) from the top of the hill, the whole town looks like a small garden.",
+    "material": null,
+    "options": [],
+    "answer": "Seen",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "确定逻辑主语与关系",
+        "content": "主句主语是 the whole town，空格处的动作 see 的逻辑对象是城镇；城镇是“被看”，与 see 构成被动关系。"
+      },
+      {
+        "title": "还原状语从句",
+        "content": "可还原为 When it is seen from the top of the hill...；状语从句省略 it is 后，保留过去分词 seen，即 Seen from...。"
+      },
+      {
+        "title": "排除其他形式",
+        "content": "Seeing 是现在分词，表示主动，城镇不能主动看；Saw 是过去式，不能作状语；To see 表目的，与句意不符。该词位于句首，首字母大写，填 Seen。"
+      }
+    ],
+    "commonMistakes": [
+      "看到空格在句首就填现在分词 Seeing，忽略 the town 是被看见的对象。",
+      "把分词状语误写成谓语动词 Saw，造成逗号连接两个句子。"
+    ],
+    "errorTags": [
+      "非谓语动词",
+      "过去分词作状语",
+      "被动关系"
+    ],
+    "correctionAdvice": "先找主句主语，再问“主语与这个动词是主动还是被动关系”；被动且作状语时用过去分词，并检查省略的是否为 it is 或 it was。"
+  },
+  {
+    "id": "english-22",
+    "subject": "english",
+    "chapter": "语法进阶",
+    "knowledgePoint": "look forward to 后接动名词",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "stem": "用括号中所给动词的适当形式填空（每空一词）：We are looking forward to ______ (hear) from you soon.",
+    "material": null,
+    "options": [],
+    "answer": "hearing",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "识别固定短语",
+        "content": "look forward to 意为“期待”，其中的 to 是介词，不是不定式符号。"
+      },
+      {
+        "title": "确定宾语形式",
+        "content": "介词后接名词、代词或动名词，所以 hear 要变成 hearing。全句意为“我们期待很快收到你的来信”。"
+      },
+      {
+        "title": "排除错误形式",
+        "content": "hear 是动词原形，不能直接作介词宾语；heard 是过去式或过去分词，也不能构成这里的介词宾语。故填 hearing。"
+      }
+    ],
+    "commonMistakes": [
+      "把 look forward to 中的 to 当作不定式符号而填 hear。",
+      "知道要用 -ing 形式，却把 hearing 拼成 hearring 或 hearin。"
+    ],
+    "errorTags": [
+      "固定搭配",
+      "动名词",
+      "介词 to"
+    ],
+    "correctionAdvice": "把 look forward to doing sth 整体记忆；遇到 to 先判断它是介词还是不定式符号，必要时用“主语 + 谓语 + to + 名词”的方式检验。"
+  },
+  {
+    "id": "english-23",
+    "subject": "english",
+    "chapter": "写作基础",
+    "knowledgePoint": "申请邮件的主题行写作",
+    "type": "single_choice",
+    "difficulty": 1,
+    "stem": "You are writing an English email to apply for a volunteer position at a community library. Which subject line is clearest and most appropriate?",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hi!"
+      },
+      {
+        "key": "B",
+        "text": "Application for the Community Library Volunteer Position"
+      },
+      {
+        "key": "C",
+        "text": "Can I join?"
+      },
+      {
+        "key": "D",
+        "text": "Urgent!!! Please read!!!"
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "明确写作任务",
+        "content": "任务是向社区图书馆的志愿服务岗位写申请邮件，主题行应让收件人一眼看出邮件目的，并保持简洁、正式。"
+      },
+      {
+        "title": "逐项判断",
+        "content": "B 点明申请（Application）和岗位（Community Library Volunteer Position），信息具体，语域正式。A、C 没有说明申请岗位；D 用多个感叹号制造紧迫感，不符合正式申请语气。故选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "只追求吸引注意而选 Urgent!!! Please read!!!，忽略正式邮件需要的礼貌语域。",
+      "把 Hi! 或 Can I join? 当作主题行，信息不足且过于口语化。"
+    ],
+    "errorTags": [
+      "应用文",
+      "邮件主题行",
+      "语域"
+    ],
+    "correctionAdvice": "写邮件主题行时用“事由 + 对象/岗位”的简洁结构，避免只有问候语、空泛提问或夸张标点；主题行要与正文目的直接对应。"
+  },
+  {
+    "id": "english-24",
+    "subject": "english",
+    "chapter": "写作基础",
+    "knowledgePoint": "正式咨询邮件的礼貌表达",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "stem": "Which TWO sentences are appropriate in a formal email asking a course office for information?",
+    "material": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hey! Tell me everything about the course right now."
+      },
+      {
+        "key": "B",
+        "text": "I am writing to ask whether the course is open to first-year students."
+      },
+      {
+        "key": "C",
+        "text": "I would appreciate it if you could reply by Friday."
+      },
+      {
+        "key": "D",
+        "text": "Thanks a million, buddy. Catch you later!"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "确定语域",
+        "content": "这是向课程办公室咨询信息的正式邮件，应使用明确、礼貌、不过分口语化的表达。"
+      },
+      {
+        "title": "验证 B、C",
+        "content": "B 用 I am writing to ask whether... 清楚说明写信目的，并用委婉的是否问句；C 用 I would appreciate it if you could... 礼貌提出回复期限，语气得体。B、C 都合适。"
+      },
+      {
+        "title": "排除 A、D",
+        "content": "A 的 Hey! 和 Tell me...right now 语气强硬、太随意；D 的 Thanks a million, buddy. Catch you later! 属于熟人间的口语表达，不适用于正式咨询。故选 B、C。"
+      }
+    ],
+    "commonMistakes": [
+      "把直接等同于高效，误选语气生硬的 Tell me everything...right now。",
+      "看到 D 中有感谢就认为合适，忽略 buddy、Catch you later 的非正式语域。"
+    ],
+    "errorTags": [
+      "应用文",
+      "邮件语域",
+      "礼貌表达",
+      "多选"
+    ],
+    "correctionAdvice": "正式邮件先明确身份与目的，再用委婉问句和礼貌请求提出需求；避免感叹号堆砌、命令句以及 buddy 等熟人称呼。"
+  },
+  {
+    "id": "english-25",
+    "subject": "english",
+    "chapter": "写作基础",
+    "knowledgePoint": "失物启事的信息完整性与修改判断",
+    "type": "single_choice",
+    "difficulty": 2,
+    "stem": "What is the most important information missing from the notice if a finder is to return the umbrella?",
+    "material": "LOST\nI lost my black umbrella somewhere in the teaching building yesterday. Please give it back.",
+    "options": [
+      {
+        "key": "A",
+        "text": "The umbrella's colour."
+      },
+      {
+        "key": "B",
+        "text": "The owner's name and contact details."
+      },
+      {
+        "key": "C",
+        "text": "The weather on the day it was lost."
+      },
+      {
+        "key": "D",
+        "text": "The name of every building on campus."
+      }
+    ],
+    "answer": "B",
+    "answerAliases": [],
+    "explanationSteps": [
+      {
+        "title": "明确寻物启事的要素",
+        "content": "一则能让拾到者归还物品的英文寻物启事，应说明物品及特征、遗失的大致时间和地点，并提供失主姓名或有效联系方式，让拾到者知道如何联系和归还。"
+      },
+      {
+        "title": "核对原文缺失信息",
+        "content": "启事已有物品 black umbrella、时间 yesterday、地点 the teaching building，但缺少失主姓名和联系方式，地点也不够具体。Please give it back 只是请求，没有提供联系或归还方式。因此最需要补充的是失主姓名或有效联系方式，选 B。"
+      },
+      {
+        "title": "排除其他选项",
+        "content": "A 项“雨伞颜色”原文已给出 black；C 项天气与找回雨伞没有直接关系；D 项“校园里每栋楼的名称”范围过大，也不能替代失主联系方式。故选 B。"
+      }
+    ],
+    "commonMistakes": [
+      "看到 LOST、black umbrella 和 Please give it back 就认为信息齐全，忽视缺少失主联系方式。",
+      "把 the weather 或每栋楼的名称当作必要信息，偏离了让拾到者联系失主这一核心目的。"
+    ],
+    "errorTags": [
+      "应用文",
+      "失物启事",
+      "信息完整性"
+    ],
+    "correctionAdvice": "写失物招领或寻物启事时逐项检查物品特征、遗失时间地点、联系方式；只写“请归还”不能替代可操作的归还方式。"
+  }
+]

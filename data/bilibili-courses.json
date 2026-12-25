@@ -1,0 +1,2942 @@
+{
+  "schemaVersion": 1,
+  "source": "bilibili-public-pages",
+  "verifiedAt": "2026-12-23T16:05:01.944Z",
+  "verificationMethod": "Microsoft Edge 打开公开视频页，读取 __INITIAL_STATE__.videoData 的标题、分P、合集目录与 is_upower_exclusive/rights；只确认核验当时免费可看，不保证长期免费。",
+  "note": "只提供 B 站官方公开嵌入播放器与本应用内的目录；不下载视频、不抓取视频文件、不绕过付费/登录。视频版权归各 UP 主/权利人，真实播放页可能随 UP 主修改。",
+  "courses": [
+    {
+      "id": "math-sh-1",
+      "subject": "math",
+      "title": "山东省统招专升本高等数学（一）零基础全程班（更新中）",
+      "owner": "渔夫数学",
+      "bvid": "BV1Me516mExt",
+      "pageUrl": "https://www.bilibili.com/video/BV1Me516mExt/",
+      "seasonId": 8192250,
+      "seasonTitle": "山东省统招专升本高等数学基础课程",
+      "description": "此套视频是严格根据山东省专升本高数（一）考试大纲录制而成的零基础全程班，供各位同学参考学习，同时也欢迎各位同学提出宝贵意见，最后，衷心的祝愿各位同学金榜题名。",
+      "durationSeconds": 123907,
+      "publishedAt": "2026-05-13T09:48:12.000Z",
+      "freeVerified": true,
+      "rightsSnapshot": {
+        "isCharge": false,
+        "pay": 0,
+        "ugc_pay": 0
+      },
+      "episodes": [
+        {
+          "index": 1,
+          "bvid": "BV1Me516mExt",
+          "page": 1,
+          "title": "前言",
+          "durationSeconds": 435
+        },
+        {
+          "index": 2,
+          "bvid": "BV1Me516mExt",
+          "page": 2,
+          "title": "序章 第一节 数",
+          "durationSeconds": 545
+        },
+        {
+          "index": 3,
+          "bvid": "BV1Me516mExt",
+          "page": 3,
+          "title": "序章 第二节 式",
+          "durationSeconds": 1629
+        },
+        {
+          "index": 4,
+          "bvid": "BV1Me516mExt",
+          "page": 4,
+          "title": "序章 第三节· 二元一次方程组",
+          "durationSeconds": 501
+        },
+        {
+          "index": 5,
+          "bvid": "BV1Me516mExt",
+          "page": 5,
+          "title": "序章 第四节 不等式与不等式组",
+          "durationSeconds": 465
+        },
+        {
+          "index": 6,
+          "bvid": "BV1Me516mExt",
+          "page": 6,
+          "title": "序章 第五节 一元二次方程",
+          "durationSeconds": 948
+        },
+        {
+          "index": 7,
+          "bvid": "BV1Me516mExt",
+          "page": 7,
+          "title": "序章 第六节 二次函数",
+          "durationSeconds": 696
+        },
+        {
+          "index": 8,
+          "bvid": "BV1Me516mExt",
+          "page": 8,
+          "title": "序章 第七节 三角函数",
+          "durationSeconds": 1535
+        },
+        {
+          "index": 9,
+          "bvid": "BV1Me516mExt",
+          "page": 9,
+          "title": "序章 第八节 指数函数与对数函数",
+          "durationSeconds": 452
+        },
+        {
+          "index": 10,
+          "bvid": "BV1Me516mExt",
+          "page": 10,
+          "title": "序章 第九节 集合与常用的逻辑用语",
+          "durationSeconds": 433
+        },
+        {
+          "index": 11,
+          "bvid": "BV1Me516mExt",
+          "page": 11,
+          "title": "序章 第十节 几何图形",
+          "durationSeconds": 200
+        },
+        {
+          "index": 12,
+          "bvid": "BV1Me516mExt",
+          "page": 12,
+          "title": "第一章 第一节 函数定义域的求解",
+          "durationSeconds": 1235
+        },
+        {
+          "index": 13,
+          "bvid": "BV1Me516mExt",
+          "page": 13,
+          "title": "第一章 第一节 相同函数、解析式求解及反函数",
+          "durationSeconds": 2010
+        },
+        {
+          "index": 14,
+          "bvid": "BV1Me516mExt",
+          "page": 14,
+          "title": "第一章 第一节 函数的性质",
+          "durationSeconds": 2805
+        },
+        {
+          "index": 15,
+          "bvid": "BV1Me516mExt",
+          "page": 15,
+          "title": "第一章 第一节 函数的四则运算与复合运算",
+          "durationSeconds": 512
+        },
+        {
+          "index": 16,
+          "bvid": "BV1Me516mExt",
+          "page": 16,
+          "title": "第一章 第一节 基本初等函数",
+          "durationSeconds": 2175
+        },
+        {
+          "index": 17,
+          "bvid": "BV1Me516mExt",
+          "page": 17,
+          "title": "第一章 第二节 函数极限的定义、性质",
+          "durationSeconds": 2030
+        },
+        {
+          "index": 18,
+          "bvid": "BV1Me516mExt",
+          "page": 18,
+          "title": "第一章 第二节 无穷小与无穷大",
+          "durationSeconds": 2376
+        },
+        {
+          "index": 19,
+          "bvid": "BV1Me516mExt",
+          "page": 19,
+          "title": "第一章 第二节 极限的计算",
+          "durationSeconds": 3592
+        },
+        {
+          "index": 20,
+          "bvid": "BV1Me516mExt",
+          "page": 20,
+          "title": "第一章 第二节 数列极限",
+          "durationSeconds": 1672
+        },
+        {
+          "index": 21,
+          "bvid": "BV1Me516mExt",
+          "page": 21,
+          "title": "第一章 第三节 连续与间断",
+          "durationSeconds": 2215
+        },
+        {
+          "index": 22,
+          "bvid": "BV1Me516mExt",
+          "page": 22,
+          "title": "第一章 第三节 闭区间上连续函数的性质",
+          "durationSeconds": 2249
+        },
+        {
+          "index": 23,
+          "bvid": "BV1Me516mExt",
+          "page": 23,
+          "title": "第二章 第一节 导数的定义",
+          "durationSeconds": 2702
+        },
+        {
+          "index": 24,
+          "bvid": "BV1Me516mExt",
+          "page": 24,
+          "title": "第二章 第一节 切法线方程及可导连续的关系",
+          "durationSeconds": 1853
+        },
+        {
+          "index": 25,
+          "bvid": "BV1Me516mExt",
+          "page": 25,
+          "title": "第二章 第二节 常见函数求导公式及四则运算",
+          "durationSeconds": 905
+        },
+        {
+          "index": 26,
+          "bvid": "BV1Me516mExt",
+          "page": 26,
+          "title": "第二章 第二节 复合函数及参数方程求导",
+          "durationSeconds": 2209
+        },
+        {
+          "index": 27,
+          "bvid": "BV1Me516mExt",
+          "page": 27,
+          "title": "第二章 第二节 隐函数求导",
+          "durationSeconds": 2291
+        },
+        {
+          "index": 28,
+          "bvid": "BV1Me516mExt",
+          "page": 28,
+          "title": "第二章 第二节 对数求导法",
+          "durationSeconds": 537
+        },
+        {
+          "index": 29,
+          "bvid": "BV1Me516mExt",
+          "page": 29,
+          "title": "第二章 第二节 分段函数求导",
+          "durationSeconds": 1031
+        },
+        {
+          "index": 30,
+          "bvid": "BV1Me516mExt",
+          "page": 30,
+          "title": "第二章 第二节 函数的高阶导",
+          "durationSeconds": 2348
+        },
+        {
+          "index": 31,
+          "bvid": "BV1Me516mExt",
+          "page": 31,
+          "title": "第二章 第三节 函数的微分",
+          "durationSeconds": 1864
+        },
+        {
+          "index": 32,
+          "bvid": "BV1Me516mExt",
+          "page": 32,
+          "title": "第二章 第四节 微分中值定理",
+          "durationSeconds": 1221
+        },
+        {
+          "index": 33,
+          "bvid": "BV1Me516mExt",
+          "page": 33,
+          "title": "第二章 第四节 洛必达法则",
+          "durationSeconds": 1493
+        },
+        {
+          "index": 34,
+          "bvid": "BV1Me516mExt",
+          "page": 34,
+          "title": "第二章 第五节 导数的应用（单调性）",
+          "durationSeconds": 1888
+        },
+        {
+          "index": 35,
+          "bvid": "BV1Me516mExt",
+          "page": 35,
+          "title": "第二章 第五节 导数的应用（极值与极值点）",
+          "durationSeconds": 2576
+        },
+        {
+          "index": 36,
+          "bvid": "BV1Me516mExt",
+          "page": 36,
+          "title": "第二章 第五节 导数的应用（最值）",
+          "durationSeconds": 858
+        },
+        {
+          "index": 37,
+          "bvid": "BV1Me516mExt",
+          "page": 37,
+          "title": "第二章 第五节 导数的应用（凹凸性和拐点）",
+          "durationSeconds": 2236
+        },
+        {
+          "index": 38,
+          "bvid": "BV1Me516mExt",
+          "page": 38,
+          "title": "第二章 第五节 渐近线",
+          "durationSeconds": 553
+        },
+        {
+          "index": 39,
+          "bvid": "BV1Me516mExt",
+          "page": 39,
+          "title": "第二章 第六节 根的唯一性及恒等式证明",
+          "durationSeconds": 1425
+        },
+        {
+          "index": 40,
+          "bvid": "BV1Me516mExt",
+          "page": 40,
+          "title": "第二章 第六节 利用单调性证明不等式",
+          "durationSeconds": 1697
+        },
+        {
+          "index": 41,
+          "bvid": "BV1Me516mExt",
+          "page": 41,
+          "title": "第二章 第六节 利用拉格朗日中值定理证明不等式",
+          "durationSeconds": 896
+        },
+        {
+          "index": 42,
+          "bvid": "BV1Me516mExt",
+          "page": 42,
+          "title": "第二章 第六节 微分中值定理的证明",
+          "durationSeconds": 1758
+        },
+        {
+          "index": 43,
+          "bvid": "BV1Me516mExt",
+          "page": 43,
+          "title": "第三章 第一节 不定积分的概念与性质",
+          "durationSeconds": 1609
+        },
+        {
+          "index": 44,
+          "bvid": "BV1Me516mExt",
+          "page": 44,
+          "title": "第三章 第二节 第一类换元法（凑微分法）",
+          "durationSeconds": 1235
+        },
+        {
+          "index": 45,
+          "bvid": "BV1Me516mExt",
+          "page": 45,
+          "title": "第三章 第二节 第二类换元法（一）",
+          "durationSeconds": 2043
+        },
+        {
+          "index": 46,
+          "bvid": "BV1Me516mExt",
+          "page": 46,
+          "title": "第三章 第二节 第二类换元法（二）",
+          "durationSeconds": 1890
+        },
+        {
+          "index": 47,
+          "bvid": "BV1Me516mExt",
+          "page": 47,
+          "title": "第三章 第二节 分部积分法",
+          "durationSeconds": 2428
+        },
+        {
+          "index": 48,
+          "bvid": "BV1Me516mExt",
+          "page": 48,
+          "title": "第三章 第二节 有理函数积分",
+          "durationSeconds": 3940
+        },
+        {
+          "index": 49,
+          "bvid": "BV1Me516mExt",
+          "page": 49,
+          "title": "第三章 第三节 定积分的概念与性质",
+          "durationSeconds": 2690
+        },
+        {
+          "index": 50,
+          "bvid": "BV1Me516mExt",
+          "page": 50,
+          "title": "第三章 第三节 变限积分",
+          "durationSeconds": 887
+        },
+        {
+          "index": 51,
+          "bvid": "BV1Me516mExt",
+          "page": 51,
+          "title": "第三章 第四节 牛顿—莱布尼茨公式",
+          "durationSeconds": 2344
+        },
+        {
+          "index": 52,
+          "bvid": "BV1Me516mExt",
+          "page": 52,
+          "title": "第三章 第四节 利用定积分的几何意义计算定积分",
+          "durationSeconds": 479
+        },
+        {
+          "index": 53,
+          "bvid": "BV1Me516mExt",
+          "page": 53,
+          "title": "第三章 第四节 利用积分性质公式计算定积分",
+          "durationSeconds": 1769
+        },
+        {
+          "index": 54,
+          "bvid": "BV1Me516mExt",
+          "page": 54,
+          "title": "第三章 第五节 广义积分",
+          "durationSeconds": 1618
+        },
+        {
+          "index": 55,
+          "bvid": "BV1Me516mExt",
+          "page": 55,
+          "title": "第三章 第六节 定积分的应用（平面图形的面积）",
+          "durationSeconds": 3053
+        },
+        {
+          "index": 56,
+          "bvid": "BV1Me516mExt",
+          "page": 56,
+          "title": "第三章 第六节 定积分的应用（旋转体体积）",
+          "durationSeconds": 1905
+        },
+        {
+          "index": 57,
+          "bvid": "BV1Me516mExt",
+          "page": 57,
+          "title": "第三章 第六节 定积分应用（薄壳法）（补充）",
+          "durationSeconds": 835
+        },
+        {
+          "index": 58,
+          "bvid": "BV1Me516mExt",
+          "page": 58,
+          "title": "第四章 第一节 常微分方程的基本概念",
+          "durationSeconds": 501
+        },
+        {
+          "index": 59,
+          "bvid": "BV1Me516mExt",
+          "page": 59,
+          "title": "第四章 第二节 可分离变量微分方程",
+          "durationSeconds": 1053
+        },
+        {
+          "index": 60,
+          "bvid": "BV1Me516mExt",
+          "page": 60,
+          "title": "第四章 第二节 一阶线性微分方程",
+          "durationSeconds": 1471
+        },
+        {
+          "index": 61,
+          "bvid": "BV1Me516mExt",
+          "page": 61,
+          "title": "第四章 第三节 二阶常系数齐次线性微分方程",
+          "durationSeconds": 1162
+        },
+        {
+          "index": 62,
+          "bvid": "BV1Me516mExt",
+          "page": 62,
+          "title": "第五章 第一节 向量的概念及向量的模",
+          "durationSeconds": 1407
+        },
+        {
+          "index": 63,
+          "bvid": "BV1Me516mExt",
+          "page": 63,
+          "title": "第五章 第一节 方向角、方向余弦及投影",
+          "durationSeconds": 1142
+        },
+        {
+          "index": 64,
+          "bvid": "BV1Me516mExt",
+          "page": 64,
+          "title": "第五章 第一节 数量积与向量积",
+          "durationSeconds": 2150
+        },
+        {
+          "index": 65,
+          "bvid": "BV1Me516mExt",
+          "page": 65,
+          "title": "第五章 第二节 平面方程",
+          "durationSeconds": 1911
+        },
+        {
+          "index": 66,
+          "bvid": "BV1Me516mExt",
+          "page": 66,
+          "title": "第五章 第二节 点到平面的距离",
+          "durationSeconds": 651
+        },
+        {
+          "index": 67,
+          "bvid": "BV1Me516mExt",
+          "page": 67,
+          "title": "第五章 第三节 直线方程",
+          "durationSeconds": 1628
+        },
+        {
+          "index": 68,
+          "bvid": "BV1Me516mExt",
+          "page": 68,
+          "title": "第五章 第三节 两直线位置关系及直线与平面位置关系",
+          "durationSeconds": 1569
+        },
+        {
+          "index": 69,
+          "bvid": "BV1Me516mExt",
+          "page": 69,
+          "title": "第六章 第一节 多元函数的概念",
+          "durationSeconds": 1849
+        },
+        {
+          "index": 70,
+          "bvid": "BV1Me516mExt",
+          "page": 70,
+          "title": "第六章 第二节 偏导数与全微分",
+          "durationSeconds": 1981
+        },
+        {
+          "index": 71,
+          "bvid": "BV1Me516mExt",
+          "page": 71,
+          "title": "第六章 第三节 多元复合函数的一阶偏导数",
+          "durationSeconds": 1967
+        },
+        {
+          "index": 72,
+          "bvid": "BV1Me516mExt",
+          "page": 72,
+          "title": "第六章 第三节 多元复合函数的二阶偏导数",
+          "durationSeconds": 945
+        },
+        {
+          "index": 73,
+          "bvid": "BV1Me516mExt",
+          "page": 73,
+          "title": "第六章 第三节 隐函数求导公式",
+          "durationSeconds": 1279
+        },
+        {
+          "index": 74,
+          "bvid": "BV1Me516mExt",
+          "page": 74,
+          "title": "第六章 第四节 二元函数的极值",
+          "durationSeconds": 1699
+        },
+        {
+          "index": 75,
+          "bvid": "BV1Me516mExt",
+          "page": 75,
+          "title": "第七章 第一节 二重积分的概念与性质",
+          "durationSeconds": 770
+        },
+        {
+          "index": 76,
+          "bvid": "BV1Me516mExt",
+          "page": 76,
+          "title": "第七章 第二节 直角坐标系下二重积分的计算（1）",
+          "durationSeconds": 1318
+        },
+        {
+          "index": 77,
+          "bvid": "BV1Me516mExt",
+          "page": 77,
+          "title": "第七章 第二节 直角坐标系下二重积分的计算（2）",
+          "durationSeconds": 2621
+        },
+        {
+          "index": 78,
+          "bvid": "BV1Me516mExt",
+          "page": 78,
+          "title": "第七章 第二节 奇偶对称性",
+          "durationSeconds": 1159
+        },
+        {
+          "index": 79,
+          "bvid": "BV1Me516mExt",
+          "page": 79,
+          "title": "第七章 第二节 极坐标系下二重积分的计算",
+          "durationSeconds": 1898
+        }
+      ]
+    },
+    {
+      "id": "english-sh-2027",
+      "subject": "english",
+      "title": "2027年山东专升本英语全程班｜适配山东新考纲 适合零基础自学 零基础精讲+考情导学+重点强化+真题解析",
+      "owner": "之了专升本",
+      "bvid": "BV1FD786aE5M",
+      "pageUrl": "https://www.bilibili.com/video/BV1FD786aE5M/",
+      "seasonId": 8509094,
+      "seasonTitle": "27/28届全国及各省统招专升本《大学英语》零基础自学全套精讲班",
+      "description": "本课程专为山东专升本考生打造，严格适配山东最新考纲 ✅ 课程亮点 零基础友好：不需要基础，从最基础的概念开始讲 适配山东考纲：针对山东题型与难度，精准备考 已完结不烂尾：放心跟学，不用担心更新中断 配套讲义+真题：评论区领取电子版讲义与真题资料",
+      "durationSeconds": 120499,
+      "publishedAt": "2026-06-28T12:00:00.000Z",
+      "freeVerified": true,
+      "rightsSnapshot": {
+        "isCharge": false,
+        "pay": 0,
+        "ugc_pay": 0
+      },
+      "episodes": [
+        {
+          "index": 1,
+          "bvid": "BV1FD786aE5M",
+          "page": 1,
+          "title": "【导学课】超详细山东英语考情导学！必看",
+          "durationSeconds": 2511
+        },
+        {
+          "index": 2,
+          "bvid": "BV1FD786aE5M",
+          "page": 2,
+          "title": "领取课程讲义、山东真题、3000词汇手册等备考干货",
+          "durationSeconds": 25
+        },
+        {
+          "index": 3,
+          "bvid": "BV1FD786aE5M",
+          "page": 3,
+          "title": "词法-01名词（1）",
+          "durationSeconds": 1455
+        },
+        {
+          "index": 4,
+          "bvid": "BV1FD786aE5M",
+          "page": 4,
+          "title": "词法-02名词（2）",
+          "durationSeconds": 1662
+        },
+        {
+          "index": 5,
+          "bvid": "BV1FD786aE5M",
+          "page": 5,
+          "title": "词法-03名词（3）",
+          "durationSeconds": 1906
+        },
+        {
+          "index": 6,
+          "bvid": "BV1FD786aE5M",
+          "page": 6,
+          "title": "词法-04冠词（1）",
+          "durationSeconds": 1622
+        },
+        {
+          "index": 7,
+          "bvid": "BV1FD786aE5M",
+          "page": 7,
+          "title": "词法-05冠词（2）",
+          "durationSeconds": 1672
+        },
+        {
+          "index": 8,
+          "bvid": "BV1FD786aE5M",
+          "page": 8,
+          "title": "词法-06代词（1）",
+          "durationSeconds": 1918
+        },
+        {
+          "index": 9,
+          "bvid": "BV1FD786aE5M",
+          "page": 9,
+          "title": "词法-07代词（2）",
+          "durationSeconds": 2171
+        },
+        {
+          "index": 10,
+          "bvid": "BV1FD786aE5M",
+          "page": 10,
+          "title": "词法-08数词（1）",
+          "durationSeconds": 2154
+        },
+        {
+          "index": 11,
+          "bvid": "BV1FD786aE5M",
+          "page": 11,
+          "title": "词法-09数词（2）",
+          "durationSeconds": 2116
+        },
+        {
+          "index": 12,
+          "bvid": "BV1FD786aE5M",
+          "page": 12,
+          "title": "词法-10形容词（1）",
+          "durationSeconds": 1789
+        },
+        {
+          "index": 13,
+          "bvid": "BV1FD786aE5M",
+          "page": 13,
+          "title": "词法-11形容词（2）",
+          "durationSeconds": 2095
+        },
+        {
+          "index": 14,
+          "bvid": "BV1FD786aE5M",
+          "page": 14,
+          "title": "词法-12形容词（3）",
+          "durationSeconds": 2029
+        },
+        {
+          "index": 15,
+          "bvid": "BV1FD786aE5M",
+          "page": 15,
+          "title": "词法-13副词（1）",
+          "durationSeconds": 2299
+        },
+        {
+          "index": 16,
+          "bvid": "BV1FD786aE5M",
+          "page": 16,
+          "title": "词法-14副词（2）",
+          "durationSeconds": 2394
+        },
+        {
+          "index": 17,
+          "bvid": "BV1FD786aE5M",
+          "page": 17,
+          "title": "词法-15连词（1）",
+          "durationSeconds": 2014
+        },
+        {
+          "index": 18,
+          "bvid": "BV1FD786aE5M",
+          "page": 18,
+          "title": "词法-16连词（2）",
+          "durationSeconds": 2151
+        },
+        {
+          "index": 19,
+          "bvid": "BV1FD786aE5M",
+          "page": 19,
+          "title": "词法-17介词（1）",
+          "durationSeconds": 1777
+        },
+        {
+          "index": 20,
+          "bvid": "BV1FD786aE5M",
+          "page": 20,
+          "title": "词法-18介词（2）",
+          "durationSeconds": 1984
+        },
+        {
+          "index": 21,
+          "bvid": "BV1FD786aE5M",
+          "page": 21,
+          "title": "词法-19介词（3）",
+          "durationSeconds": 1668
+        },
+        {
+          "index": 22,
+          "bvid": "BV1FD786aE5M",
+          "page": 22,
+          "title": "词法-20介词（4）",
+          "durationSeconds": 1838
+        },
+        {
+          "index": 23,
+          "bvid": "BV1FD786aE5M",
+          "page": 23,
+          "title": "词法-21动词（一）（1）",
+          "durationSeconds": 1987
+        },
+        {
+          "index": 24,
+          "bvid": "BV1FD786aE5M",
+          "page": 24,
+          "title": "词法-22动词（一）（2）",
+          "durationSeconds": 2625
+        },
+        {
+          "index": 25,
+          "bvid": "BV1FD786aE5M",
+          "page": 25,
+          "title": "词法-23动词（二）（1）",
+          "durationSeconds": 2138
+        },
+        {
+          "index": 26,
+          "bvid": "BV1FD786aE5M",
+          "page": 26,
+          "title": "词法-24动词（二）（2）",
+          "durationSeconds": 1920
+        },
+        {
+          "index": 27,
+          "bvid": "BV1FD786aE5M",
+          "page": 27,
+          "title": "词法-25动词（二）（3）",
+          "durationSeconds": 1530
+        },
+        {
+          "index": 28,
+          "bvid": "BV1FD786aE5M",
+          "page": 28,
+          "title": "句法-01动词的基本时态(1)",
+          "durationSeconds": 1646
+        },
+        {
+          "index": 29,
+          "bvid": "BV1FD786aE5M",
+          "page": 29,
+          "title": "句法-02动词的基本时态(2)",
+          "durationSeconds": 1804
+        },
+        {
+          "index": 30,
+          "bvid": "BV1FD786aE5M",
+          "page": 30,
+          "title": "句法-03动词的基本时态(3)",
+          "durationSeconds": 1834
+        },
+        {
+          "index": 31,
+          "bvid": "BV1FD786aE5M",
+          "page": 31,
+          "title": "句法-04动词的基本时态(4)",
+          "durationSeconds": 1550
+        },
+        {
+          "index": 32,
+          "bvid": "BV1FD786aE5M",
+          "page": 32,
+          "title": "句法-05句子成分（1）",
+          "durationSeconds": 2467
+        },
+        {
+          "index": 33,
+          "bvid": "BV1FD786aE5M",
+          "page": 33,
+          "title": "句法-06句子成分（2）",
+          "durationSeconds": 1954
+        },
+        {
+          "index": 34,
+          "bvid": "BV1FD786aE5M",
+          "page": 34,
+          "title": "句法-07句子成分（3）",
+          "durationSeconds": 2080
+        },
+        {
+          "index": 35,
+          "bvid": "BV1FD786aE5M",
+          "page": 35,
+          "title": "句法-08强调句",
+          "durationSeconds": 2823
+        },
+        {
+          "index": 36,
+          "bvid": "BV1FD786aE5M",
+          "page": 36,
+          "title": "句法-09倒装句（1）",
+          "durationSeconds": 1935
+        },
+        {
+          "index": 37,
+          "bvid": "BV1FD786aE5M",
+          "page": 37,
+          "title": "句法-10倒装句（2）",
+          "durationSeconds": 2294
+        },
+        {
+          "index": 38,
+          "bvid": "BV1FD786aE5M",
+          "page": 38,
+          "title": "句法-11倒装句（3）",
+          "durationSeconds": 1554
+        },
+        {
+          "index": 39,
+          "bvid": "BV1FD786aE5M",
+          "page": 39,
+          "title": "句法-12There be句型（1）",
+          "durationSeconds": 1647
+        },
+        {
+          "index": 40,
+          "bvid": "BV1FD786aE5M",
+          "page": 40,
+          "title": "句法-13There be句型（2）",
+          "durationSeconds": 1835
+        },
+        {
+          "index": 41,
+          "bvid": "BV1FD786aE5M",
+          "page": 41,
+          "title": "句法-14主谓一致（1）",
+          "durationSeconds": 1506
+        },
+        {
+          "index": 42,
+          "bvid": "BV1FD786aE5M",
+          "page": 42,
+          "title": "句法-15主谓一致（2）",
+          "durationSeconds": 1720
+        },
+        {
+          "index": 43,
+          "bvid": "BV1FD786aE5M",
+          "page": 43,
+          "title": "句法-16被动语态（1）",
+          "durationSeconds": 1512
+        },
+        {
+          "index": 44,
+          "bvid": "BV1FD786aE5M",
+          "page": 44,
+          "title": "句法-17被动语态（2）",
+          "durationSeconds": 1583
+        },
+        {
+          "index": 45,
+          "bvid": "BV1FD786aE5M",
+          "page": 45,
+          "title": "句法-18非谓语动词（一）（1）",
+          "durationSeconds": 1627
+        },
+        {
+          "index": 46,
+          "bvid": "BV1FD786aE5M",
+          "page": 46,
+          "title": "句法-19非谓语动词（一）（2）",
+          "durationSeconds": 1564
+        },
+        {
+          "index": 47,
+          "bvid": "BV1FD786aE5M",
+          "page": 47,
+          "title": "句法-20非谓语动词（二）（1）",
+          "durationSeconds": 1719
+        },
+        {
+          "index": 48,
+          "bvid": "BV1FD786aE5M",
+          "page": 48,
+          "title": "句法-21非谓语动词（二）（2）",
+          "durationSeconds": 1530
+        },
+        {
+          "index": 49,
+          "bvid": "BV1FD786aE5M",
+          "page": 49,
+          "title": "句法-22非谓语动词（三）（1）",
+          "durationSeconds": 1680
+        },
+        {
+          "index": 50,
+          "bvid": "BV1FD786aE5M",
+          "page": 50,
+          "title": "句法-23非谓语动词（三）（2）",
+          "durationSeconds": 1702
+        },
+        {
+          "index": 51,
+          "bvid": "BV1FD786aE5M",
+          "page": 51,
+          "title": "句法-24非谓语动词（三）（3）",
+          "durationSeconds": 1712
+        },
+        {
+          "index": 52,
+          "bvid": "BV1FD786aE5M",
+          "page": 52,
+          "title": "句法-25名词性从句（1）",
+          "durationSeconds": 2042
+        },
+        {
+          "index": 53,
+          "bvid": "BV1FD786aE5M",
+          "page": 53,
+          "title": "句法-26名词性从句（2）",
+          "durationSeconds": 1530
+        },
+        {
+          "index": 54,
+          "bvid": "BV1FD786aE5M",
+          "page": 54,
+          "title": "句法-27状语从句（1）",
+          "durationSeconds": 1405
+        },
+        {
+          "index": 55,
+          "bvid": "BV1FD786aE5M",
+          "page": 55,
+          "title": "句法-28状语从句（2）",
+          "durationSeconds": 1608
+        },
+        {
+          "index": 56,
+          "bvid": "BV1FD786aE5M",
+          "page": 56,
+          "title": "句法-29状语从句（3）",
+          "durationSeconds": 2406
+        },
+        {
+          "index": 57,
+          "bvid": "BV1FD786aE5M",
+          "page": 57,
+          "title": "句法-30定语从句（1）",
+          "durationSeconds": 1709
+        },
+        {
+          "index": 58,
+          "bvid": "BV1FD786aE5M",
+          "page": 58,
+          "title": "句法-31定语从句（2）",
+          "durationSeconds": 1423
+        },
+        {
+          "index": 59,
+          "bvid": "BV1FD786aE5M",
+          "page": 59,
+          "title": "句法-32虚拟语气（1）",
+          "durationSeconds": 1910
+        },
+        {
+          "index": 60,
+          "bvid": "BV1FD786aE5M",
+          "page": 60,
+          "title": "句法-33虚拟语气（2）",
+          "durationSeconds": 1729
+        },
+        {
+          "index": 61,
+          "bvid": "BV1FD786aE5M",
+          "page": 61,
+          "title": "句法-34感叹句",
+          "durationSeconds": 4450
+        },
+        {
+          "index": 62,
+          "bvid": "BV1FD786aE5M",
+          "page": 62,
+          "title": "句法-35反义疑问",
+          "durationSeconds": 5559
+        }
+      ]
+    },
+    {
+      "id": "computer-sh-2027",
+      "subject": "computer",
+      "title": "2027山东专升本计算机200+集｜核心考点浓缩30页·真题精讲",
+      "owner": "计算机之光",
+      "bvid": "BV1Hx4y167LR",
+      "pageUrl": "https://www.bilibili.com/video/BV1Hx4y167LR/",
+      "seasonId": 2820449,
+      "seasonTitle": "2027山东专升本计算机200+集｜核心考点浓缩30页·真题精讲",
+      "description": "",
+      "durationSeconds": 334,
+      "publishedAt": "2024-04-26T02:13:59.000Z",
+      "freeVerified": true,
+      "rightsSnapshot": {
+        "isCharge": false,
+        "pay": 0,
+        "ugc_pay": 0
+      },
+      "episodes": [
+        {
+          "index": 1,
+          "bvid": "BV1bw4m127KF",
+          "page": 1,
+          "title": "2027年山东专升本计算机最新网课合集",
+          "durationSeconds": 1005
+        },
+        {
+          "index": 2,
+          "bvid": "BV1om41117Ds",
+          "page": 1,
+          "title": "1.1信息与信息技术",
+          "durationSeconds": 979
+        },
+        {
+          "index": 3,
+          "bvid": "BV1gt421A7Jp",
+          "page": 1,
+          "title": "1.2计算机概念与起源",
+          "durationSeconds": 368
+        },
+        {
+          "index": 4,
+          "bvid": "BV13D421T7Jm",
+          "page": 1,
+          "title": "1.3计算机的发展",
+          "durationSeconds": 125
+        },
+        {
+          "index": 5,
+          "bvid": "BV1gT42117RG",
+          "page": 1,
+          "title": "1.4计算机的特点",
+          "durationSeconds": 178
+        },
+        {
+          "index": 6,
+          "bvid": "BV1BE421L7HH",
+          "page": 1,
+          "title": "1.5计算机的分类",
+          "durationSeconds": 304
+        },
+        {
+          "index": 7,
+          "bvid": "BV1wJ4m1n7Xa",
+          "page": 1,
+          "title": "1.6计算机的应用",
+          "durationSeconds": 433
+        },
+        {
+          "index": 8,
+          "bvid": "BV19D421K7y3",
+          "page": 1,
+          "title": "1.7计算机的发展趋势",
+          "durationSeconds": 341
+        },
+        {
+          "index": 9,
+          "bvid": "BV1Ap421Q7jF",
+          "page": 1,
+          "title": "1.8数制概念及表示",
+          "durationSeconds": 935
+        },
+        {
+          "index": 10,
+          "bvid": "BV1ox4y167Fg",
+          "page": 1,
+          "title": "1.9二进制转十进制",
+          "durationSeconds": 380
+        },
+        {
+          "index": 11,
+          "bvid": "BV1Hx4y167LR",
+          "page": 1,
+          "title": "1.10十进制转二进制",
+          "durationSeconds": 334
+        },
+        {
+          "index": 12,
+          "bvid": "BV1Ti42117R3",
+          "page": 1,
+          "title": "1.11二进制转八进制",
+          "durationSeconds": 359
+        },
+        {
+          "index": 13,
+          "bvid": "BV1LT421C712",
+          "page": 1,
+          "title": "1.12二进制转十六进制",
+          "durationSeconds": 466
+        },
+        {
+          "index": 14,
+          "bvid": "BV1Ax4y167zR",
+          "page": 1,
+          "title": "1.13二进制的运算",
+          "durationSeconds": 649
+        },
+        {
+          "index": 15,
+          "bvid": "BV12i421C7nS",
+          "page": 1,
+          "title": "1.14字、字节和字长",
+          "durationSeconds": 424
+        },
+        {
+          "index": 16,
+          "bvid": "BV1hT421X74q",
+          "page": 1,
+          "title": "1.15数值的表示",
+          "durationSeconds": 334
+        },
+        {
+          "index": 17,
+          "bvid": "BV1zm411178J",
+          "page": 1,
+          "title": "1.16字符编码",
+          "durationSeconds": 658
+        },
+        {
+          "index": 18,
+          "bvid": "BV1CZ421x73B",
+          "page": 1,
+          "title": "1.17汉字编码",
+          "durationSeconds": 722
+        },
+        {
+          "index": 19,
+          "bvid": "BV1BZ421E7eD",
+          "page": 1,
+          "title": "1.18计算机的工作原理",
+          "durationSeconds": 615
+        },
+        {
+          "index": 20,
+          "bvid": "BV1ZH4y1G7f1",
+          "page": 1,
+          "title": "1.19 输入设备",
+          "durationSeconds": 593
+        },
+        {
+          "index": 21,
+          "bvid": "BV1hi421e7nZ",
+          "page": 1,
+          "title": "1.20运算器和控制器",
+          "durationSeconds": 517
+        },
+        {
+          "index": 22,
+          "bvid": "BV1H142197RE",
+          "page": 1,
+          "title": "1.21存储器",
+          "durationSeconds": 816
+        },
+        {
+          "index": 23,
+          "bvid": "BV1At421F7dX",
+          "page": 1,
+          "title": "1.22输出设备",
+          "durationSeconds": 234
+        },
+        {
+          "index": 24,
+          "bvid": "BV1RH4y137Ak",
+          "page": 1,
+          "title": "1.23软件定义及分类",
+          "durationSeconds": 599
+        },
+        {
+          "index": 25,
+          "bvid": "BV1PD421K7gN",
+          "page": 1,
+          "title": "1.24计算机语言",
+          "durationSeconds": 830
+        },
+        {
+          "index": 26,
+          "bvid": "BV1kr421E7XT",
+          "page": 1,
+          "title": "1.25计算机性能指标",
+          "durationSeconds": 470
+        },
+        {
+          "index": 27,
+          "bvid": "BV1iz421U7h2",
+          "page": 1,
+          "title": "1.26常见硬件设备",
+          "durationSeconds": 906
+        },
+        {
+          "index": 28,
+          "bvid": "BV1fr421u7Fr",
+          "page": 1,
+          "title": "1.27多媒体技术概念",
+          "durationSeconds": 557
+        },
+        {
+          "index": 29,
+          "bvid": "BV1eZ421E7Mj",
+          "page": 1,
+          "title": "1.28多媒体特点",
+          "durationSeconds": 147
+        },
+        {
+          "index": 30,
+          "bvid": "BV12Z42177uE",
+          "page": 1,
+          "title": "1.29多媒体元素",
+          "durationSeconds": 176
+        },
+        {
+          "index": 31,
+          "bvid": "BV1NH4y1G7Ve",
+          "page": 1,
+          "title": "1.30多媒体应用",
+          "durationSeconds": 191
+        },
+        {
+          "index": 32,
+          "bvid": "BV1fH4y137XN",
+          "page": 1,
+          "title": "1.31 多媒体计算机的组成",
+          "durationSeconds": 395
+        },
+        {
+          "index": 33,
+          "bvid": "BV1ys421P7U6",
+          "page": 1,
+          "title": "1.32图像处理技术",
+          "durationSeconds": 453
+        },
+        {
+          "index": 34,
+          "bvid": "BV1LJ4m1T7th",
+          "page": 1,
+          "title": "1.33音频处理技术",
+          "durationSeconds": 384
+        },
+        {
+          "index": 35,
+          "bvid": "BV1gM4m1d7qm",
+          "page": 1,
+          "title": "1.34视频处理技术",
+          "durationSeconds": 181
+        },
+        {
+          "index": 36,
+          "bvid": "BV1fGe4eEENg",
+          "page": 1,
+          "title": "2.1计算思维概念",
+          "durationSeconds": 348
+        },
+        {
+          "index": 37,
+          "bvid": "BV19TeuefE26",
+          "page": 1,
+          "title": "2.2计算思维的特征",
+          "durationSeconds": 118
+        },
+        {
+          "index": 38,
+          "bvid": "BV1hceGehEkM",
+          "page": 1,
+          "title": "2.3计算思维的本质",
+          "durationSeconds": 244
+        },
+        {
+          "index": 39,
+          "bvid": "BV1bNeGeZEYu",
+          "page": 1,
+          "title": "2.4算法概念及特征",
+          "durationSeconds": 441
+        },
+        {
+          "index": 40,
+          "bvid": "BV1MNeGeZEGf",
+          "page": 1,
+          "title": "2.5算法描述方法",
+          "durationSeconds": 566
+        },
+        {
+          "index": 41,
+          "bvid": "BV1yFWKe6Ewc",
+          "page": 1,
+          "title": "2.6算法的复杂度",
+          "durationSeconds": 290
+        },
+        {
+          "index": 42,
+          "bvid": "BV1CFWKe6EMS",
+          "page": 1,
+          "title": "2.7典型的数据结构",
+          "durationSeconds": 233
+        },
+        {
+          "index": 43,
+          "bvid": "BV1mXWNeLEJu",
+          "page": 1,
+          "title": "2.8程序设计方法",
+          "durationSeconds": 200
+        },
+        {
+          "index": 44,
+          "bvid": "BV1at421u7Jf",
+          "page": 1,
+          "title": "3.1操作系统概念",
+          "durationSeconds": 367
+        },
+        {
+          "index": 45,
+          "bvid": "BV1mf421279q",
+          "page": 1,
+          "title": "3.2操作系统功能",
+          "durationSeconds": 425
+        },
+        {
+          "index": 46,
+          "bvid": "BV1cD421A7wd",
+          "page": 1,
+          "title": "3.3操作系统的分类",
+          "durationSeconds": 465
+        },
+        {
+          "index": 47,
+          "bvid": "BV19E421V7uw",
+          "page": 1,
+          "title": "3.4常见操作系统",
+          "durationSeconds": 269
+        },
+        {
+          "index": 48,
+          "bvid": "BV1kx4y1i7Sv",
+          "page": 1,
+          "title": "3.5操作系统特征",
+          "durationSeconds": 449
+        },
+        {
+          "index": 49,
+          "bvid": "BV1TJ4m1N7uW",
+          "page": 1,
+          "title": "3.6WIN10启动与关闭",
+          "durationSeconds": 506
+        },
+        {
+          "index": 50,
+          "bvid": "BV1TT421X7Ys",
+          "page": 1,
+          "title": "3.7窗口切换与关闭",
+          "durationSeconds": 332
+        },
+        {
+          "index": 51,
+          "bvid": "BV1kz42127W8",
+          "page": 1,
+          "title": "3.8 窗口的组成",
+          "durationSeconds": 717
+        },
+        {
+          "index": 52,
+          "bvid": "BV1RH4y1M7f7",
+          "page": 1,
+          "title": "3.9对话框",
+          "durationSeconds": 340
+        },
+        {
+          "index": 53,
+          "bvid": "BV1Vr421E7Bh",
+          "page": 1,
+          "title": "3.10win10剪贴板",
+          "durationSeconds": 378
+        },
+        {
+          "index": 54,
+          "bvid": "BV161421q7zD",
+          "page": 1,
+          "title": "3.11桌面元素",
+          "durationSeconds": 293
+        },
+        {
+          "index": 55,
+          "bvid": "BV1hJ4m1N7DD",
+          "page": 1,
+          "title": "3.12个性化桌面",
+          "durationSeconds": 620
+        },
+        {
+          "index": 56,
+          "bvid": "BV1mD421A71G",
+          "page": 1,
+          "title": "3.13创建快捷方式",
+          "durationSeconds": 551
+        },
+        {
+          "index": 57,
+          "bvid": "BV1RT421S791",
+          "page": 1,
+          "title": "3.14任务栏",
+          "durationSeconds": 585
+        },
+        {
+          "index": 58,
+          "bvid": "BV1zy411a7xF",
+          "page": 1,
+          "title": "3.15文件命名规则",
+          "durationSeconds": 1069
+        },
+        {
+          "index": 59,
+          "bvid": "BV1UJ4m1N7eW",
+          "page": 1,
+          "title": "3.16win10文件夹",
+          "durationSeconds": 633
+        },
+        {
+          "index": 60,
+          "bvid": "BV1Zn4y1d7qC",
+          "page": 1,
+          "title": "3.17win10库",
+          "durationSeconds": 537
+        },
+        {
+          "index": 61,
+          "bvid": "BV1C7421f7Ww",
+          "page": 1,
+          "title": "3.18win10选定文件",
+          "durationSeconds": 604
+        },
+        {
+          "index": 62,
+          "bvid": "BV1wT421S7DL",
+          "page": 1,
+          "title": "3.19win10文件属性",
+          "durationSeconds": 733
+        },
+        {
+          "index": 63,
+          "bvid": "BV1uZ421s7Wr",
+          "page": 1,
+          "title": "3.20win10文件复制",
+          "durationSeconds": 982
+        },
+        {
+          "index": 64,
+          "bvid": "BV1mH4y1u7A8",
+          "page": 1,
+          "title": "3.21win10文件移动",
+          "durationSeconds": 258
+        },
+        {
+          "index": 65,
+          "bvid": "BV1Vz421i7qs",
+          "page": 1,
+          "title": "3.22win10文件删除",
+          "durationSeconds": 612
+        },
+        {
+          "index": 66,
+          "bvid": "BV1MS421d7jG",
+          "page": 1,
+          "title": "3.23win10文件重命名",
+          "durationSeconds": 508
+        },
+        {
+          "index": 67,
+          "bvid": "BV1Uf421q7Ap",
+          "page": 1,
+          "title": "3.24win10搜索",
+          "durationSeconds": 367
+        },
+        {
+          "index": 68,
+          "bvid": "BV1kn4y1R7t5",
+          "page": 1,
+          "title": "3.25win10压缩",
+          "durationSeconds": 203
+        },
+        {
+          "index": 69,
+          "bvid": "BV1c142127w4",
+          "page": 1,
+          "title": "3.26win10控制面板",
+          "durationSeconds": 1194
+        },
+        {
+          "index": 70,
+          "bvid": "BV1vf421d7hF",
+          "page": 1,
+          "title": "3.27 win10附件",
+          "durationSeconds": 673
+        },
+        {
+          "index": 71,
+          "bvid": "BV1uU411o7uw",
+          "page": 1,
+          "title": "3.28win10磁盘管理",
+          "durationSeconds": 423
+        },
+        {
+          "index": 72,
+          "bvid": "BV1Ct421T7oY",
+          "page": 1,
+          "title": "4.1office2016概述",
+          "durationSeconds": 521
+        },
+        {
+          "index": 73,
+          "bvid": "BV1U7421d7Rc",
+          "page": 1,
+          "title": "4.2office2016应用程序的启动与退出",
+          "durationSeconds": 490
+        },
+        {
+          "index": 74,
+          "bvid": "BV1yyvvepE6T",
+          "page": 1,
+          "title": "4.3office2016 程序界面",
+          "durationSeconds": 381
+        },
+        {
+          "index": 75,
+          "bvid": "BV1zS411N7Aw",
+          "page": 1,
+          "title": "4.4 office2016 个性化定制",
+          "durationSeconds": 733
+        },
+        {
+          "index": 76,
+          "bvid": "BV1Gy411b7Wk",
+          "page": 1,
+          "title": "4.5office新建文档",
+          "durationSeconds": 530
+        },
+        {
+          "index": 77,
+          "bvid": "BV12y411b7Xn",
+          "page": 1,
+          "title": "4.6office保存文档",
+          "durationSeconds": 729
+        },
+        {
+          "index": 78,
+          "bvid": "BV1Jr421c79o",
+          "page": 1,
+          "title": "4.7office打开文档",
+          "durationSeconds": 250
+        },
+        {
+          "index": 79,
+          "bvid": "BV1vcvierEyL",
+          "page": 1,
+          "title": "4.8word2016概述",
+          "durationSeconds": 607
+        },
+        {
+          "index": 80,
+          "bvid": "BV1TZ421p7Ro",
+          "page": 1,
+          "title": "4.9word文档视图",
+          "durationSeconds": 872
+        },
+        {
+          "index": 81,
+          "bvid": "BV1ms421g7gx",
+          "page": 1,
+          "title": "4.10word输入文本",
+          "durationSeconds": 453
+        },
+        {
+          "index": 82,
+          "bvid": "BV1us42137FW",
+          "page": 1,
+          "title": "4.11word2016 选择文本",
+          "durationSeconds": 376
+        },
+        {
+          "index": 83,
+          "bvid": "BV1cx4y1b7pX",
+          "page": 1,
+          "title": "4.12word文本的复制与移动",
+          "durationSeconds": 464
+        },
+        {
+          "index": 84,
+          "bvid": "BV1CZ421p7Bi",
+          "page": 1,
+          "title": "4.13word查找与替换",
+          "durationSeconds": 1037
+        },
+        {
+          "index": 85,
+          "bvid": "BV1dn4y197mQ",
+          "page": 1,
+          "title": "4.14word的文档校对",
+          "durationSeconds": 401
+        },
+        {
+          "index": 86,
+          "bvid": "BV1ny41187Fu",
+          "page": 1,
+          "title": "4.15Word2016字符格式",
+          "durationSeconds": 831
+        },
+        {
+          "index": 87,
+          "bvid": "BV1mJ4m1M728",
+          "page": 1,
+          "title": "4.16word的段落格式",
+          "durationSeconds": 678
+        },
+        {
+          "index": 88,
+          "bvid": "BV1Mw4m1v7hp",
+          "page": 1,
+          "title": "4.17word项目符号和编号",
+          "durationSeconds": 662
+        },
+        {
+          "index": 89,
+          "bvid": "BV1yn4y197HD",
+          "page": 1,
+          "title": "4.18 word 分页",
+          "durationSeconds": 329
+        },
+        {
+          "index": 90,
+          "bvid": "BV1rS411P7pr",
+          "page": 1,
+          "title": "4.19word 分节",
+          "durationSeconds": 505
+        },
+        {
+          "index": 91,
+          "bvid": "BV12n4y1Q7qB",
+          "page": 1,
+          "title": "4.20word分栏",
+          "durationSeconds": 261
+        },
+        {
+          "index": 92,
+          "bvid": "BV13i421i7bT",
+          "page": 1,
+          "title": "4.21页眉页脚页码",
+          "durationSeconds": 1517
+        },
+        {
+          "index": 93,
+          "bvid": "BV1Tm421L7oZ",
+          "page": 1,
+          "title": "4.22word边框和底纹",
+          "durationSeconds": 477
+        },
+        {
+          "index": 94,
+          "bvid": "BV1L7421d78q",
+          "page": 1,
+          "title": "4.23word样式",
+          "durationSeconds": 770
+        },
+        {
+          "index": 95,
+          "bvid": "BV19x4y1b7Wa",
+          "page": 1,
+          "title": "4.24word版式设计",
+          "durationSeconds": 345
+        },
+        {
+          "index": 96,
+          "bvid": "BV1Sy411i7ho",
+          "page": 1,
+          "title": "4.25创建表格的方法",
+          "durationSeconds": 674
+        },
+        {
+          "index": 97,
+          "bvid": "BV1XS411w7nZ",
+          "page": 1,
+          "title": "4.26word编辑表格",
+          "durationSeconds": 733
+        },
+        {
+          "index": 98,
+          "bvid": "BV1zw4m1Y79j",
+          "page": 1,
+          "title": "4.27word格式化表格",
+          "durationSeconds": 458
+        },
+        {
+          "index": 99,
+          "bvid": "BV1TZ421M7Xw",
+          "page": 1,
+          "title": "4.28word表格计算",
+          "durationSeconds": 256
+        },
+        {
+          "index": 100,
+          "bvid": "BV1Vb421n7CR",
+          "page": 1,
+          "title": "4.29word2016 图文混排",
+          "durationSeconds": 2136
+        },
+        {
+          "index": 101,
+          "bvid": "BV1RM4m1m78B",
+          "page": 1,
+          "title": "4.30word2016打印",
+          "durationSeconds": 458
+        },
+        {
+          "index": 102,
+          "bvid": "BV1VE421A7iF",
+          "page": 1,
+          "title": "4.31word2016邮件合并",
+          "durationSeconds": 1142
+        },
+        {
+          "index": 103,
+          "bvid": "BV1Pz421z7zd",
+          "page": 1,
+          "title": "4.32 word2016插入目录",
+          "durationSeconds": 746
+        },
+        {
+          "index": 104,
+          "bvid": "BV1QE421N756",
+          "page": 1,
+          "title": "4.33 word2016 批注与修订",
+          "durationSeconds": 461
+        },
+        {
+          "index": 105,
+          "bvid": "BV1qf421Q7qS",
+          "page": 1,
+          "title": "5.1excel2016窗口组成",
+          "durationSeconds": 593
+        },
+        {
+          "index": 106,
+          "bvid": "BV1P4421D7hr",
+          "page": 1,
+          "title": "5.2 Excel2016工作簿与工作表",
+          "durationSeconds": 578
+        },
+        {
+          "index": 107,
+          "bvid": "BV1Tw4m1e7re",
+          "page": 1,
+          "title": "5.3Excel2016单元格区域管理",
+          "durationSeconds": 636
+        },
+        {
+          "index": 108,
+          "bvid": "BV17T421Y7qD",
+          "page": 1,
+          "title": "5.4 Excel2016工作表管理",
+          "durationSeconds": 760
+        },
+        {
+          "index": 109,
+          "bvid": "BV1ky411z7LX",
+          "page": 1,
+          "title": "5.5 excel2016单元格输入与编辑",
+          "durationSeconds": 598
+        },
+        {
+          "index": 110,
+          "bvid": "BV1Mx4y187yn",
+          "page": 1,
+          "title": "5.6Excel2016 文本型数据",
+          "durationSeconds": 488
+        },
+        {
+          "index": 111,
+          "bvid": "BV1xs421T7XF",
+          "page": 1,
+          "title": "5.7 Excel2016 数字型数据",
+          "durationSeconds": 270
+        },
+        {
+          "index": 112,
+          "bvid": "BV1Ax4y1t7VM",
+          "page": 1,
+          "title": "5.8Excel2016日期型数据",
+          "durationSeconds": 422
+        },
+        {
+          "index": 113,
+          "bvid": "BV1sf421Q7iJ",
+          "page": 1,
+          "title": "5.9 Excel2016自动填充数据",
+          "durationSeconds": 959
+        },
+        {
+          "index": 114,
+          "bvid": "BV17T421a7eP",
+          "page": 1,
+          "title": "5.10Excel2016删除与清除",
+          "durationSeconds": 403
+        },
+        {
+          "index": 115,
+          "bvid": "BV1N1421k7oD",
+          "page": 1,
+          "title": "5.11 Excel2016数据复制移动",
+          "durationSeconds": 467
+        },
+        {
+          "index": 116,
+          "bvid": "BV1YE421N7eo",
+          "page": 1,
+          "title": "5.12Excel2016数据验证和删除重复值",
+          "durationSeconds": 705
+        },
+        {
+          "index": 117,
+          "bvid": "BV1Qx4y1b7rw",
+          "page": 1,
+          "title": "5.13 Excel2016行列单元格管理",
+          "durationSeconds": 634
+        },
+        {
+          "index": 118,
+          "bvid": "BV12E421P7n1",
+          "page": 1,
+          "title": "5.14 Excel2016查找替换和批注",
+          "durationSeconds": 413
+        },
+        {
+          "index": 119,
+          "bvid": "BV1JZ421M75X",
+          "page": 1,
+          "title": "5.15 Excel2016公式、运算",
+          "durationSeconds": 807
+        },
+        {
+          "index": 120,
+          "bvid": "BV1ms421T7ew",
+          "page": 1,
+          "title": "5.16Excel2016输入编辑公式和引用",
+          "durationSeconds": 700
+        },
+        {
+          "index": 121,
+          "bvid": "BV15S421d7Sd",
+          "page": 1,
+          "title": "5.17 Excel2016函数组成、输入及错误值",
+          "durationSeconds": 572
+        },
+        {
+          "index": 122,
+          "bvid": "BV1Mi421Y7rk",
+          "page": 1,
+          "title": "5.18Excel2016函数sum、average、count、countif",
+          "durationSeconds": 1056
+        },
+        {
+          "index": 123,
+          "bvid": "BV1Yi421Y7Uk",
+          "page": 1,
+          "title": "5.19Excel2016排位函数rank",
+          "durationSeconds": 666
+        },
+        {
+          "index": 124,
+          "bvid": "BV17S421R7PY",
+          "page": 1,
+          "title": "5.20Excel2016条件判断函数if",
+          "durationSeconds": 368
+        },
+        {
+          "index": 125,
+          "bvid": "BV1a6421f735",
+          "page": 1,
+          "title": "5.21Excel2016字符串截取函数",
+          "durationSeconds": 704
+        },
+        {
+          "index": 126,
+          "bvid": "BV1ow4m1a7Pi",
+          "page": 1,
+          "title": "5.22Excel2016 vlookup（）函数",
+          "durationSeconds": 924
+        },
+        {
+          "index": 127,
+          "bvid": "BV1mM4m117Kf",
+          "page": 1,
+          "title": "5.23 Excel2016 sumif（）函数",
+          "durationSeconds": 373
+        },
+        {
+          "index": 128,
+          "bvid": "BV1uS411P7xJ",
+          "page": 1,
+          "title": "5.24 Excel2016 max() min()函数",
+          "durationSeconds": 185
+        },
+        {
+          "index": 129,
+          "bvid": "BV15z421B7JT",
+          "page": 1,
+          "title": "5.25 Excel2016 and() or()函数",
+          "durationSeconds": 363
+        },
+        {
+          "index": 130,
+          "bvid": "BV1sE421P7pf",
+          "page": 1,
+          "title": "5.26 Excel2016 格式化单元格",
+          "durationSeconds": 322
+        },
+        {
+          "index": 131,
+          "bvid": "BV1Hy411B7ZN",
+          "page": 1,
+          "title": "5.27Excel2016 调整行高列宽",
+          "durationSeconds": 131
+        },
+        {
+          "index": 132,
+          "bvid": "BV19z421q7K6",
+          "page": 1,
+          "title": "5.28Excel2016 条件格式",
+          "durationSeconds": 459
+        },
+        {
+          "index": 133,
+          "bvid": "BV1zE421A7Fy",
+          "page": 1,
+          "title": "5.29Excel2016 数据清单",
+          "durationSeconds": 396
+        },
+        {
+          "index": 134,
+          "bvid": "BV12w4m1r7Ax",
+          "page": 1,
+          "title": "5.30 Excel2016排序",
+          "durationSeconds": 717
+        },
+        {
+          "index": 135,
+          "bvid": "BV1ib421E7k2",
+          "page": 1,
+          "title": "5.31Excel2016筛选",
+          "durationSeconds": 1277
+        },
+        {
+          "index": 136,
+          "bvid": "BV1cy411i7uU",
+          "page": 1,
+          "title": "5.32Excel2016 分类汇总",
+          "durationSeconds": 534
+        },
+        {
+          "index": 137,
+          "bvid": "BV1nw4m1a76i",
+          "page": 1,
+          "title": "5.33Excel2016 合并计算",
+          "durationSeconds": 486
+        },
+        {
+          "index": 138,
+          "bvid": "BV1aS421R7rD",
+          "page": 1,
+          "title": "5.34Excel2016数据透视表",
+          "durationSeconds": 601
+        },
+        {
+          "index": 139,
+          "bvid": "BV1aS421R7sT",
+          "page": 1,
+          "title": "5.35Excel2016 获取外部数据",
+          "durationSeconds": 319
+        },
+        {
+          "index": 140,
+          "bvid": "BV1UJ4m1T7as",
+          "page": 1,
+          "title": "5.36Excel2016 模拟分析",
+          "durationSeconds": 382
+        },
+        {
+          "index": 141,
+          "bvid": "BV1dJ4m1T7ZG",
+          "page": 1,
+          "title": "5.37Excel2016图表",
+          "durationSeconds": 1003
+        },
+        {
+          "index": 142,
+          "bvid": "BV1aM4m127b2",
+          "page": 1,
+          "title": "5.38 Excel2016 打印",
+          "durationSeconds": 564
+        },
+        {
+          "index": 143,
+          "bvid": "BV1Ur421T7kb",
+          "page": 1,
+          "title": "6.1ppt2016基础知识",
+          "durationSeconds": 1225
+        },
+        {
+          "index": 144,
+          "bvid": "BV1GW421d7q3",
+          "page": 1,
+          "title": "6.2ppt2016新建幻灯片",
+          "durationSeconds": 679
+        },
+        {
+          "index": 145,
+          "bvid": "BV1x1421b7gV",
+          "page": 1,
+          "title": "6.3ppt2016删除复制移动隐藏幻灯片",
+          "durationSeconds": 634
+        },
+        {
+          "index": 146,
+          "bvid": "BV146421f7aA",
+          "page": 1,
+          "title": "6.4ppt2016 编辑幻灯片",
+          "durationSeconds": 504
+        },
+        {
+          "index": 147,
+          "bvid": "BV1rT421r7nK",
+          "page": 1,
+          "title": "6.5 ppt2016插入音频",
+          "durationSeconds": 406
+        },
+        {
+          "index": 148,
+          "bvid": "BV1BM4m127Yu",
+          "page": 1,
+          "title": "6.6 ppt2016插入视频",
+          "durationSeconds": 314
+        },
+        {
+          "index": 149,
+          "bvid": "BV1b1421b78D",
+          "page": 1,
+          "title": "6.7ppt2016插入smartArt",
+          "durationSeconds": 596
+        },
+        {
+          "index": 150,
+          "bvid": "BV14w4m1Y75i",
+          "page": 1,
+          "title": "6.8ppt2016用\"节\"管理幻灯片",
+          "durationSeconds": 553
+        },
+        {
+          "index": 151,
+          "bvid": "BV1ui421Y7oe",
+          "page": 1,
+          "title": "6.9PPT2016 背景",
+          "durationSeconds": 316
+        },
+        {
+          "index": 152,
+          "bvid": "BV1d1421b71z",
+          "page": 1,
+          "title": "6.10 PPT2016 主题",
+          "durationSeconds": 278
+        },
+        {
+          "index": 153,
+          "bvid": "BV1WM4m127U7",
+          "page": 1,
+          "title": "6.11 PPT2016 母版",
+          "durationSeconds": 749
+        },
+        {
+          "index": 154,
+          "bvid": "BV19w4m1a7xM",
+          "page": 1,
+          "title": "6.12PPT2016动画",
+          "durationSeconds": 530
+        },
+        {
+          "index": 155,
+          "bvid": "BV164421U7eM",
+          "page": 1,
+          "title": "6.13PPT2016切换",
+          "durationSeconds": 363
+        },
+        {
+          "index": 156,
+          "bvid": "BV1LJ4m1M7LQ",
+          "page": 1,
+          "title": "6.14PPT2016 超链接",
+          "durationSeconds": 532
+        },
+        {
+          "index": 157,
+          "bvid": "BV1i4421D7om",
+          "page": 1,
+          "title": "6.15ppt2016设置幻灯片放映",
+          "durationSeconds": 294
+        },
+        {
+          "index": 158,
+          "bvid": "BV19T421r7SY",
+          "page": 1,
+          "title": "6.16PPT2016 放映演示文稿",
+          "durationSeconds": 222
+        },
+        {
+          "index": 159,
+          "bvid": "BV1Ui421Y7eE",
+          "page": 1,
+          "title": "6.17PPT2016 排练计时",
+          "durationSeconds": 171
+        },
+        {
+          "index": 160,
+          "bvid": "BV1xW421971H",
+          "page": 1,
+          "title": "6.18PPT2016 打印演示文稿",
+          "durationSeconds": 118
+        },
+        {
+          "index": 161,
+          "bvid": "BV1ZT421k77x",
+          "page": 1,
+          "title": "6.19ppt2016 打包与直接放映",
+          "durationSeconds": 451
+        },
+        {
+          "index": 162,
+          "bvid": "BV1dE421w72w",
+          "page": 1,
+          "title": "7.1数据库的基本概念",
+          "durationSeconds": 877
+        },
+        {
+          "index": 163,
+          "bvid": "BV1Mf421B7x5",
+          "page": 1,
+          "title": "7.2数据管理技术的发展",
+          "durationSeconds": 398
+        },
+        {
+          "index": 164,
+          "bvid": "BV1x2421Z7hv",
+          "page": 1,
+          "title": "7.3数据库系统组成",
+          "durationSeconds": 200
+        },
+        {
+          "index": 165,
+          "bvid": "BV1Rw4m1r7b5",
+          "page": 1,
+          "title": "7.4数据模型",
+          "durationSeconds": 364
+        },
+        {
+          "index": 166,
+          "bvid": "BV1oZ421N7CF",
+          "page": 1,
+          "title": "7.5关系数据库的概念",
+          "durationSeconds": 925
+        },
+        {
+          "index": 167,
+          "bvid": "BV1Gb42177NZ",
+          "page": 1,
+          "title": "7.6传统集合运算（并、交、差、笛卡尔积）",
+          "durationSeconds": 756
+        },
+        {
+          "index": 168,
+          "bvid": "BV1Gb421J7zS",
+          "page": 1,
+          "title": "7.7专门的关系运算",
+          "durationSeconds": 874
+        },
+        {
+          "index": 169,
+          "bvid": "BV15U411S7jj",
+          "page": 1,
+          "title": "7.8 常见的数据库管理系统",
+          "durationSeconds": 210
+        },
+        {
+          "index": 170,
+          "bvid": "BV1Gb42177e7",
+          "page": 1,
+          "title": "7.9数据库的基本操作",
+          "durationSeconds": 409
+        },
+        {
+          "index": 171,
+          "bvid": "BV1dz421v7tg",
+          "page": 1,
+          "title": "7.10sql结构化查询",
+          "durationSeconds": 606
+        },
+        {
+          "index": 172,
+          "bvid": "BV1wv7W6EEW2",
+          "page": 1,
+          "title": "【补充之前没讲的】6.4数据库设计 2027山东专升本计算机",
+          "durationSeconds": 239
+        },
+        {
+          "index": 173,
+          "bvid": "BV1pATu6mEEE",
+          "page": 1,
+          "title": "【补之前没讲的】nosql | 2027山东专升本计算机",
+          "durationSeconds": 205
+        },
+        {
+          "index": 174,
+          "bvid": "BV1bE421w7pp",
+          "page": 1,
+          "title": "8.1计算机网络概念",
+          "durationSeconds": 288
+        },
+        {
+          "index": 175,
+          "bvid": "BV1jf421B751",
+          "page": 1,
+          "title": "8.2 计算机网络的发展趋势",
+          "durationSeconds": 311
+        },
+        {
+          "index": 176,
+          "bvid": "BV1VH4y1c7cC",
+          "page": 1,
+          "title": "8.3计算机网络组成",
+          "durationSeconds": 313
+        },
+        {
+          "index": 177,
+          "bvid": "BV13S42197qL",
+          "page": 1,
+          "title": "8.4计算机网络功能",
+          "durationSeconds": 260
+        },
+        {
+          "index": 178,
+          "bvid": "BV1QU411U77X",
+          "page": 1,
+          "title": "8.5计算机网络按覆盖范围分类",
+          "durationSeconds": 292
+        },
+        {
+          "index": 179,
+          "bvid": "BV1px4y1s7iZ",
+          "page": 1,
+          "title": "8.6网络按拓扑结构分类",
+          "durationSeconds": 631
+        },
+        {
+          "index": 180,
+          "bvid": "BV1jE421w7Ek",
+          "page": 1,
+          "title": "8.7按传输介质划分",
+          "durationSeconds": 593
+        },
+        {
+          "index": 181,
+          "bvid": "BV1xCKD6qEpk",
+          "page": 1,
+          "title": "【补之前没讲的】计算机网络性能指标 | 2027年山东专升本计算机",
+          "durationSeconds": 268
+        },
+        {
+          "index": 182,
+          "bvid": "BV1SUKo6tEtj",
+          "page": 1,
+          "title": "【补之前没讲的】计算机网络协议 | 2027年山东专升本计算机",
+          "durationSeconds": 264
+        },
+        {
+          "index": 183,
+          "bvid": "BV1Y9Tq6jEPr",
+          "page": 1,
+          "title": "【补之前没讲的】计算机网络体系结构 | 2027山东专升本计算机",
+          "durationSeconds": 272
+        },
+        {
+          "index": 184,
+          "bvid": "BV1Xw4m1k7oH",
+          "page": 1,
+          "title": "8.8internet起源与发展",
+          "durationSeconds": 509
+        },
+        {
+          "index": 185,
+          "bvid": "BV1gEvSeqELp",
+          "page": 1,
+          "title": "8.9 IP地址",
+          "durationSeconds": 865
+        },
+        {
+          "index": 186,
+          "bvid": "BV1oovWeyERF",
+          "page": 1,
+          "title": "8.10子网掩码",
+          "durationSeconds": 414
+        },
+        {
+          "index": 187,
+          "bvid": "BV1dwvseGEEv",
+          "page": 1,
+          "title": "8.11域名系统DNS",
+          "durationSeconds": 881
+        },
+        {
+          "index": 188,
+          "bvid": "BV1dwvse3Eeq",
+          "page": 1,
+          "title": "8.12Internet接入方式",
+          "durationSeconds": 436
+        },
+        {
+          "index": 189,
+          "bvid": "BV1dFvsekECW",
+          "page": 1,
+          "title": "8.13 电子邮件",
+          "durationSeconds": 263
+        },
+        {
+          "index": 190,
+          "bvid": "BV1LFvseCEZP",
+          "page": 1,
+          "title": "8.14搜索引擎 文件传输",
+          "durationSeconds": 370
+        },
+        {
+          "index": 191,
+          "bvid": "BV1zRvve1EYU",
+          "page": 1,
+          "title": "8.15 流媒体",
+          "durationSeconds": 248
+        },
+        {
+          "index": 192,
+          "bvid": "BV1z9vvejE1v",
+          "page": 1,
+          "title": "8.16远程登陆telnet",
+          "durationSeconds": 177
+        },
+        {
+          "index": 193,
+          "bvid": "BV1moveexEdk",
+          "page": 1,
+          "title": "8.17 网站",
+          "durationSeconds": 277
+        },
+        {
+          "index": 194,
+          "bvid": "BV14oveexEXB",
+          "page": 1,
+          "title": "8.18服务器和浏览器",
+          "durationSeconds": 269
+        },
+        {
+          "index": 195,
+          "bvid": "BV1toveexEWm",
+          "page": 1,
+          "title": "8.19 超文本传输协议",
+          "durationSeconds": 353
+        },
+        {
+          "index": 196,
+          "bvid": "BV1tRveeoEty",
+          "page": 1,
+          "title": "8.20网页",
+          "durationSeconds": 147
+        },
+        {
+          "index": 197,
+          "bvid": "BV1oFYceBE1S",
+          "page": 1,
+          "title": "8.21网页设计语言",
+          "durationSeconds": 204
+        },
+        {
+          "index": 198,
+          "bvid": "BV1qFYceBELw",
+          "page": 1,
+          "title": "8.22HTML简介",
+          "durationSeconds": 476
+        },
+        {
+          "index": 199,
+          "bvid": "BV1dYT76FEQv",
+          "page": 1,
+          "title": "【补之前没有讲的】7.4 信息检索 | 2027山东专升本计算机",
+          "durationSeconds": 616
+        },
+        {
+          "index": 200,
+          "bvid": "BV1KqaUeREQ2",
+          "page": 1,
+          "title": "9.1信息安全意识",
+          "durationSeconds": 564
+        },
+        {
+          "index": 201,
+          "bvid": "BV1FoaDeSEhM",
+          "page": 1,
+          "title": "9.2 网络道德与犯罪",
+          "durationSeconds": 358
+        },
+        {
+          "index": 202,
+          "bvid": "BV1zoaDeUEuD",
+          "page": 1,
+          "title": "9.3常见信息安全技术",
+          "durationSeconds": 584
+        },
+        {
+          "index": 203,
+          "bvid": "BV1ASaDesEhg",
+          "page": 1,
+          "title": "9.4计算机病毒",
+          "durationSeconds": 624
+        },
+        {
+          "index": 204,
+          "bvid": "BV1ASaDesEaM",
+          "page": 1,
+          "title": "9.5防火墙",
+          "durationSeconds": 728
+        },
+        {
+          "index": 205,
+          "bvid": "BV1ymaDeREHb",
+          "page": 1,
+          "title": "9.6win10安全",
+          "durationSeconds": 482
+        },
+        {
+          "index": 206,
+          "bvid": "BV1MaMP6jETw",
+          "page": 1,
+          "title": "【补之前没讲的】信息伦理自主可控 | 2027山东专升本计算机",
+          "durationSeconds": 364
+        },
+        {
+          "index": 207,
+          "bvid": "BV14eYue7EQw",
+          "page": 1,
+          "title": "10.1云计算机概念",
+          "durationSeconds": 296
+        },
+        {
+          "index": 208,
+          "bvid": "BV13EYjerEwo",
+          "page": 1,
+          "title": "10.2云计算的特点",
+          "durationSeconds": 329
+        },
+        {
+          "index": 209,
+          "bvid": "BV1YFYQe6EAx",
+          "page": 1,
+          "title": "10.3云计算服务类型",
+          "durationSeconds": 238
+        },
+        {
+          "index": 210,
+          "bvid": "BV1KjY9eBExo",
+          "page": 1,
+          "title": "10.4 大数据",
+          "durationSeconds": 508
+        },
+        {
+          "index": 211,
+          "bvid": "BV1xjY9eqE4y",
+          "page": 1,
+          "title": "10.5物联网",
+          "durationSeconds": 257
+        },
+        {
+          "index": 212,
+          "bvid": "BV1AYYqeQESC",
+          "page": 1,
+          "title": "10.6 区块链",
+          "durationSeconds": 363
+        },
+        {
+          "index": 213,
+          "bvid": "BV1uvT16aExk",
+          "page": 1,
+          "title": "【补之前没讲的】虚拟现实与增强现实 | 2027山东专升本计算机",
+          "durationSeconds": 266
+        },
+        {
+          "index": 214,
+          "bvid": "BV1A4M861Eyv",
+          "page": 1,
+          "title": "【补之前没讲的】移动通信 | 2027山东专升本计算机网课",
+          "durationSeconds": 201
+        },
+        {
+          "index": 215,
+          "bvid": "BV1FwMV6ZEz2",
+          "page": 1,
+          "title": "【补之前没讲的】元宇宙 | 2027山东专升本计算机",
+          "durationSeconds": 238
+        },
+        {
+          "index": 216,
+          "bvid": "BV1nNML6eE9G",
+          "page": 1,
+          "title": "【补之前没讲的】量子信息 | 2027山东专升本计算机",
+          "durationSeconds": 222
+        },
+        {
+          "index": 217,
+          "bvid": "BV1CNEP6cEeo",
+          "page": 1,
+          "title": "【计算机之光】27山东专升本计算机强化冲刺刷题班",
+          "durationSeconds": 501
+        }
+      ]
+    },
+    {
+      "id": "chinese-2027",
+      "subject": "chinese",
+      "title": "26/27专升本大学语文||【最新考纲录制】【基础精讲全程】【零基础自学】覆盖四川/重庆/山东/山西/江苏/安徽/河南等全国专升本、专转本、专插本通用",
+      "owner": "专升本语文_小杨姐",
+      "bvid": "BV1joWqzVEDr",
+      "pageUrl": "https://www.bilibili.com/video/BV1joWqzVEDr/",
+      "seasonId": null,
+      "seasonTitle": null,
+      "description": "26/27全国专升本语文全程课，适用于四川/重庆/山东/山西/江苏/安徽/河南等各省份的专升本备考同学！ 你的一键三连，是支持是肯定，是老师最大的动力~",
+      "durationSeconds": 102122,
+      "publishedAt": "2025-10-16T10:08:32.000Z",
+      "freeVerified": true,
+      "rightsSnapshot": {
+        "isCharge": false,
+        "pay": 0,
+        "ugc_pay": 0
+      },
+      "episodes": [
+        {
+          "index": 1,
+          "bvid": "BV1joWqzVEDr",
+          "page": 1,
+          "title": "《大学语文》基础课怎么学",
+          "durationSeconds": 2170
+        },
+        {
+          "index": 2,
+          "bvid": "BV1joWqzVEDr",
+          "page": 2,
+          "title": "1.1造字法（上）",
+          "durationSeconds": 3111
+        },
+        {
+          "index": 3,
+          "bvid": "BV1joWqzVEDr",
+          "page": 3,
+          "title": "1.1古今字（下）",
+          "durationSeconds": 1833
+        },
+        {
+          "index": 4,
+          "bvid": "BV1joWqzVEDr",
+          "page": 4,
+          "title": "1.2修辞手法",
+          "durationSeconds": 2721
+        },
+        {
+          "index": 5,
+          "bvid": "BV1joWqzVEDr",
+          "page": 5,
+          "title": "1.3抒情方式",
+          "durationSeconds": 1358
+        },
+        {
+          "index": 6,
+          "bvid": "BV1joWqzVEDr",
+          "page": 6,
+          "title": "1.4其他艺术技巧",
+          "durationSeconds": 2655
+        },
+        {
+          "index": 7,
+          "bvid": "BV1joWqzVEDr",
+          "page": 7,
+          "title": "1.5论证要素及方法",
+          "durationSeconds": 1368
+        },
+        {
+          "index": 8,
+          "bvid": "BV1joWqzVEDr",
+          "page": 8,
+          "title": "1.6通假字",
+          "durationSeconds": 1421
+        },
+        {
+          "index": 9,
+          "bvid": "BV1joWqzVEDr",
+          "page": 9,
+          "title": "1.7古今异义",
+          "durationSeconds": 633
+        },
+        {
+          "index": 10,
+          "bvid": "BV1joWqzVEDr",
+          "page": 10,
+          "title": "1.8词类活用（上）",
+          "durationSeconds": 2919
+        },
+        {
+          "index": 11,
+          "bvid": "BV1joWqzVEDr",
+          "page": 11,
+          "title": "1.8词类活用（下）",
+          "durationSeconds": 2363
+        },
+        {
+          "index": 12,
+          "bvid": "BV1joWqzVEDr",
+          "page": 12,
+          "title": "1.9常见虚词（上）",
+          "durationSeconds": 2494
+        },
+        {
+          "index": 13,
+          "bvid": "BV1joWqzVEDr",
+          "page": 13,
+          "title": "1.9常见虚词（中）",
+          "durationSeconds": 2596
+        },
+        {
+          "index": 14,
+          "bvid": "BV1joWqzVEDr",
+          "page": 14,
+          "title": "1.9常见虚词（下）",
+          "durationSeconds": 2586
+        },
+        {
+          "index": 15,
+          "bvid": "BV1joWqzVEDr",
+          "page": 15,
+          "title": "1.10特殊句式",
+          "durationSeconds": 2363
+        },
+        {
+          "index": 16,
+          "bvid": "BV1joWqzVEDr",
+          "page": 16,
+          "title": "2.1《论语》（上）",
+          "durationSeconds": 2853
+        },
+        {
+          "index": 17,
+          "bvid": "BV1joWqzVEDr",
+          "page": 17,
+          "title": "2.1《论语》（下）",
+          "durationSeconds": 1498
+        },
+        {
+          "index": 18,
+          "bvid": "BV1joWqzVEDr",
+          "page": 18,
+          "title": "2.2《季氏将伐颛臾》（上）",
+          "durationSeconds": 2134
+        },
+        {
+          "index": 19,
+          "bvid": "BV1joWqzVEDr",
+          "page": 19,
+          "title": "2.2《季氏将伐颛臾》下（1）",
+          "durationSeconds": 1722
+        },
+        {
+          "index": 20,
+          "bvid": "BV1joWqzVEDr",
+          "page": 20,
+          "title": "2.2《季氏将伐颛臾》下（2）",
+          "durationSeconds": 1694
+        },
+        {
+          "index": 21,
+          "bvid": "BV1joWqzVEDr",
+          "page": 21,
+          "title": "2.3《大学》",
+          "durationSeconds": 2002
+        },
+        {
+          "index": 22,
+          "bvid": "BV1joWqzVEDr",
+          "page": 22,
+          "title": "2.4《寡人之于国也》1",
+          "durationSeconds": 2043
+        },
+        {
+          "index": 23,
+          "bvid": "BV1joWqzVEDr",
+          "page": 23,
+          "title": "2.4《寡人之于国也》2",
+          "durationSeconds": 1523
+        },
+        {
+          "index": 24,
+          "bvid": "BV1joWqzVEDr",
+          "page": 24,
+          "title": "2.5《生于忧患死于安乐》",
+          "durationSeconds": 2201
+        },
+        {
+          "index": 25,
+          "bvid": "BV1joWqzVEDr",
+          "page": 25,
+          "title": "2.6《鱼我所欲也》（上）",
+          "durationSeconds": 2318
+        },
+        {
+          "index": 26,
+          "bvid": "BV1joWqzVEDr",
+          "page": 26,
+          "title": "2.6《鱼我所欲也》（下）",
+          "durationSeconds": 980
+        },
+        {
+          "index": 27,
+          "bvid": "BV1joWqzVEDr",
+          "page": 27,
+          "title": "2.7《齐桓晋文之事》(上)",
+          "durationSeconds": 2776
+        },
+        {
+          "index": 28,
+          "bvid": "BV1joWqzVEDr",
+          "page": 28,
+          "title": "2.7《齐桓晋文之事》（中）",
+          "durationSeconds": 2446
+        },
+        {
+          "index": 29,
+          "bvid": "BV1joWqzVEDr",
+          "page": 29,
+          "title": "2.7《齐桓晋文之事》（下）",
+          "durationSeconds": 3042
+        },
+        {
+          "index": 30,
+          "bvid": "BV1joWqzVEDr",
+          "page": 30,
+          "title": "2.8《老子》两章",
+          "durationSeconds": 1604
+        },
+        {
+          "index": 31,
+          "bvid": "BV1joWqzVEDr",
+          "page": 31,
+          "title": "2.9《逍遥游》（上）",
+          "durationSeconds": 2353
+        },
+        {
+          "index": 32,
+          "bvid": "BV1joWqzVEDr",
+          "page": 32,
+          "title": "2.9《逍遥游》（下）",
+          "durationSeconds": 1539
+        },
+        {
+          "index": 33,
+          "bvid": "BV1joWqzVEDr",
+          "page": 33,
+          "title": "2.10庖丁解牛（上）",
+          "durationSeconds": 2420
+        },
+        {
+          "index": 34,
+          "bvid": "BV1joWqzVEDr",
+          "page": 34,
+          "title": "2.10庖丁解牛（下）",
+          "durationSeconds": 833
+        },
+        {
+          "index": 35,
+          "bvid": "BV1joWqzVEDr",
+          "page": 35,
+          "title": "2.11《劝学》（上）",
+          "durationSeconds": 2079
+        },
+        {
+          "index": 36,
+          "bvid": "BV1joWqzVEDr",
+          "page": 36,
+          "title": "2.11《劝学》（下）",
+          "durationSeconds": 1584
+        },
+        {
+          "index": 37,
+          "bvid": "BV1joWqzVEDr",
+          "page": 37,
+          "title": "2.12郑伯克段于鄢（上）",
+          "durationSeconds": 2429
+        },
+        {
+          "index": 38,
+          "bvid": "BV1joWqzVEDr",
+          "page": 38,
+          "title": "2.12郑伯克段于鄢（下）",
+          "durationSeconds": 1593
+        },
+        {
+          "index": 39,
+          "bvid": "BV1joWqzVEDr",
+          "page": 39,
+          "title": "2.13召公谏厉王弭谤",
+          "durationSeconds": 2211
+        },
+        {
+          "index": 40,
+          "bvid": "BV1joWqzVEDr",
+          "page": 40,
+          "title": "2.14冯谖客孟尝君（上）",
+          "durationSeconds": 2618
+        },
+        {
+          "index": 41,
+          "bvid": "BV1joWqzVEDr",
+          "page": 41,
+          "title": "2.14冯谖客孟尝君（下）",
+          "durationSeconds": 1669
+        },
+        {
+          "index": 42,
+          "bvid": "BV1joWqzVEDr",
+          "page": 42,
+          "title": "2.15谏逐客书(上)",
+          "durationSeconds": 2065
+        },
+        {
+          "index": 43,
+          "bvid": "BV1joWqzVEDr",
+          "page": 43,
+          "title": "2.15谏逐客书（下）",
+          "durationSeconds": 2194
+        },
+        {
+          "index": 44,
+          "bvid": "BV1joWqzVEDr",
+          "page": 44,
+          "title": "2.15谏逐客书（中）",
+          "durationSeconds": 2213
+        },
+        {
+          "index": 45,
+          "bvid": "BV1joWqzVEDr",
+          "page": 45,
+          "title": "2.16过秦论（上）",
+          "durationSeconds": 2461
+        },
+        {
+          "index": 46,
+          "bvid": "BV1joWqzVEDr",
+          "page": 46,
+          "title": "2.16过秦论（下）",
+          "durationSeconds": 2661
+        },
+        {
+          "index": 47,
+          "bvid": "BV1joWqzVEDr",
+          "page": 47,
+          "title": "2.17王子猷雪夜访戴",
+          "durationSeconds": 2189
+        },
+        {
+          "index": 48,
+          "bvid": "BV1joWqzVEDr",
+          "page": 48,
+          "title": "2.18谏太宗十思疏（上）",
+          "durationSeconds": 2320
+        },
+        {
+          "index": 49,
+          "bvid": "BV1joWqzVEDr",
+          "page": 49,
+          "title": "2.18谏太宗十思疏（下）",
+          "durationSeconds": 1264
+        }
+      ]
+    }
+  ]
+}

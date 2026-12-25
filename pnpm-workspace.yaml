@@ -1,0 +1,11 @@
+packages:
+  - "."
+minimumReleaseAgeExclude:
+  - html-to-image@2.3.3
+onlyBuiltDependencies:
+  - electron
+  - esbuild
+ignoredBuiltDependencies:
+  - core-js
+  - electron-winstaller
+strictDepBuilds: false

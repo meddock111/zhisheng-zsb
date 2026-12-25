@@ -1,0 +1,17 @@
+{
+  "appId": "com.zhisheng.zsb",
+  "appName": "知升专升本",
+  "webDir": "../mobile",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#f6f1e7"
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

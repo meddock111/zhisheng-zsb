@@ -1,0 +1,62 @@
+# Dependencies / build outputs
+node_modules/
+.venv/
+out/
+release/
+dist/
+coverage/
+.vite/
+.tools/
+.android-build/
+*.log
+
+# Local databases / backups / personal data
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+backups/
+startup-audit/
+tools/
+image-support-fix-report.md
+artifacts/*
+!artifacts/screenshots/
+!artifacts/screenshots/**
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Android build, generated assets and signing secrets (NEVER commit)
+android-app/android/.gradle/
+android-app/android/build/
+android-app/android/app/build/
+android-app/android/app/src/main/assets/public/
+android-app/android/app/src/main/assets/capacitor.config.json
+android-app/android/capacitor-cordova-android-plugins/
+android-app/android/keystore.properties
+android-app/android/local.properties
+android-app/android/*.keystore
+android-app/android/*.jks
+*.keystore
+*.jks
+keystore.properties
+
+# Generated mobile bundle data (run scripts/build-mobile-pwa.mjs to recreate)
+mobile/data/
+
+# Research downloads
+research/downloads/
+
+# Public repo: do not commit user-provided / third-party copyrighted exam material
+data/real-exam-pdfs/*.pdf
+data/real-exam-pdfs/**/*.pdf
+data/transcribed-parts/
+data/transcribed-source/
+research/shandong/

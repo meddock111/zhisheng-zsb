@@ -1,0 +1,17 @@
+{
+  "name": "zhisheng-mobile-app",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "知升专升本 手机版 Android 壳（Capacitor 包装 mobile/ PWA 资源）",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.5",
+    "@capacitor/core": "7.4.5"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.5"
+  }
+}

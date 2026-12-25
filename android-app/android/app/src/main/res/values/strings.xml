@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">知升专升本</string>
+    <string name="title_activity_main">知升专升本</string>
+    <string name="package_name">com.zhisheng.zsb</string>
+    <string name="custom_url_scheme">com.zhisheng.zsb</string>
+</resources>

@@ -1,0 +1,93 @@
+{
+  "name": "zhisheng-zsb",
+  "version": "2.0.0",
+  "private": true,
+  "description": "知升 · 山东专升本 2027 本地优先刷题软件（四科各 500+ 题 · 技巧库 · 模拟考试 · AI 批改与协作）",
+  "main": "./out/main/index.js",
+  "author": "ZhiSheng Study",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@11.28.5",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.web.json && tsc --noEmit -p tsconfig.node.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "node scripts/e2e.mjs",
+    "smoke:packaged": "node scripts/smoke-packaged.mjs",
+    "validate:qbank": "node scripts/validate-qbank.mjs",
+    "verify:math": "python scripts/verify_math.py",
+    "verify:math:extra": "python scripts/verify_math_extra.py",
+    "validate:tips": "node scripts/validate-study-tips.mjs",
+    "check": "node scripts/validate-qbank.mjs && node scripts/validate-study-tips.mjs && vitest run",
+    "dist": "electron-vite build && electron-builder --win nsis --x64",
+    "dist:dir": "electron-vite build && electron-builder --win --dir --x64"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@vitejs/plugin-vue": "6.1.2",
+    "ajv": "8.20.0",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "electron-vite": "6.0.0",
+    "fflate": "^0.8.4",
+    "html-to-image": "2.3.3",
+    "jspdf": "4.2.1",
+    "katex": "0.19.1",
+    "lucide-vue-next": "0.553.0",
+    "playwright-core": "1.66.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.5",
+    "vitest": "5.1.2",
+    "vue": "3.5.48",
+    "vue-tsc": "3.4.4"
+  },
+  "build": {
+    "appId": "cn.zhisheng.zsb",
+    "productName": "知升专升本",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+    {
+      "from": "build/icon.png",
+      "to": "icon.png"
+    },
+    {
+      "from": "data/real-exam-pdfs",
+      "to": "real-exam-pdfs"
+    }
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "ZhiSheng-ZSB-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "知升专升本",
+      "installerLanguages": [
+        "zh_CN"
+      ],
+      "language": "2052"
+    }
+  }
+}

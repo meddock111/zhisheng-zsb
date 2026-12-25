@@ -1,0 +1,16 @@
+{
+  "name": "知升手机版 · 山东专升本刷题",
+  "short_name": "知升手机版",
+  "description": "山东专升本 2027 四科 2130 题原创扩展题库、技巧库、错题本、收藏，离线可用。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f1e8",
+  "theme_color": "#164740",
+  "icons": [
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
