@@ -57,7 +57,7 @@ cd android
 ## 完整版安装包 / 私有仓库
 
 - 私有完整仓库：`https://github.com/meddock111/zhisheng-zsb-full-private`（仅所有者可见；含完整素材、历史与发布页）。
-- 完整版安装包（Windows / Android APK / 手机 PWA）发布在该私有仓库的 **Releases** 页面，**不随公开仓库分发**。
+- 完整版安装包（Windows / Android APK / 手机 PWA）发布在该私有仓库的 **Releases** 页面：https://github.com/meddock111/zhisheng-zsb-full-private/releases/tag/v2.0.0 （**不随公开仓库分发**）。
 - 公开仓库的源码不包含完整版安装包附件；如果你需要可直接安装的包，请从私有 Releases 获取。
 
 ## 安全与版权
