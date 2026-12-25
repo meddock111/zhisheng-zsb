@@ -1,4 +1,4 @@
-const CACHE = 'zhisheng-mobile-v2.0.0-r42'
+const CACHE = 'zhisheng-mobile-v2.0.0-r43'
 const CORE = [
   './',
   './index.html',
